@@ -1,0 +1,296 @@
+{
+  "id": "listening-a1-08",
+  "title": "Numbers and times you hear 2",
+  "tutorial": [
+    {
+      "title": "Tens: -tig",
+      "body": "Tens end in **-tig**, like English *-ty*.",
+      "examples": [
+        {
+          "nl": "twintig",
+          "en": "20"
+        },
+        {
+          "nl": "dertig",
+          "en": "30"
+        },
+        {
+          "nl": "veertig",
+          "en": "40"
+        },
+        {
+          "nl": "vijftig",
+          "en": "50"
+        },
+        {
+          "nl": "zestig",
+          "en": "60"
+        },
+        {
+          "nl": "zeventig",
+          "en": "70"
+        },
+        {
+          "nl": "tachtig",
+          "en": "80"
+        },
+        {
+          "nl": "negentig",
+          "en": "90"
+        },
+        {
+          "nl": "honderd",
+          "en": "100"
+        }
+      ]
+    },
+    {
+      "title": "Backwards numbers",
+      "body": "Dutch says the **small number first**: *eenentwintig* is one-and-twenty, 21. Memory trick: like the old English nursery rhyme *four-and-twenty blackbirds*. Write the second number first when you hear one.",
+      "examples": [
+        {
+          "nl": "eenentwintig",
+          "en": "21"
+        },
+        {
+          "nl": "vijfendertig",
+          "en": "35"
+        },
+        {
+          "nl": "achtenveertig",
+          "en": "48"
+        },
+        {
+          "nl": "zesenzeventig",
+          "en": "76"
+        }
+      ]
+    },
+    {
+      "title": "Phone numbers",
+      "body": "Phone numbers are often said in pairs: *zes – twaalf – vierendertig* is 6 12 34. Write each group down as you hear it.",
+      "examples": [
+        {
+          "nl": "nul zes",
+          "en": "06"
+        },
+        {
+          "nl": "twaalf",
+          "en": "12"
+        },
+        {
+          "nl": "vierendertig",
+          "en": "34"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which number?",
+      "prompt": "Listen, then tap the number you heard.",
+      "items": [
+        {
+          "say": "eenentwintig",
+          "options": [
+            "12",
+            "21"
+          ],
+          "answer": "21"
+        },
+        {
+          "say": "vijfendertig",
+          "options": [
+            "35",
+            "53"
+          ],
+          "answer": "35"
+        },
+        {
+          "say": "veertig",
+          "options": [
+            "14",
+            "40"
+          ],
+          "answer": "40"
+        },
+        {
+          "say": "achtenveertig",
+          "options": [
+            "48",
+            "84"
+          ],
+          "answer": "48"
+        },
+        {
+          "say": "zestig",
+          "options": [
+            "16",
+            "60"
+          ],
+          "answer": "60"
+        },
+        {
+          "say": "tweeënnegentig",
+          "options": [
+            "29",
+            "92"
+          ],
+          "answer": "92"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the number.",
+      "items": [
+        {
+          "word": "twintig"
+        },
+        {
+          "word": "dertig"
+        },
+        {
+          "word": "honderd"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "U woont op nummer zesendertig?",
+        "voice": "f",
+        "who": "A receptionist",
+        "question": "Wat is het huisnummer?",
+        "options": [
+          "36",
+          "63",
+          "26"
+        ],
+        "answer": 0,
+        "explain": "\"zes-en-dertig\" is six-and-thirty: 36."
+      },
+      {
+        "scene": "Mijn vader is drieënzeventig jaar.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Hoe oud is de vader?",
+        "options": [
+          "37",
+          "73",
+          "83"
+        ],
+        "answer": 1,
+        "explain": "\"drie-en-zeventig\" is 73."
+      },
+      {
+        "scene": "Deze jas kost vijfenveertig euro.",
+        "voice": "f",
+        "who": "A shop assistant",
+        "question": "Hoeveel kost de jas?",
+        "options": [
+          "€ 45,-",
+          "€ 54,-",
+          "€ 40,-"
+        ],
+        "answer": 0,
+        "explain": "\"vijf-en-veertig\" is 45."
+      },
+      {
+        "scene": "Mijn nummer is nul zes, twaalf, vierendertig, zesenvijftig.",
+        "voice": "m",
+        "who": "A man on the phone",
+        "question": "Wat is het telefoonnummer?",
+        "options": [
+          "06 12 34 56",
+          "06 21 43 65",
+          "06 12 43 56"
+        ],
+        "answer": 0,
+        "explain": "12, then vier-en-dertig (34), then zes-en-vijftig (56)."
+      },
+      {
+        "scene": "Het huis kost tachtig euro per nacht.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Hoeveel kost het huis per nacht?",
+        "options": [
+          "€ 18,-",
+          "€ 80,-",
+          "€ 88,-"
+        ],
+        "answer": 1,
+        "explain": "\"tachtig\" is 80."
+      },
+      {
+        "scene": "Het examen duurt vijfenzestig minuten.",
+        "voice": "m",
+        "who": "A teacher",
+        "question": "Hoe lang duurt het examen?",
+        "options": [
+          "56 minuten",
+          "65 minuten",
+          "60 minuten"
+        ],
+        "answer": 1,
+        "explain": "\"vijf-en-zestig\" is 65. That is the length of the real Reading exam."
+      },
+      {
+        "scene": "De huur is zevenhonderd euro per maand.",
+        "voice": "f",
+        "who": "A landlord",
+        "question": "Hoeveel is de huur?",
+        "options": [
+          "€ 70,-",
+          "€ 700,-",
+          "€ 7000,-"
+        ],
+        "answer": 1,
+        "explain": "\"zevenhonderd\" is 700."
+      },
+      {
+        "scene": "De reparatie kost tweeëntwintig euro.",
+        "voice": "m",
+        "who": "A man at the bike shop",
+        "question": "Hoeveel kost de reparatie?",
+        "options": [
+          "€ 12,-",
+          "€ 22,-",
+          "€ 32,-"
+        ],
+        "answer": 1,
+        "explain": "\"twee-en-twintig\" is 22."
+      },
+      {
+        "scene": "In mijn straat staan negenendertig huizen.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Hoeveel huizen staan er in de straat?",
+        "options": [
+          "39",
+          "93",
+          "29"
+        ],
+        "answer": 0,
+        "explain": "\"negen-en-dertig\" is 39."
+      },
+      {
+        "scene": "U moet bus achtenvijftig nemen.",
+        "voice": "m",
+        "who": "A bus driver",
+        "question": "Welke bus moet u nemen?",
+        "options": [
+          "bus 58",
+          "bus 85",
+          "bus 48"
+        ],
+        "answer": 0,
+        "explain": "\"acht-en-vijftig\" is 58."
+      }
+    ]
+  }
+}

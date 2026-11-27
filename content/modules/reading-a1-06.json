@@ -1,0 +1,247 @@
+{
+  "id": "reading-a1-06",
+  "title": "Numbers, prices, times, dates 2",
+  "tutorial": [
+    {
+      "title": "The 24-hour clock",
+      "body": "Written times in the Netherlands use the 24-hour clock. A dot or colon separates hours and minutes. Take 12 off afternoon times to get the English time.",
+      "examples": [
+        {
+          "nl": "9.00 uur",
+          "en": "9 a.m."
+        },
+        {
+          "nl": "13.30 uur",
+          "en": "1:30 p.m."
+        },
+        {
+          "nl": "18.00 uur",
+          "en": "6 p.m."
+        },
+        {
+          "nl": "21.15 uur",
+          "en": "9:15 p.m."
+        }
+      ]
+    },
+    {
+      "title": "Parts of the day",
+      "body": "Signs and letters often name the part of the day.",
+      "examples": [
+        {
+          "nl": "'s ochtends",
+          "en": "in the morning"
+        },
+        {
+          "nl": "'s middags",
+          "en": "in the afternoon"
+        },
+        {
+          "nl": "'s avonds",
+          "en": "in the evening"
+        },
+        {
+          "nl": "'s nachts",
+          "en": "at night"
+        }
+      ]
+    },
+    {
+      "title": "Memory trick",
+      "body": "Afternoon starts at 12. Evening starts at about 18. Night starts at about midnight. *Middag* sounds like midday, and the afternoon comes after it.",
+      "examples": [
+        {
+          "nl": "van … tot …",
+          "en": "from … to …"
+        },
+        {
+          "nl": "vanaf",
+          "en": "from (onwards)"
+        },
+        {
+          "nl": "uiterlijk",
+          "en": "at the latest"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What time is it?",
+      "prompt": "Read the time, then tap the matching time.",
+      "items": [
+        {
+          "show": "14.00 uur",
+          "options": [
+            "2 p.m.",
+            "4 p.m."
+          ],
+          "answer": "2 p.m.",
+          "explain": "14 − 12 = 2"
+        },
+        {
+          "show": "19.30 uur",
+          "options": [
+            "7:30 p.m.",
+            "9:30 p.m."
+          ],
+          "answer": "7:30 p.m.",
+          "explain": ""
+        },
+        {
+          "show": "'s avonds",
+          "options": [
+            "in the evening",
+            "in the morning"
+          ],
+          "answer": "in the evening",
+          "explain": ""
+        },
+        {
+          "show": "vanaf 8.00 uur",
+          "options": [
+            "from 8 o'clock",
+            "until 8 o'clock"
+          ],
+          "answer": "from 8 o'clock",
+          "explain": ""
+        },
+        {
+          "show": "uiterlijk 17.00 uur",
+          "options": [
+            "at the latest 5 p.m.",
+            "after 5 p.m."
+          ],
+          "answer": "at the latest 5 p.m.",
+          "explain": ""
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Reading exam: read the short text, then answer the question. Read the question first, then look for the answer in the text.",
+    "pool": [
+      {
+        "text": "Huisartsenpraktijk\nSpreekuur: 8.00 – 10.00 uur\nBellen voor een afspraak: 10.00 – 12.00 uur",
+        "who": "A sign at the doctor",
+        "question": "Wanneer kunt u bellen voor een afspraak?",
+        "options": [
+          "van 8 tot 10 uur 's ochtends",
+          "van 10 tot 12 uur 's ochtends",
+          "van 10 tot 12 uur 's avonds"
+        ],
+        "answer": 1,
+        "explain": "Bellen voor een afspraak: 10.00 – 12.00."
+      },
+      {
+        "text": "Woensdag zijn de kinderen om 12.15 uur vrij.",
+        "who": "A note from school",
+        "question": "Hoe laat zijn de kinderen woensdag vrij?",
+        "options": [
+          "kwart over twaalf",
+          "kwart over twee",
+          "half een"
+        ],
+        "answer": 0,
+        "explain": "12.15 is a quarter past twelve."
+      },
+      {
+        "text": "Open: di t/m zo, 10.00 – 17.00 uur\nLaatste toegang: 16.30 uur",
+        "who": "A sign at a museum",
+        "question": "Wat is de laatste tijd om naar binnen te gaan?",
+        "options": [
+          "16.00 uur",
+          "16.30 uur",
+          "17.00 uur"
+        ],
+        "answer": 1,
+        "explain": "\"Laatste toegang\" is the last entry."
+      },
+      {
+        "text": "Werkzaamheden aan de lift: maandag van 13.00 tot 16.00 uur.",
+        "who": "A notice in an apartment building",
+        "question": "Wanneer werkt de lift maandag niet?",
+        "options": [
+          "'s ochtends",
+          "'s middags",
+          "'s avonds"
+        ],
+        "answer": 1,
+        "explain": "13.00 to 16.00 is the afternoon."
+      },
+      {
+        "text": "Zet uw container uiterlijk om 7.30 uur aan de straat.",
+        "who": "A letter from the gemeente",
+        "question": "Wanneer moet de container buiten staan?",
+        "options": [
+          "voor 7.30 uur",
+          "na 7.30 uur",
+          "om 17.30 uur"
+        ],
+        "answer": 0,
+        "explain": "\"uiterlijk\" means at the latest."
+      },
+      {
+        "text": "Openingstijden\nma t/m za 8.00 – 21.00 uur\nzo 12.00 – 18.00 uur",
+        "who": "A sign at a supermarket",
+        "question": "Tot hoe laat is de supermarkt op zondag open?",
+        "options": [
+          "tot 6 uur",
+          "tot 9 uur",
+          "tot 12 uur"
+        ],
+        "answer": 0,
+        "explain": "18.00 is 6 p.m."
+      },
+      {
+        "text": "Hoi! Het feest begint om 20.00 uur. Tot zaterdag!",
+        "who": "A text message",
+        "question": "Hoe laat begint het feest?",
+        "options": [
+          "om 8 uur 's avonds",
+          "om 8 uur 's ochtends",
+          "om 10 uur 's avonds"
+        ],
+        "answer": 0,
+        "explain": "20.00 is 8 in the evening."
+      },
+      {
+        "text": "Zwemles kinderen: elke woensdag 's middags",
+        "who": "A sign at a sports hall",
+        "question": "Wanneer is de zwemles?",
+        "options": [
+          "woensdagochtend",
+          "woensdagmiddag",
+          "woensdagavond"
+        ],
+        "answer": 1,
+        "explain": "'s middags is in the afternoon."
+      },
+      {
+        "text": "Treinkaartje Amsterdam – Utrecht\nGeldig: 3 maart, vanaf 9.00 uur",
+        "who": "A ticket",
+        "question": "Wanneer kunt u dit kaartje gebruiken?",
+        "options": [
+          "op 3 maart voor 9 uur",
+          "op 3 maart na 9 uur",
+          "de hele maand maart"
+        ],
+        "answer": 1,
+        "explain": "\"vanaf 9.00 uur\" means from 9 onwards."
+      },
+      {
+        "text": "Keuken open van 17.00 tot 21.30 uur",
+        "who": "A sign at a restaurant",
+        "question": "Hoe laat kunt u nog eten bestellen?",
+        "options": [
+          "tot 17.00 uur",
+          "tot 21.00 uur",
+          "tot 21.30 uur"
+        ],
+        "answer": 2,
+        "explain": "The kitchen closes at 21.30."
+      }
+    ]
+  }
+}

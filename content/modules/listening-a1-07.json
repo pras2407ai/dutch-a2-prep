@@ -1,0 +1,316 @@
+{
+  "id": "listening-a1-07",
+  "title": "Numbers and times you hear 1",
+  "tutorial": [
+    {
+      "title": "Numbers 1 to 12",
+      "body": "Learn these by ear first. Many are close to English or German.",
+      "examples": [
+        {
+          "nl": "een",
+          "en": "one"
+        },
+        {
+          "nl": "twee",
+          "en": "two"
+        },
+        {
+          "nl": "drie",
+          "en": "three"
+        },
+        {
+          "nl": "vier",
+          "en": "four"
+        },
+        {
+          "nl": "vijf",
+          "en": "five"
+        },
+        {
+          "nl": "zes",
+          "en": "six"
+        },
+        {
+          "nl": "zeven",
+          "en": "seven"
+        },
+        {
+          "nl": "acht",
+          "en": "eight"
+        },
+        {
+          "nl": "negen",
+          "en": "nine"
+        },
+        {
+          "nl": "tien",
+          "en": "ten"
+        },
+        {
+          "nl": "elf",
+          "en": "eleven"
+        },
+        {
+          "nl": "twaalf",
+          "en": "twelve"
+        }
+      ]
+    },
+    {
+      "title": "13 to 19 end in -tien",
+      "body": "Like English *-teen*. Careful: **veertien** (14) and **veertig** (40) sound alike. *-tien* is teen, *-tig* is ty.",
+      "examples": [
+        {
+          "nl": "dertien",
+          "en": "13"
+        },
+        {
+          "nl": "veertien",
+          "en": "14"
+        },
+        {
+          "nl": "vijftien",
+          "en": "15"
+        },
+        {
+          "nl": "zestien",
+          "en": "16"
+        },
+        {
+          "nl": "achttien",
+          "en": "18"
+        },
+        {
+          "nl": "negentien",
+          "en": "19"
+        }
+      ]
+    },
+    {
+      "title": "Hearing prices",
+      "body": "People say prices as *euro* plus the cents number. *Twee euro vijftig* is €2.50.",
+      "examples": [
+        {
+          "nl": "twee euro vijftig",
+          "en": "€2.50"
+        },
+        {
+          "nl": "vijf euro",
+          "en": "€5"
+        },
+        {
+          "nl": "negen euro negentig",
+          "en": "€9.90"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which number?",
+      "prompt": "Listen, then tap the number you heard.",
+      "items": [
+        {
+          "say": "drie",
+          "options": [
+            "3",
+            "13"
+          ],
+          "answer": "3"
+        },
+        {
+          "say": "veertien",
+          "options": [
+            "14",
+            "40"
+          ],
+          "answer": "14"
+        },
+        {
+          "say": "zeven",
+          "options": [
+            "7",
+            "17"
+          ],
+          "answer": "7"
+        },
+        {
+          "say": "achttien",
+          "options": [
+            "8",
+            "18"
+          ],
+          "answer": "18"
+        },
+        {
+          "say": "twaalf",
+          "options": [
+            "2",
+            "12"
+          ],
+          "answer": "12"
+        },
+        {
+          "say": "negen",
+          "options": [
+            "9",
+            "19"
+          ],
+          "answer": "9"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the number.",
+      "items": [
+        {
+          "word": "drie"
+        },
+        {
+          "word": "zeven"
+        },
+        {
+          "word": "twaalf"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "Dat is dan drie euro vijftig.",
+        "voice": "f",
+        "who": "A cashier",
+        "question": "Hoeveel moet de klant betalen?",
+        "options": [
+          "€ 3,50",
+          "€ 3,15",
+          "€ 13,50"
+        ],
+        "answer": 0,
+        "explain": "\"drie euro vijftig\" is €3.50."
+      },
+      {
+        "scene": "Een kilo appels kost twee euro.",
+        "voice": "m",
+        "who": "A market seller",
+        "question": "Hoeveel kost een kilo appels?",
+        "options": [
+          "€ 1,-",
+          "€ 2,-",
+          "€ 12,-"
+        ],
+        "answer": 1,
+        "explain": "\"twee euro\" is €2."
+      },
+      {
+        "scene": "U woont op nummer veertien, toch?",
+        "voice": "f",
+        "who": "A receptionist",
+        "question": "Op welk nummer woont de man?",
+        "options": [
+          "4",
+          "14",
+          "40"
+        ],
+        "answer": 1,
+        "explain": "\"veertien\" is 14. Forty would be veertig."
+      },
+      {
+        "scene": "Mijn dochter is zes en mijn zoon is negen.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Hoe oud is de zoon?",
+        "options": [
+          "6",
+          "9",
+          "19"
+        ],
+        "answer": 1,
+        "explain": "The zoon (son) is negen (9)."
+      },
+      {
+        "scene": "Twee koffie en één thee. Dat is zeven euro.",
+        "voice": "f",
+        "who": "A waitress",
+        "question": "Hoeveel kost het?",
+        "options": [
+          "€ 2,-",
+          "€ 7,-",
+          "€ 17,-"
+        ],
+        "answer": 1,
+        "explain": "\"zeven euro\" is €7."
+      },
+      {
+        "scene": "Neem bus elf naar het centrum.",
+        "voice": "m",
+        "who": "A bus driver",
+        "question": "Welke bus gaat naar het centrum?",
+        "options": [
+          "bus 1",
+          "bus 11",
+          "bus 12"
+        ],
+        "answer": 1,
+        "explain": "\"elf\" is eleven."
+      },
+      {
+        "scene": "Er komen vijftien mensen op het feest.",
+        "voice": "f",
+        "who": "A woman at a party",
+        "question": "Hoeveel mensen komen er op het feest?",
+        "options": [
+          "5",
+          "15",
+          "50"
+        ],
+        "answer": 1,
+        "explain": "\"vijftien\" is 15."
+      },
+      {
+        "scene": "Deze schoenen kosten negentien euro.",
+        "voice": "m",
+        "who": "A shop assistant",
+        "question": "Hoeveel kosten de schoenen?",
+        "options": [
+          "€ 9,-",
+          "€ 19,-",
+          "€ 90,-"
+        ],
+        "answer": 1,
+        "explain": "\"negentien\" is 19."
+      },
+      {
+        "scene": "Er zitten twaalf kinderen in de klas.",
+        "voice": "f",
+        "who": "A teacher",
+        "question": "Hoeveel kinderen zitten er in de klas?",
+        "options": [
+          "2",
+          "12",
+          "20"
+        ],
+        "answer": 1,
+        "explain": "\"twaalf\" is 12."
+      },
+      {
+        "scene": "U staat in de rij. U bent nummer acht.",
+        "voice": "m",
+        "who": "A man at the counter",
+        "question": "Welk nummer heeft de klant?",
+        "options": [
+          "8",
+          "18",
+          "80"
+        ],
+        "answer": 0,
+        "explain": "\"acht\" is 8."
+      }
+    ]
+  }
+}

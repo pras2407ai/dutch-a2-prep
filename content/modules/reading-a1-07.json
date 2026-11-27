@@ -1,0 +1,259 @@
+{
+  "id": "reading-a1-07",
+  "title": "Numbers, prices, times, dates 3",
+  "tutorial": [
+    {
+      "title": "Writing dates",
+      "body": "Dutch dates put the **day first**, then the month: *3-4* is 3 April, not 4 March. Months have no capital letter.",
+      "examples": [
+        {
+          "nl": "3 april",
+          "en": "3 April"
+        },
+        {
+          "nl": "12-05-2027",
+          "en": "12 May 2027"
+        },
+        {
+          "nl": "dinsdag 3 maart",
+          "en": "Tuesday 3 March"
+        }
+      ]
+    },
+    {
+      "title": "The months",
+      "body": "Most months look like English. Watch out for these: **mei, juni, juli, oktober** and **maart**.",
+      "examples": [
+        {
+          "nl": "januari",
+          "en": "January"
+        },
+        {
+          "nl": "maart",
+          "en": "March"
+        },
+        {
+          "nl": "mei",
+          "en": "May"
+        },
+        {
+          "nl": "juni",
+          "en": "June"
+        },
+        {
+          "nl": "juli",
+          "en": "July"
+        },
+        {
+          "nl": "augustus",
+          "en": "August"
+        }
+      ]
+    },
+    {
+      "title": "Words around dates",
+      "body": "These help you work out when something happens.",
+      "examples": [
+        {
+          "nl": "vandaag",
+          "en": "today"
+        },
+        {
+          "nl": "morgen",
+          "en": "tomorrow"
+        },
+        {
+          "nl": "volgende week",
+          "en": "next week"
+        },
+        {
+          "nl": "elke",
+          "en": "every"
+        },
+        {
+          "nl": "tot en met (t/m)",
+          "en": "up to and including"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which date?",
+      "prompt": "Read the date, then tap what it means.",
+      "items": [
+        {
+          "show": "5-6-2027",
+          "options": [
+            "5 June",
+            "6 May"
+          ],
+          "answer": "5 June",
+          "explain": "Day first, then month."
+        },
+        {
+          "show": "1 mei",
+          "options": [
+            "1 May",
+            "1 March"
+          ],
+          "answer": "1 May",
+          "explain": ""
+        },
+        {
+          "show": "juli",
+          "options": [
+            "July",
+            "June"
+          ],
+          "answer": "July",
+          "explain": ""
+        },
+        {
+          "show": "ma 2 t/m vr 6 juni",
+          "options": [
+            "2 to 6 June",
+            "only 2 and 6 June"
+          ],
+          "answer": "2 to 6 June",
+          "explain": "t/m = up to and including"
+        },
+        {
+          "show": "volgende week",
+          "options": [
+            "next week",
+            "last week"
+          ],
+          "answer": "next week",
+          "explain": ""
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Reading exam: read the short text, then answer the question. Read the question first, then look for the answer in the text.",
+    "pool": [
+      {
+        "text": "Studiedag: maandag 14 april. De kinderen zijn vrij.",
+        "who": "A letter from school",
+        "question": "Wanneer zijn de kinderen vrij?",
+        "options": [
+          "op 4 april",
+          "op 14 april",
+          "op 14 augustus"
+        ],
+        "answer": 1,
+        "explain": "\"maandag 14 april\"."
+      },
+      {
+        "text": "Afspraak tandarts\n12-06-2027 om 9.15 uur",
+        "who": "An appointment card",
+        "question": "Wanneer is de afspraak?",
+        "options": [
+          "12 juni",
+          "6 december",
+          "12 juli"
+        ],
+        "answer": 0,
+        "explain": "Day first: 12-06 is 12 June."
+      },
+      {
+        "text": "Van 1 juli t/m 31 augustus zijn wij op zaterdag gesloten.",
+        "who": "A notice at the library",
+        "question": "Wanneer is de bibliotheek op zaterdag dicht?",
+        "options": [
+          "in juni",
+          "in juli en augustus",
+          "in september"
+        ],
+        "answer": 1,
+        "explain": "1 July up to and including 31 August."
+      },
+      {
+        "text": "Op 25 en 26 december zijn wij gesloten.",
+        "who": "A sign at a shop",
+        "question": "Wanneer is de winkel dicht?",
+        "options": [
+          "met kerst",
+          "met oud en nieuw",
+          "met Pasen"
+        ],
+        "answer": 0,
+        "explain": "25 and 26 December are Christmas (kerst)."
+      },
+      {
+        "text": "Ik ben er volgende week niet. Ik ben terug op maandag 10 maart.",
+        "who": "A text message",
+        "question": "Wanneer is de schrijver terug?",
+        "options": [
+          "op 10 mei",
+          "op 10 maart",
+          "volgende week"
+        ],
+        "answer": 1,
+        "explain": "\"terug op maandag 10 maart\"."
+      },
+      {
+        "text": "Uw paspoort is geldig tot 03-02-2029.",
+        "who": "A letter from the gemeente",
+        "question": "Tot wanneer is het paspoort geldig?",
+        "options": [
+          "tot 3 februari 2029",
+          "tot 2 maart 2029",
+          "tot 3 december 2029"
+        ],
+        "answer": 0,
+        "explain": "Day first: 03-02 is 3 February."
+      },
+      {
+        "text": "Elke eerste woensdag van de maand: koffieochtend voor de buren.",
+        "who": "A notice in the hall",
+        "question": "Hoe vaak is er een koffieochtend?",
+        "options": [
+          "elke woensdag",
+          "één keer per maand",
+          "één keer per jaar"
+        ],
+        "answer": 1,
+        "explain": "Only the first Wednesday of each month."
+      },
+      {
+        "text": "Rommelmarkt\nzaterdag 7 september\n10.00 – 15.00 uur",
+        "who": "A poster",
+        "question": "Wanneer is de rommelmarkt?",
+        "options": [
+          "op 7 september",
+          "op 17 september",
+          "op 7 december"
+        ],
+        "answer": 0,
+        "explain": "\"zaterdag 7 september\"."
+      },
+      {
+        "text": "Zomervakantie: 19 juli t/m 31 augustus",
+        "who": "A school calendar",
+        "question": "Wanneer begint de zomervakantie?",
+        "options": [
+          "op 19 juni",
+          "op 19 juli",
+          "op 31 augustus"
+        ],
+        "answer": 1,
+        "explain": "It runs from 19 July."
+      },
+      {
+        "text": "Let op: van ma 3 t/m vr 7 maart gesloten wegens onderhoud.",
+        "who": "A sign on the swimming pool",
+        "question": "Op welke dag is het zwembad open?",
+        "options": [
+          "dinsdag 4 maart",
+          "donderdag 6 maart",
+          "zaterdag 8 maart"
+        ],
+        "answer": 2,
+        "explain": "It is closed 3 to 7 March, so 8 March is open."
+      }
+    ]
+  }
+}

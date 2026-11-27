@@ -1,0 +1,256 @@
+{
+  "id": "listening-a1-09",
+  "title": "Numbers and times you hear 3",
+  "tutorial": [
+    {
+      "title": "Saying the time",
+      "body": "In speech, Dutch uses the 12-hour clock. **uur** means o'clock. **kwart over** is quarter past, **kwart voor** is quarter to.",
+      "examples": [
+        {
+          "nl": "drie uur",
+          "en": "three o'clock"
+        },
+        {
+          "nl": "kwart over drie",
+          "en": "quarter past three"
+        },
+        {
+          "nl": "kwart voor drie",
+          "en": "quarter to three"
+        }
+      ]
+    },
+    {
+      "title": "Half means half TO",
+      "body": "This is the big trap. **half vier** is not half past four. It is **3:30**, half an hour *towards* four. Memory trick: half-way to four.",
+      "examples": [
+        {
+          "nl": "half vier",
+          "en": "3:30"
+        },
+        {
+          "nl": "half negen",
+          "en": "8:30"
+        },
+        {
+          "nl": "half een",
+          "en": "12:30"
+        }
+      ]
+    },
+    {
+      "title": "Minutes around half",
+      "body": "Around half past, Dutch counts from the half: *tien over half vier* is 3:40, *vijf voor half vier* is 3:25.",
+      "examples": [
+        {
+          "nl": "tien over half vier",
+          "en": "3:40"
+        },
+        {
+          "nl": "vijf voor half vier",
+          "en": "3:25"
+        },
+        {
+          "nl": "tien over drie",
+          "en": "3:10"
+        },
+        {
+          "nl": "tien voor vier",
+          "en": "3:50"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What time?",
+      "prompt": "Listen, then tap the time you heard.",
+      "items": [
+        {
+          "say": "half vier",
+          "options": [
+            "3:30",
+            "4:30"
+          ],
+          "answer": "3:30"
+        },
+        {
+          "say": "kwart over twee",
+          "options": [
+            "2:15",
+            "1:45"
+          ],
+          "answer": "2:15"
+        },
+        {
+          "say": "kwart voor zes",
+          "options": [
+            "5:45",
+            "6:15"
+          ],
+          "answer": "5:45"
+        },
+        {
+          "say": "half negen",
+          "options": [
+            "8:30",
+            "9:30"
+          ],
+          "answer": "8:30"
+        },
+        {
+          "say": "tien over half drie",
+          "options": [
+            "2:40",
+            "3:10"
+          ],
+          "answer": "2:40"
+        },
+        {
+          "say": "vijf voor half acht",
+          "options": [
+            "7:25",
+            "7:35"
+          ],
+          "answer": "7:25"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "U kunt komen om half drie.",
+        "voice": "f",
+        "who": "A doctor's assistant",
+        "question": "Hoe laat is de afspraak?",
+        "options": [
+          "2.30 uur",
+          "3.30 uur",
+          "3.00 uur"
+        ],
+        "answer": 0,
+        "explain": "\"half drie\" is 2:30."
+      },
+      {
+        "scene": "De vergadering begint om kwart over negen.",
+        "voice": "m",
+        "who": "A colleague",
+        "question": "Hoe laat begint de vergadering?",
+        "options": [
+          "8.45 uur",
+          "9.15 uur",
+          "9.45 uur"
+        ],
+        "answer": 1,
+        "explain": "\"kwart over negen\" is 9:15."
+      },
+      {
+        "scene": "De trein naar Zwolle vertrekt om kwart voor vijf.",
+        "voice": "f",
+        "who": "An announcement",
+        "question": "Hoe laat vertrekt de trein?",
+        "options": [
+          "4.45 uur",
+          "5.15 uur",
+          "5.45 uur"
+        ],
+        "answer": 0,
+        "explain": "\"kwart voor vijf\" is 4:45."
+      },
+      {
+        "scene": "De school is om half vier uit.",
+        "voice": "m",
+        "who": "A father",
+        "question": "Hoe laat is de school uit?",
+        "options": [
+          "3.30 uur",
+          "4.30 uur",
+          "4.00 uur"
+        ],
+        "answer": 0,
+        "explain": "\"half vier\" is 3:30."
+      },
+      {
+        "scene": "De film begint om tien over half acht.",
+        "voice": "f",
+        "who": "A friend",
+        "question": "Hoe laat begint de film?",
+        "options": [
+          "7.40 uur",
+          "8.10 uur",
+          "7.10 uur"
+        ],
+        "answer": 0,
+        "explain": "\"tien over half acht\" is 7:40."
+      },
+      {
+        "scene": "Wij gaan vandaag om zes uur dicht.",
+        "voice": "m",
+        "who": "A shop assistant",
+        "question": "Hoe laat gaat de winkel dicht?",
+        "options": [
+          "5.00 uur",
+          "6.00 uur",
+          "6.30 uur"
+        ],
+        "answer": 1,
+        "explain": "\"zes uur\" is six o'clock."
+      },
+      {
+        "scene": "De les duurt van negen tot half elf.",
+        "voice": "f",
+        "who": "A teacher",
+        "question": "Hoe laat is de les afgelopen?",
+        "options": [
+          "10.30 uur",
+          "11.30 uur",
+          "11.00 uur"
+        ],
+        "answer": 0,
+        "explain": "\"half elf\" is 10:30."
+      },
+      {
+        "scene": "Ik ben er om vijf voor half twee.",
+        "voice": "m",
+        "who": "A man on the phone",
+        "question": "Hoe laat is de man er?",
+        "options": [
+          "1.25 uur",
+          "1.35 uur",
+          "2.25 uur"
+        ],
+        "answer": 0,
+        "explain": "\"vijf voor half twee\" is 1:25."
+      },
+      {
+        "scene": "De bus komt om tien over zeven.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Hoe laat komt de bus?",
+        "options": [
+          "6.50 uur",
+          "7.10 uur",
+          "7.40 uur"
+        ],
+        "answer": 1,
+        "explain": "\"tien over zeven\" is 7:10."
+      },
+      {
+        "scene": "Het eten is om half zes klaar.",
+        "voice": "m",
+        "who": "A cook",
+        "question": "Hoe laat is het eten klaar?",
+        "options": [
+          "5.30 uur",
+          "6.30 uur",
+          "6.00 uur"
+        ],
+        "answer": 0,
+        "explain": "\"half zes\" is 5:30."
+      }
+    ]
+  }
+}

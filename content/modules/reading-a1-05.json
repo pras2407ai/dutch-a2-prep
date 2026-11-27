@@ -1,0 +1,243 @@
+{
+  "id": "reading-a1-05",
+  "title": "Numbers, prices, times, dates 1",
+  "tutorial": [
+    {
+      "title": "Prices use a comma",
+      "body": "In Dutch, cents come after a **comma**, not a dot. *€ 2,50* is two euros fifty. A dash means no cents: *€ 3,-* is exactly three euros.",
+      "examples": [
+        {
+          "nl": "€ 2,50",
+          "en": "two euros fifty"
+        },
+        {
+          "nl": "€ 3,-",
+          "en": "three euros"
+        },
+        {
+          "nl": "€ 0,99",
+          "en": "ninety-nine cents"
+        }
+      ]
+    },
+    {
+      "title": "Words on price tags",
+      "body": "Shops show what the price is for.",
+      "examples": [
+        {
+          "nl": "per stuk",
+          "en": "each"
+        },
+        {
+          "nl": "per kilo",
+          "en": "per kilo"
+        },
+        {
+          "nl": "2 halen, 1 betalen",
+          "en": "buy one, get one free"
+        },
+        {
+          "nl": "van … voor …",
+          "en": "was … now …"
+        },
+        {
+          "nl": "gratis",
+          "en": "free"
+        }
+      ]
+    },
+    {
+      "title": "Memory trick",
+      "body": "**2 halen, 1 betalen**: *halen* is to fetch, *betalen* is to pay. Fetch two, pay for one. **Van € 10 voor € 7**: *van* is the old price, *voor* is the new one.",
+      "examples": [
+        {
+          "nl": "van € 10,- voor € 7,-",
+          "en": "was €10, now €7"
+        },
+        {
+          "nl": "aanbieding",
+          "en": "special offer"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What does it cost?",
+      "prompt": "Read the price tag, then tap the right amount.",
+      "items": [
+        {
+          "show": "€ 4,75",
+          "options": [
+            "€4.75",
+            "€475"
+          ],
+          "answer": "€4.75",
+          "explain": "The comma separates euros and cents."
+        },
+        {
+          "show": "€ 12,-",
+          "options": [
+            "€12.00",
+            "€1.20"
+          ],
+          "answer": "€12.00",
+          "explain": "A dash means no cents."
+        },
+        {
+          "show": "Appels € 2,- per kilo",
+          "options": [
+            "€2 for one kilo",
+            "€2 for one apple"
+          ],
+          "answer": "€2 for one kilo",
+          "explain": ""
+        },
+        {
+          "show": "2 halen, 1 betalen",
+          "options": [
+            "buy 2, pay for 1",
+            "buy 1, get 2 off"
+          ],
+          "answer": "buy 2, pay for 1",
+          "explain": ""
+        },
+        {
+          "show": "van € 20,- voor € 15,-",
+          "options": [
+            "now €15",
+            "now €20"
+          ],
+          "answer": "now €15",
+          "explain": "\"voor\" is the new price."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Reading exam: read the short text, then answer the question. Read the question first, then look for the answer in the text.",
+    "pool": [
+      {
+        "text": "Tomaten\n€ 1,99 per kilo",
+        "who": "A price tag at the market",
+        "question": "Hoeveel kost één kilo tomaten?",
+        "options": [
+          "€ 1,99",
+          "€ 19,90",
+          "€ 0,99"
+        ],
+        "answer": 0,
+        "explain": "One kilo costs €1.99."
+      },
+      {
+        "text": "Koffie 500 gram\n2 halen, 1 betalen\n€ 5,49",
+        "who": "An offer in a supermarket",
+        "question": "U neemt 2 pakken koffie. Hoeveel betaalt u?",
+        "options": [
+          "€ 5,49",
+          "€ 10,98",
+          "€ 2,75"
+        ],
+        "answer": 0,
+        "explain": "Fetch 2, pay for 1: you pay €5.49."
+      },
+      {
+        "text": "Alle T-shirts\nvan € 15,- voor € 10,-",
+        "who": "A sign in a clothes shop",
+        "question": "Hoeveel kost een T-shirt nu?",
+        "options": [
+          "€ 15,-",
+          "€ 10,-",
+          "€ 5,-"
+        ],
+        "answer": 1,
+        "explain": "\"voor € 10\" is the new price."
+      },
+      {
+        "text": "Koffie € 2,80\nThee € 2,50\nAppeltaart € 3,90",
+        "who": "A sign at a café",
+        "question": "Wat is het goedkoopst?",
+        "options": [
+          "koffie",
+          "thee",
+          "appeltaart"
+        ],
+        "answer": 1,
+        "explain": "Tea is €2.50, the lowest price."
+      },
+      {
+        "text": "Entree\nVolwassenen € 6,-\nKinderen t/m 12 jaar € 4,-\nKinderen onder 3 jaar gratis",
+        "who": "A sign at the swimming pool",
+        "question": "Hoeveel betaalt een kind van 2 jaar?",
+        "options": [
+          "niets",
+          "€ 4,-",
+          "€ 6,-"
+        ],
+        "answer": 0,
+        "explain": "Under 3 is gratis (free)."
+      },
+      {
+        "text": "Broodjes € 0,75 per stuk",
+        "who": "A price tag",
+        "question": "U koopt 4 broodjes. Hoeveel betaalt u?",
+        "options": [
+          "€ 0,75",
+          "€ 3,-",
+          "€ 7,50"
+        ],
+        "answer": 1,
+        "explain": "4 × €0.75 = €3.00."
+      },
+      {
+        "text": "Fiets huren\n€ 12,50 per dag\n€ 50,- per week",
+        "who": "A sign at the bike shop",
+        "question": "Hoeveel kost een fiets voor één dag?",
+        "options": [
+          "€ 12,50",
+          "€ 50,-",
+          "€ 125,-"
+        ],
+        "answer": 0,
+        "explain": "\"per dag\" is per day."
+      },
+      {
+        "text": "Dinsdag: alle films € 7,50\nAndere dagen: € 11,-",
+        "who": "A sign at a cinema",
+        "question": "Op welke dag is de film goedkoper?",
+        "options": [
+          "op maandag",
+          "op dinsdag",
+          "op zaterdag"
+        ],
+        "answer": 1,
+        "explain": "On Tuesday every film is €7.50."
+      },
+      {
+        "text": "Bloemen\n1 bos € 4,-\n3 bossen € 10,-",
+        "who": "A sign at the market",
+        "question": "U koopt 3 bossen bloemen. Hoeveel betaalt u?",
+        "options": [
+          "€ 4,-",
+          "€ 10,-",
+          "€ 12,-"
+        ],
+        "answer": 1,
+        "explain": "Three bunches cost €10."
+      },
+      {
+        "text": "Fietsenstalling: eerste 24 uur gratis. Daarna € 1,35 per dag.",
+        "who": "A sign at the station",
+        "question": "Wat kost de fietsenstalling voor de eerste 24 uur?",
+        "options": [
+          "niets",
+          "€ 1,35",
+          "€ 24,-"
+        ],
+        "answer": 0,
+        "explain": "The first 24 hours are gratis."
+      }
+    ]
+  }
+}

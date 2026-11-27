@@ -1,0 +1,276 @@
+{
+  "id": "listening-a1-10",
+  "title": "Numbers and times you hear 4",
+  "tutorial": [
+    {
+      "title": "Days of the week",
+      "body": "Days have no capital letter in Dutch. Most end in **-dag**.",
+      "examples": [
+        {
+          "nl": "maandag",
+          "en": "Monday"
+        },
+        {
+          "nl": "dinsdag",
+          "en": "Tuesday"
+        },
+        {
+          "nl": "woensdag",
+          "en": "Wednesday"
+        },
+        {
+          "nl": "donderdag",
+          "en": "Thursday"
+        },
+        {
+          "nl": "vrijdag",
+          "en": "Friday"
+        },
+        {
+          "nl": "zaterdag",
+          "en": "Saturday"
+        },
+        {
+          "nl": "zondag",
+          "en": "Sunday"
+        }
+      ]
+    },
+    {
+      "title": "Memory trick",
+      "body": "**Donderdag** is Thor's day: *donder* means thunder. **Woensdag** is Woden's day, like Wednesday. **Vrijdag** sounds like Friday.",
+      "examples": [
+        {
+          "nl": "het weekend",
+          "en": "the weekend"
+        },
+        {
+          "nl": "door de week",
+          "en": "on weekdays"
+        }
+      ]
+    },
+    {
+      "title": "Dates out loud",
+      "body": "Dates are said with *de* and an ordinal: *de eerste* (1st), *de tweede* (2nd), *de derde* (3rd), then *-de* or *-ste*.",
+      "examples": [
+        {
+          "nl": "de eerste mei",
+          "en": "1 May"
+        },
+        {
+          "nl": "de derde maart",
+          "en": "3 March"
+        },
+        {
+          "nl": "de twintigste juni",
+          "en": "20 June"
+        },
+        {
+          "nl": "de achtste april",
+          "en": "8 April"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which day?",
+      "prompt": "Listen, then tap the day you heard.",
+      "items": [
+        {
+          "say": "dinsdag",
+          "options": [
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": "Tuesday"
+        },
+        {
+          "say": "donderdag",
+          "options": [
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": "Thursday"
+        },
+        {
+          "say": "woensdag",
+          "options": [
+            "Wednesday",
+            "Monday"
+          ],
+          "answer": "Wednesday"
+        },
+        {
+          "say": "zaterdag",
+          "options": [
+            "Saturday",
+            "Sunday"
+          ],
+          "answer": "Saturday"
+        },
+        {
+          "say": "vrijdag",
+          "options": [
+            "Friday",
+            "Wednesday"
+          ],
+          "answer": "Friday"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the day.",
+      "items": [
+        {
+          "word": "maandag"
+        },
+        {
+          "word": "woensdag"
+        },
+        {
+          "word": "zaterdag"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "Uw afspraak is op donderdag om tien uur.",
+        "voice": "f",
+        "who": "A receptionist",
+        "question": "Wanneer is de afspraak?",
+        "options": [
+          "dinsdag om tien uur",
+          "donderdag om tien uur",
+          "donderdag om twee uur"
+        ],
+        "answer": 1,
+        "explain": "\"donderdag\" is Thursday."
+      },
+      {
+        "scene": "Ik werk niet op woensdag.",
+        "voice": "m",
+        "who": "A colleague",
+        "question": "Wanneer werkt de man niet?",
+        "options": [
+          "op maandag",
+          "op woensdag",
+          "op vrijdag"
+        ],
+        "answer": 1,
+        "explain": "\"woensdag\" is Wednesday."
+      },
+      {
+        "scene": "Mijn verjaardag is op de vijfde mei.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wanneer is de verjaardag?",
+        "options": [
+          "op 5 maart",
+          "op 5 mei",
+          "op 15 mei"
+        ],
+        "answer": 1,
+        "explain": "\"de vijfde mei\" is 5 May."
+      },
+      {
+        "scene": "We gaan op de twintigste juli op vakantie.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Wanneer gaan ze op vakantie?",
+        "options": [
+          "op 20 juni",
+          "op 20 juli",
+          "op 12 juli"
+        ],
+        "answer": 1,
+        "explain": "\"de twintigste juli\" is 20 July."
+      },
+      {
+        "scene": "Het schoolreisje is op vrijdag de achtste juni.",
+        "voice": "f",
+        "who": "A teacher",
+        "question": "Wanneer is het schoolreisje?",
+        "options": [
+          "vrijdag 8 juni",
+          "vrijdag 18 juni",
+          "donderdag 8 juni"
+        ],
+        "answer": 0,
+        "explain": "\"vrijdag de achtste juni\" is Friday 8 June."
+      },
+      {
+        "scene": "De markt is elke zaterdag op het plein.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Wanneer is de markt?",
+        "options": [
+          "elke zondag",
+          "elke zaterdag",
+          "elke vrijdag"
+        ],
+        "answer": 1,
+        "explain": "\"elke zaterdag\" is every Saturday."
+      },
+      {
+        "scene": "De schilder komt op dinsdag de derde.",
+        "voice": "f",
+        "who": "A landlady",
+        "question": "Wanneer komt de schilder?",
+        "options": [
+          "dinsdag de derde",
+          "donderdag de derde",
+          "dinsdag de dertiende"
+        ],
+        "answer": 0,
+        "explain": "\"dinsdag de derde\" is Tuesday the 3rd."
+      },
+      {
+        "scene": "Op zondag zijn wij gesloten.",
+        "voice": "m",
+        "who": "A shop assistant",
+        "question": "Wanneer is de winkel dicht?",
+        "options": [
+          "op zaterdag",
+          "op zondag",
+          "op maandag"
+        ],
+        "answer": 1,
+        "explain": "\"zondag\" is Sunday."
+      },
+      {
+        "scene": "Ik begin op de eerste september met mijn nieuwe baan.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wanneer begint de vrouw met haar nieuwe baan?",
+        "options": [
+          "op 1 september",
+          "op 1 november",
+          "op 3 september"
+        ],
+        "answer": 0,
+        "explain": "\"de eerste september\" is 1 September."
+      },
+      {
+        "scene": "We hebben les op maandag en op donderdag.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Op welke dagen hebben ze les?",
+        "options": [
+          "maandag en dinsdag",
+          "maandag en donderdag",
+          "woensdag en donderdag"
+        ],
+        "answer": 1,
+        "explain": "\"maandag en donderdag\"."
+      }
+    ]
+  }
+}

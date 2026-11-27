@@ -3,8 +3,24 @@
 // content file exists in content/modules/ and its id is listed in AVAILABLE.
 
 export const AVAILABLE = new Set([
-  'listening-a1-01', 'listening-a1-02', 'listening-a1-03', 'listening-a1-04', 'listening-a1-05', 'listening-a1-06',
-  'reading-a1-01', 'reading-a1-02', 'reading-a1-03', 'reading-a1-04',
+  'listening-a1-01',
+  'listening-a1-02',
+  'listening-a1-03',
+  'listening-a1-04',
+  'listening-a1-05',
+  'listening-a1-06',
+  'listening-a1-07',
+  'listening-a1-08',
+  'listening-a1-09',
+  'listening-a1-10',
+  'reading-a1-01',
+  'reading-a1-02',
+  'reading-a1-03',
+  'reading-a1-04',
+  'reading-a1-05',
+  'reading-a1-06',
+  'reading-a1-07',
+  'reading-a1-08',
 ]);
 
 export const PASS_MARK = 4; // out of 5

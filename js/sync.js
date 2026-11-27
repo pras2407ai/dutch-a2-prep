@@ -5,7 +5,7 @@ import * as store from './store.js';
 export const enabled = () => !!(SUPABASE_URL && SUPABASE_KEY);
 
 function headers() {
-  return { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, 'Content-Type': 'application/json' };
+  return { apikey: SUPABASE_KEY, 'Content-Type': 'application/json' };
 }
 
 async function rpc(fn, body) {

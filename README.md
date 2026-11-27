@@ -36,7 +36,7 @@ Open the site in Safari, tap **Share**, then **Add to Home Screen**.
 
 ## Setting up the shared board
 
-1. Create a Supabase project and run `supabase/schema.sql`.
+1. Supabase project "Dutch A2 Prep" (eu-central-1) has `supabase/schema.sql` applied, and `js/config.js` points to it. To recreate it: make a project and run `supabase/schema.sql`.
 2. Set the household code with the `insert into household …` line at the end of the schema.
 3. Put the project URL and publishable key in `js/config.js`.
 

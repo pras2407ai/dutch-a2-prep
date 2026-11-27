@@ -3,6 +3,29 @@
 // the phone's own Dutch voice reads the text so every screen still works.
 
 let current = null;
+let manifest = null;
+
+// audio/manifest.json maps "voice|text" to an mp3 made by scripts/make-audio.mjs.
+async function getManifest() {
+  if (manifest) return manifest;
+  try {
+    const r = await fetch('audio/manifest.json', { cache: 'no-cache' });
+    manifest = r.ok ? await r.json() : {};
+  } catch { manifest = {}; }
+  return manifest;
+}
+
+async function fileFor(item) {
+  if (item.audio) return item.audio;
+  return (await getManifest())[`${item.voice || 'f'}|${item.text}`] || null;
+}
+
+// Download a module's audio ahead of time, so it plays offline later.
+export async function prefetch(items) {
+  const files = new Set();
+  for (const it of items) { const f = await fileFor(it); if (f) files.add(f); }
+  await Promise.all([...files].map((f) => fetch(`audio/${f}`).catch(() => {})));
+}
 
 function pickVoice() {
   const voices = speechSynthesis.getVoices().filter((v) => v.lang?.toLowerCase().startsWith('nl'));
@@ -30,12 +53,13 @@ export function stop() {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
 }
 
-// item: { text, audio? }  audio is a file name inside audio/
+// item: { text, voice?: 'f' | 'm', audio? }  audio is a file name inside audio/
 export async function play(item, { slow = false } = {}) {
   stop();
-  if (item.audio) {
+  const file = await fileFor(item);
+  if (file) {
     try {
-      const a = new Audio(`audio/${item.audio}`);
+      const a = new Audio(`audio/${file}`);
       a.playbackRate = slow ? 0.8 : 1;
       current = a;
       await a.play();

@@ -1,0 +1,276 @@
+{
+  "id": "listening-a1-05",
+  "title": "r and sch",
+  "tutorial": [
+    {
+      "title": "The Dutch r",
+      "body": "You can say **r** with the tip of your tongue (rolled) or at the back of your throat. Both are fine. At the end of a word it is often soft, but do not drop it.",
+      "examples": [
+        {
+          "nl": "rood",
+          "en": "red"
+        },
+        {
+          "nl": "drie",
+          "en": "three"
+        },
+        {
+          "nl": "Rotterdam",
+          "en": "Rotterdam"
+        },
+        {
+          "nl": "maar",
+          "en": "but"
+        },
+        {
+          "nl": "deur",
+          "en": "door"
+        }
+      ]
+    },
+    {
+      "title": "sch is s + ch",
+      "body": "**sch** is *s* followed by the throaty *ch*. It is never the *sh* of English *ship*. Memory trick: s-kh-ool, not shool.",
+      "examples": [
+        {
+          "nl": "school",
+          "en": "school"
+        },
+        {
+          "nl": "schoon",
+          "en": "clean"
+        },
+        {
+          "nl": "schrijven",
+          "en": "to write"
+        },
+        {
+          "nl": "Scheveningen",
+          "en": "Scheveningen"
+        }
+      ]
+    },
+    {
+      "title": "Except at the end",
+      "body": "At the end of a word, **-isch** sounds like *ies*. So *praktisch* sounds like prak-ties.",
+      "examples": [
+        {
+          "nl": "praktisch",
+          "en": "practical"
+        },
+        {
+          "nl": "logisch",
+          "en": "logical"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which word did you hear?",
+      "prompt": "Listen, then tap the word you heard.",
+      "items": [
+        {
+          "say": "schoon",
+          "options": [
+            "schoon",
+            "zoon"
+          ],
+          "answer": "schoon"
+        },
+        {
+          "say": "drie",
+          "options": [
+            "drie",
+            "die"
+          ],
+          "answer": "drie"
+        },
+        {
+          "say": "rijst",
+          "options": [
+            "rijst",
+            "ijs"
+          ],
+          "answer": "rijst"
+        },
+        {
+          "say": "maar",
+          "options": [
+            "maar",
+            "maan"
+          ],
+          "answer": "maar"
+        },
+        {
+          "say": "schrijven",
+          "options": [
+            "schrijven",
+            "blijven"
+          ],
+          "answer": "schrijven"
+        },
+        {
+          "say": "rood",
+          "options": [
+            "rood",
+            "oud"
+          ],
+          "answer": "rood"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "school"
+        },
+        {
+          "word": "drie"
+        },
+        {
+          "word": "schrijven"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "De school begint om half negen.",
+        "voice": "f",
+        "who": "A teacher",
+        "question": "Hoe laat begint de school?",
+        "options": [
+          "om 8.30",
+          "om 9.30",
+          "om 9.00"
+        ],
+        "answer": 0,
+        "explain": "\"half negen\" is 8:30."
+      },
+      {
+        "scene": "Ik woon in Rotterdam, in een rood huis.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Waar woont de man?",
+        "options": [
+          "in Amsterdam",
+          "in Rotterdam",
+          "in Utrecht"
+        ],
+        "answer": 1,
+        "explain": "He says \"in Rotterdam\"."
+      },
+      {
+        "scene": "Mag ik drie broodjes kaas?",
+        "voice": "f",
+        "who": "A woman at the bakery",
+        "question": "Wat koopt de vrouw?",
+        "options": [
+          "twee broodjes",
+          "drie broodjes",
+          "drie stukken kaas"
+        ],
+        "answer": 1,
+        "explain": "\"drie broodjes\" is three rolls."
+      },
+      {
+        "scene": "U moet uw naam hier schrijven.",
+        "voice": "m",
+        "who": "A man at a counter",
+        "question": "Wat moet u doen?",
+        "options": [
+          "uw naam schrijven",
+          "uw naam zeggen",
+          "een foto maken"
+        ],
+        "answer": 0,
+        "explain": "\"schrijven\" means to write."
+      },
+      {
+        "scene": "Het restaurant is op maandag dicht.",
+        "voice": "f",
+        "who": "A waitress",
+        "question": "Wanneer is het restaurant dicht?",
+        "options": [
+          "op maandag",
+          "op dinsdag",
+          "op zondag"
+        ],
+        "answer": 0,
+        "explain": "\"op maandag dicht\" means closed on Monday."
+      },
+      {
+        "scene": "Ik wil graag rijst met kip.",
+        "voice": "m",
+        "who": "A man in a restaurant",
+        "question": "Wat wil de man eten?",
+        "options": [
+          "rijst met vis",
+          "aardappels met kip",
+          "rijst met kip"
+        ],
+        "answer": 2,
+        "explain": "\"rijst met kip\" is rice with chicken."
+      },
+      {
+        "scene": "Mijn broer werkt in Scheveningen, bij de zee.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Waar werkt de broer?",
+        "options": [
+          "bij de zee",
+          "in een school",
+          "in een winkel"
+        ],
+        "answer": 0,
+        "explain": "\"bij de zee\" means by the sea."
+      },
+      {
+        "scene": "De kamer is schoon. U kunt naar binnen.",
+        "voice": "m",
+        "who": "A hotel worker",
+        "question": "Hoe is de kamer?",
+        "options": [
+          "vies",
+          "schoon",
+          "klein"
+        ],
+        "answer": 1,
+        "explain": "\"schoon\" (sch) means clean."
+      },
+      {
+        "scene": "Vier euro, alstublieft. Wilt u een bonnetje?",
+        "voice": "f",
+        "who": "A cashier",
+        "question": "Hoeveel moet de klant betalen?",
+        "options": [
+          "drie euro",
+          "vier euro",
+          "veertien euro"
+        ],
+        "answer": 1,
+        "explain": "\"vier euro\" is four euros."
+      },
+      {
+        "scene": "Ik reis morgen naar Groningen.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Waar reist de man morgen naartoe?",
+        "options": [
+          "naar Groningen",
+          "naar Rotterdam",
+          "naar Den Haag"
+        ],
+        "answer": 0,
+        "explain": "He says \"naar Groningen\"."
+      }
+    ]
+  }
+}

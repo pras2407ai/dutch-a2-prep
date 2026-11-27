@@ -1,0 +1,286 @@
+{
+  "id": "reading-a1-01",
+  "title": "Signs and notices 1",
+  "tutorial": [
+    {
+      "title": "Words on every door",
+      "body": "These words are on shops, offices and stations. Learn them and most signs make sense.",
+      "examples": [
+        {
+          "nl": "open",
+          "en": "open"
+        },
+        {
+          "nl": "gesloten",
+          "en": "closed"
+        },
+        {
+          "nl": "dicht",
+          "en": "closed, shut"
+        },
+        {
+          "nl": "ingang",
+          "en": "entrance"
+        },
+        {
+          "nl": "uitgang",
+          "en": "exit"
+        },
+        {
+          "nl": "duwen",
+          "en": "push"
+        },
+        {
+          "nl": "trekken",
+          "en": "pull"
+        }
+      ]
+    },
+    {
+      "title": "Memory tricks",
+      "body": "**Uitgang**: *uit* means out, so it is the way out. **Trekken**: think of trekking, pulling a heavy bag behind you. **Duwen**: push the door *down the way*.",
+      "examples": [
+        {
+          "nl": "in",
+          "en": "in"
+        },
+        {
+          "nl": "uit",
+          "en": "out"
+        },
+        {
+          "nl": "gang",
+          "en": "corridor, way"
+        }
+      ]
+    },
+    {
+      "title": "Days on opening hours",
+      "body": "Opening hours use short forms of the days. *t/m* means up to and including.",
+      "examples": [
+        {
+          "nl": "ma, di, wo",
+          "en": "Mon, Tue, Wed"
+        },
+        {
+          "nl": "do, vr",
+          "en": "Thu, Fri"
+        },
+        {
+          "nl": "za, zo",
+          "en": "Sat, Sun"
+        },
+        {
+          "nl": "t/m",
+          "en": "up to and including"
+        },
+        {
+          "nl": "van 9.00 tot 17.00",
+          "en": "from 9:00 to 17:00"
+        }
+      ]
+    },
+    {
+      "title": "Exam tip",
+      "body": "In the Reading exam, read the question first. Then look in the text for the words you need. You do not have to understand every word.",
+      "examples": [
+        {
+          "nl": "Wanneer?",
+          "en": "When?"
+        },
+        {
+          "nl": "Waar?",
+          "en": "Where?"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What does it mean?",
+      "prompt": "Read the sign, then tap what it means.",
+      "items": [
+        {
+          "show": "DUWEN",
+          "options": [
+            "push",
+            "pull"
+          ],
+          "answer": "push",
+          "explain": ""
+        },
+        {
+          "show": "TREKKEN",
+          "options": [
+            "push",
+            "pull"
+          ],
+          "answer": "pull",
+          "explain": ""
+        },
+        {
+          "show": "UITGANG",
+          "options": [
+            "entrance",
+            "exit"
+          ],
+          "answer": "exit",
+          "explain": "uit = out"
+        },
+        {
+          "show": "GESLOTEN",
+          "options": [
+            "open",
+            "closed"
+          ],
+          "answer": "closed",
+          "explain": ""
+        },
+        {
+          "show": "za 9.00 – 17.00",
+          "options": [
+            "Saturday",
+            "Sunday"
+          ],
+          "answer": "Saturday",
+          "explain": "za = zaterdag"
+        },
+        {
+          "show": "ma t/m vr",
+          "options": [
+            "Mon to Fri",
+            "Mon and Fri only"
+          ],
+          "answer": "Mon to Fri",
+          "explain": "t/m = up to and including"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Reading exam: read the short text, then answer the question. Read the question first, then look for the answer in the text.",
+    "pool": [
+      {
+        "text": "**Bakkerij Jansen**\nma t/m vr 7.00 – 18.00\nza 7.00 – 17.00\nzo gesloten",
+        "who": "A sign on a bakery",
+        "question": "Wanneer is de bakkerij dicht?",
+        "options": [
+          "op zaterdag",
+          "op zondag",
+          "op maandag"
+        ],
+        "answer": 1,
+        "explain": "\"zo gesloten\": closed on Sunday."
+      },
+      {
+        "text": "Ingang aan de achterkant →",
+        "who": "A sign by a building",
+        "question": "Waar is de ingang?",
+        "options": [
+          "aan de voorkant",
+          "aan de achterkant",
+          "naast de lift"
+        ],
+        "answer": 1,
+        "explain": "\"achterkant\" is the back."
+      },
+      {
+        "text": "Let op! Deze deur moet altijd dicht blijven.",
+        "who": "A sign on a door",
+        "question": "Wat moet u doen?",
+        "options": [
+          "de deur open laten",
+          "de deur dicht houden",
+          "de deur op slot doen"
+        ],
+        "answer": 1,
+        "explain": "\"dicht blijven\" means stay closed."
+      },
+      {
+        "text": "De bibliotheek is van 22 tot en met 29 december gesloten.",
+        "who": "A notice at the library",
+        "question": "Wanneer kunt u niet naar de bibliotheek?",
+        "options": [
+          "op 20 december",
+          "op 25 december",
+          "op 30 december"
+        ],
+        "answer": 1,
+        "explain": "25 December is between the 22nd and the 29th."
+      },
+      {
+        "text": "Uitgang. Geen ingang.",
+        "who": "A sign on a door",
+        "question": "Wat betekent dit bord?",
+        "options": [
+          "Hier kunt u naar buiten.",
+          "Hier kunt u naar binnen.",
+          "Deze deur is kapot."
+        ],
+        "answer": 0,
+        "explain": "\"Uitgang\" is a way out, \"geen ingang\" means no way in."
+      },
+      {
+        "text": "Apotheek De Linde\nVandaag open tot 21.00 uur",
+        "who": "A sign at a pharmacy",
+        "question": "Tot hoe laat is de apotheek vandaag open?",
+        "options": [
+          "tot 9 uur 's ochtends",
+          "tot 9 uur 's avonds",
+          "tot 12 uur 's nachts"
+        ],
+        "answer": 1,
+        "explain": "21.00 is 9 in the evening."
+      },
+      {
+        "text": "Toiletten: 1e verdieping. Lift links.",
+        "who": "A sign in a shop",
+        "question": "Waar zijn de toiletten?",
+        "options": [
+          "op de begane grond",
+          "op de eerste verdieping",
+          "op de tweede verdieping"
+        ],
+        "answer": 1,
+        "explain": "\"1e verdieping\" is the first floor."
+      },
+      {
+        "text": "TREKKEN",
+        "who": "A sticker on a door",
+        "question": "Wat moet u doen met de deur?",
+        "options": [
+          "duwen",
+          "trekken",
+          "op de knop drukken"
+        ],
+        "answer": 1,
+        "explain": "\"trekken\" means pull."
+      },
+      {
+        "text": "Gemeentehuis\nma t/m do open\nvr alleen op afspraak",
+        "who": "A sign at the town hall",
+        "question": "Wanneer heeft u een afspraak nodig?",
+        "options": [
+          "op maandag",
+          "op donderdag",
+          "op vrijdag"
+        ],
+        "answer": 2,
+        "explain": "\"vr alleen op afspraak\": on Friday only with an appointment."
+      },
+      {
+        "text": "Nu ook open op zondag!\nzo 12.00 – 17.00",
+        "who": "A poster on a shop window",
+        "question": "Wat is waar?",
+        "options": [
+          "De winkel is op zondag dicht.",
+          "De winkel is op zondag 's middags open.",
+          "De winkel is op zondag de hele dag open."
+        ],
+        "answer": 1,
+        "explain": "From 12 to 5 is the afternoon (de middag)."
+      }
+    ]
+  }
+}

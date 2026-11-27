@@ -1,0 +1,308 @@
+{
+  "id": "listening-a1-04",
+  "title": "g and ch",
+  "tutorial": [
+    {
+      "title": "One throaty sound",
+      "body": "**g** and **ch** sound the same: a soft scrape at the back of the throat, like the *ch* in Scottish *loch*. It is never the hard *g* of English *go*.",
+      "examples": [
+        {
+          "nl": "goed",
+          "en": "good"
+        },
+        {
+          "nl": "gaan",
+          "en": "to go"
+        },
+        {
+          "nl": "groot",
+          "en": "big"
+        },
+        {
+          "nl": "acht",
+          "en": "eight"
+        },
+        {
+          "nl": "nacht",
+          "en": "night"
+        },
+        {
+          "nl": "lachen",
+          "en": "to laugh"
+        }
+      ]
+    },
+    {
+      "title": "Memory trick",
+      "body": "Imagine fogging up a mirror, but from the back of your throat. Keep it soft: in the south of the country it is even softer.",
+      "examples": [
+        {
+          "nl": "morgen",
+          "en": "tomorrow, morning"
+        },
+        {
+          "nl": "dag",
+          "en": "day, bye"
+        },
+        {
+          "nl": "Goedemorgen!",
+          "en": "Good morning!"
+        }
+      ]
+    },
+    {
+      "title": "Listen for it everywhere",
+      "body": "This sound is in many everyday words: days, numbers and greetings. Hearing it clearly helps with times and dates in the exam.",
+      "examples": [
+        {
+          "nl": "zaterdag",
+          "en": "Saturday"
+        },
+        {
+          "nl": "achttien",
+          "en": "eighteen"
+        },
+        {
+          "nl": "vandaag",
+          "en": "today"
+        },
+        {
+          "nl": "graag",
+          "en": "please, gladly"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Where is the sound?",
+      "prompt": "Listen. Is the g/ch sound at the start, in the middle or at the end?",
+      "items": [
+        {
+          "say": "goed",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "start"
+        },
+        {
+          "say": "morgen",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "middle"
+        },
+        {
+          "say": "dag",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "end"
+        },
+        {
+          "say": "acht",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "end"
+        },
+        {
+          "say": "gaan",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "start"
+        },
+        {
+          "say": "lachen",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "middle"
+        },
+        {
+          "say": "groot",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "start"
+        },
+        {
+          "say": "vandaag",
+          "options": [
+            "start",
+            "middle",
+            "end"
+          ],
+          "answer": "end"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "goed"
+        },
+        {
+          "word": "acht"
+        },
+        {
+          "word": "morgen"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "Ik kom morgen om acht uur.",
+        "voice": "f",
+        "who": "A woman on the phone",
+        "question": "Wanneer komt de vrouw?",
+        "options": [
+          "vandaag om acht uur",
+          "morgen om acht uur",
+          "morgen om negen uur"
+        ],
+        "answer": 1,
+        "explain": "\"morgen om acht uur\" is tomorrow at eight."
+      },
+      {
+        "scene": "Goedenavond. Een tafel voor twee, graag.",
+        "voice": "m",
+        "who": "A man in a restaurant",
+        "question": "Wat wil de man?",
+        "options": [
+          "een tafel voor twee",
+          "een tafel voor drie",
+          "de rekening"
+        ],
+        "answer": 0,
+        "explain": "\"een tafel voor twee\" is a table for two."
+      },
+      {
+        "scene": "De winkel gaat om zes uur dicht.",
+        "voice": "f",
+        "who": "A shop assistant",
+        "question": "Hoe laat gaat de winkel dicht?",
+        "options": [
+          "om vijf uur",
+          "om zes uur",
+          "om zeven uur"
+        ],
+        "answer": 1,
+        "explain": "\"om zes uur dicht\" means closed at six."
+      },
+      {
+        "scene": "Mijn dochter zit in groep acht.",
+        "voice": "m",
+        "who": "A father",
+        "question": "In welke groep zit de dochter?",
+        "options": [
+          "groep zes",
+          "groep zeven",
+          "groep acht"
+        ],
+        "answer": 2,
+        "explain": "\"groep acht\" is year 8, the last year of primary school."
+      },
+      {
+        "scene": "Het is mooi weer vandaag. Zullen we gaan wandelen?",
+        "voice": "f",
+        "who": "A friend",
+        "question": "Wat wil de vrouw doen?",
+        "options": [
+          "wandelen",
+          "fietsen",
+          "zwemmen"
+        ],
+        "answer": 0,
+        "explain": "\"wandelen\" means to go for a walk."
+      },
+      {
+        "scene": "Ik werk vaak in de nacht in het ziekenhuis.",
+        "voice": "m",
+        "who": "A nurse",
+        "question": "Wanneer werkt de man vaak?",
+        "options": [
+          "in de ochtend",
+          "in de middag",
+          "in de nacht"
+        ],
+        "answer": 2,
+        "explain": "\"in de nacht\" is at night."
+      },
+      {
+        "scene": "De groente is goedkoop vandaag.",
+        "voice": "f",
+        "who": "A market seller",
+        "question": "Wat is goedkoop?",
+        "options": [
+          "het vlees",
+          "de groente",
+          "het brood"
+        ],
+        "answer": 1,
+        "explain": "\"goedkoop\" means cheap."
+      },
+      {
+        "scene": "Mijn zoon is acht jaar en mijn dochter is tien.",
+        "voice": "m",
+        "who": "A father",
+        "question": "Hoe oud is de zoon?",
+        "options": [
+          "acht",
+          "tien",
+          "achttien"
+        ],
+        "answer": 0,
+        "explain": "The zoon (son) is acht (8). The dochter (daughter) is ten."
+      },
+      {
+        "scene": "Op zaterdag ga ik altijd naar de markt.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wanneer gaat de vrouw naar de markt?",
+        "options": [
+          "op vrijdag",
+          "op zaterdag",
+          "op zondag"
+        ],
+        "answer": 1,
+        "explain": "\"zaterdag\" is Saturday."
+      },
+      {
+        "scene": "Ik reis graag met de trein, niet met het vliegtuig.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Hoe reist de man graag?",
+        "options": [
+          "met de trein",
+          "met het vliegtuig",
+          "met de auto"
+        ],
+        "answer": 0,
+        "explain": "\"graag met de trein\" means he likes going by train."
+      }
+    ]
+  }
+}

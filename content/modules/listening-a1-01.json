@@ -6,49 +6,106 @@
       "title": "Two versions of each vowel",
       "body": "Dutch has a short and a long version of **a, e, o** and **u**. Mixing them up changes the word.",
       "examples": [
-        { "nl": "man", "en": "man" },
-        { "nl": "maan", "en": "moon" },
-        { "nl": "bom", "en": "bomb" },
-        { "nl": "boom", "en": "tree" }
+        {
+          "nl": "man",
+          "en": "man"
+        },
+        {
+          "nl": "maan",
+          "en": "moon"
+        },
+        {
+          "nl": "bom",
+          "en": "bomb"
+        },
+        {
+          "nl": "boom",
+          "en": "tree"
+        }
       ]
     },
     {
       "title": "The spelling tells you",
       "body": "One vowel followed by a consonant is **short**. A doubled vowel is **long**.",
       "examples": [
-        { "nl": "pen", "en": "pen" },
-        { "nl": "peer", "en": "pear" },
-        { "nl": "dus", "en": "so" },
-        { "nl": "uur", "en": "hour" }
+        {
+          "nl": "pen",
+          "en": "pen"
+        },
+        {
+          "nl": "peer",
+          "en": "pear"
+        },
+        {
+          "nl": "dus",
+          "en": "so"
+        },
+        {
+          "nl": "uur",
+          "en": "hour"
+        }
       ]
     },
     {
       "title": "Memory trick: two letters, long sound",
       "body": "Think of the second letter as holding the note longer. Short is a quick tap: *kat*. Long is a held note, like saying \"aaah\" at the doctor: *kaas*.",
       "examples": [
-        { "nl": "kat", "en": "cat" },
-        { "nl": "kaas", "en": "cheese" }
+        {
+          "nl": "kat",
+          "en": "cat"
+        },
+        {
+          "nl": "kaas",
+          "en": "cheese"
+        }
       ]
     },
     {
       "title": "Trick for plurals",
       "body": "A single vowel at the **end of a syllable** is long too: *ma-nen* (moons). That's why *man* becomes *mannen*: the double consonant keeps the sound short.",
       "examples": [
-        { "nl": "manen", "en": "moons" },
-        { "nl": "mannen", "en": "men" },
-        { "nl": "peren", "en": "pears" }
+        {
+          "nl": "manen",
+          "en": "moons"
+        },
+        {
+          "nl": "mannen",
+          "en": "men"
+        },
+        {
+          "nl": "peren",
+          "en": "pears"
+        }
       ]
     },
     {
       "title": "New words",
       "body": "Tap each word to hear it. You'll meet them again in the warm-ups.",
       "examples": [
-        { "nl": "maandag", "en": "Monday" },
-        { "nl": "Den Haag", "en": "The Hague" },
-        { "nl": "de boom", "en": "the tree" },
-        { "nl": "een uur", "en": "an hour" },
-        { "nl": "de kaas", "en": "the cheese" },
-        { "nl": "de school", "en": "the school" }
+        {
+          "nl": "maandag",
+          "en": "Monday"
+        },
+        {
+          "nl": "Den Haag",
+          "en": "The Hague"
+        },
+        {
+          "nl": "de boom",
+          "en": "the tree"
+        },
+        {
+          "nl": "een uur",
+          "en": "an hour"
+        },
+        {
+          "nl": "de kaas",
+          "en": "the cheese"
+        },
+        {
+          "nl": "de school",
+          "en": "the school"
+        }
       ]
     }
   ],
@@ -58,14 +115,70 @@
       "title": "Short or long?",
       "prompt": "Listen, then tap short or long.",
       "items": [
-        { "say": "maan", "options": ["short", "long"], "answer": "long" },
-        { "say": "kat", "options": ["short", "long"], "answer": "short" },
-        { "say": "boom", "options": ["short", "long"], "answer": "long" },
-        { "say": "pen", "options": ["short", "long"], "answer": "short" },
-        { "say": "uur", "options": ["short", "long"], "answer": "long" },
-        { "say": "bom", "options": ["short", "long"], "answer": "short" },
-        { "say": "peer", "options": ["short", "long"], "answer": "long" },
-        { "say": "dus", "options": ["short", "long"], "answer": "short" }
+        {
+          "say": "maan",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "long"
+        },
+        {
+          "say": "kat",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "short"
+        },
+        {
+          "say": "boom",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "long"
+        },
+        {
+          "say": "pen",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "short"
+        },
+        {
+          "say": "uur",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "long"
+        },
+        {
+          "say": "bom",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "short"
+        },
+        {
+          "say": "peer",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "long"
+        },
+        {
+          "say": "dus",
+          "options": [
+            "short",
+            "long"
+          ],
+          "answer": "short"
+        }
       ]
     },
     {
@@ -73,17 +186,55 @@
       "title": "Which word did you hear?",
       "prompt": "Listen, then tap the word you heard.",
       "items": [
-        { "say": "maan", "options": ["man", "maan"], "answer": "maan" },
-        { "say": "bom", "options": ["bom", "boom"], "answer": "bom" },
-        { "say": "kaas", "options": ["kas", "kaas"], "answer": "kaas" },
-        { "say": "mannen", "options": ["manen", "mannen"], "answer": "mannen" }
+        {
+          "say": "maan",
+          "options": [
+            "man",
+            "maan"
+          ],
+          "answer": "maan"
+        },
+        {
+          "say": "bom",
+          "options": [
+            "bom",
+            "boom"
+          ],
+          "answer": "bom"
+        },
+        {
+          "say": "kaas",
+          "options": [
+            "kas",
+            "kaas"
+          ],
+          "answer": "kaas"
+        },
+        {
+          "say": "mannen",
+          "options": [
+            "manen",
+            "mannen"
+          ],
+          "answer": "mannen"
+        }
       ]
     },
     {
       "type": "speak",
       "title": "Say it",
       "prompt": "Tap the microphone and say the word.",
-      "items": [{ "word": "maan" }, { "word": "man" }, { "word": "boom" }]
+      "items": [
+        {
+          "word": "maan"
+        },
+        {
+          "word": "man"
+        },
+        {
+          "word": "boom"
+        }
+      ]
     }
   ],
   "quiz": {
@@ -93,81 +244,131 @@
         "scene": "Ik bel over de afspraak van maandag. Ik kan om negen uur.",
         "who": "A woman on the phone",
         "question": "Wanneer kan de vrouw?",
-        "options": ["maandag om negen uur", "maandag om tien uur", "dinsdag om negen uur"],
+        "options": [
+          "maandag om negen uur",
+          "maandag om tien uur",
+          "dinsdag om negen uur"
+        ],
         "answer": 0,
-        "explain": "\"maandag\" and \"negen uur\". The long aa in maandag and long uu in uur are the clues."
+        "explain": "\"maandag\" and \"negen uur\". The long aa in maandag and long uu in uur are the clues.",
+        "voice": "f"
       },
       {
         "scene": "Wij komen zo aan in Den Haag. Hier kunt u overstappen naar Rotterdam.",
         "who": "A train announcement",
         "question": "Wat kunt u in Den Haag doen?",
-        "options": ["een taxi nemen", "overstappen naar Rotterdam", "overstappen naar Amsterdam"],
+        "options": [
+          "een taxi nemen",
+          "overstappen naar Rotterdam",
+          "overstappen naar Amsterdam"
+        ],
         "answer": 1,
-        "explain": "\"overstappen naar Rotterdam\" means change trains for Rotterdam."
+        "explain": "\"overstappen naar Rotterdam\" means change trains for Rotterdam.",
+        "voice": "m"
       },
       {
         "scene": "Heeft u ook peren? Ik zie alleen appels.",
         "who": "A man at the market",
         "question": "Wat zoekt de man?",
-        "options": ["peren", "appels", "pennen"],
+        "options": [
+          "peren",
+          "appels",
+          "pennen"
+        ],
         "answer": 0,
-        "explain": "\"peren\" (pears) has a long ee sound. \"pennen\" (pens) is short."
+        "explain": "\"peren\" (pears) has a long ee sound. \"pennen\" (pens) is short.",
+        "voice": "m"
       },
       {
         "scene": "De boom in de tuin is gevallen. Kunt u even helpen?",
         "who": "A neighbour at the door",
         "question": "Wat is er gebeurd?",
-        "options": ["Er is een bom gevonden.", "Er is een boom gevallen.", "De bal ligt in de tuin."],
+        "options": [
+          "Er is een bom gevonden.",
+          "Er is een boom gevallen.",
+          "De bal ligt in de tuin."
+        ],
         "answer": 1,
-        "explain": "\"boom\" with a long oo is a tree. \"bom\" with a short o is a bomb."
+        "explain": "\"boom\" with a long oo is a tree. \"bom\" with a short o is a bomb.",
+        "voice": "f"
       },
       {
         "scene": "Ik heb een uur pauze. Zullen we samen lunchen?",
         "who": "A colleague",
         "question": "Hoe lang is de pauze?",
-        "options": ["een uur", "een half uur", "tien minuten"],
+        "options": [
+          "een uur",
+          "een half uur",
+          "tien minuten"
+        ],
         "answer": 0,
-        "explain": "\"een uur\" is one hour. \"half\" would make it half an hour."
+        "explain": "\"een uur\" is one hour. \"half\" would make it half an hour.",
+        "voice": "m"
       },
       {
         "scene": "U kunt morgen om half tien komen.",
         "who": "The doctor's assistant",
         "question": "Wanneer is de afspraak?",
-        "options": ["morgen om half tien", "morgen om tien uur", "vandaag om half tien"],
+        "options": [
+          "morgen om half tien",
+          "morgen om tien uur",
+          "vandaag om half tien"
+        ],
         "answer": 0,
-        "explain": "\"half tien\" means 9:30, half an hour before ten."
+        "explain": "\"half tien\" means 9:30, half an hour before ten.",
+        "voice": "f"
       },
       {
         "scene": "De kaas kost vier euro en de kip kost zes euro.",
         "who": "A shop assistant",
         "question": "Hoeveel kost de kaas?",
-        "options": ["zes euro", "vier euro", "tien euro"],
+        "options": [
+          "zes euro",
+          "vier euro",
+          "tien euro"
+        ],
         "answer": 1,
-        "explain": "\"De kaas kost vier euro\". The kip (chicken) is the one that costs six."
+        "explain": "\"De kaas kost vier euro\". The kip (chicken) is the one that costs six.",
+        "voice": "m"
       },
       {
         "scene": "Ik ga even naar de bakker. Wil je ook een brood?",
-        "who": "A neighbour",
+        "who": "A neighbour (buurman)",
         "question": "Waar gaat de buurman naartoe?",
-        "options": ["naar de bakker", "naar de slager", "naar de markt"],
+        "options": [
+          "naar de bakker",
+          "naar de slager",
+          "naar de markt"
+        ],
         "answer": 0,
-        "explain": "\"naar de bakker\" means to the baker's."
+        "explain": "\"naar de bakker\" means to the baker's.",
+        "voice": "m"
       },
       {
         "scene": "Morgen is de school dicht. Alle kinderen zijn vrij.",
         "who": "A teacher",
         "question": "Wat is er morgen?",
-        "options": ["De school is open.", "De kinderen zijn vrij.", "De juf is ziek."],
+        "options": [
+          "De school is open.",
+          "De kinderen zijn vrij.",
+          "De juf is ziek."
+        ],
         "answer": 1,
-        "explain": "\"dicht\" means closed, and \"vrij\" means the children are off."
+        "explain": "\"dicht\" means closed, and \"vrij\" means the children are off.",
+        "voice": "f"
       },
       {
         "scene": "Mijn zus woont in Den Haag, maar mijn broer woont in Rotterdam.",
         "who": "A friend",
         "question": "Waar woont de zus?",
-        "options": ["in Rotterdam", "in Amsterdam", "in Den Haag"],
+        "options": [
+          "in Rotterdam",
+          "in Amsterdam",
+          "in Den Haag"
+        ],
         "answer": 2,
-        "explain": "The zus (sister) lives in Den Haag. The broer (brother) lives in Rotterdam."
+        "explain": "The zus (sister) lives in Den Haag. The broer (brother) lives in Rotterdam.",
+        "voice": "f"
       }
     ]
   }

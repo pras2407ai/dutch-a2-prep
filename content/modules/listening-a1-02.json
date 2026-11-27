@@ -1,0 +1,338 @@
+{
+  "id": "listening-a1-02",
+  "title": "ie, oe, eu and ui",
+  "tutorial": [
+    {
+      "title": "ie and oe",
+      "body": "**ie** sounds like the *ee* in English *see*. **oe** sounds like the *oo* in *food*. Never say them as two separate letters.",
+      "examples": [
+        {
+          "nl": "niet",
+          "en": "not"
+        },
+        {
+          "nl": "fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "bier",
+          "en": "beer"
+        },
+        {
+          "nl": "boek",
+          "en": "book"
+        },
+        {
+          "nl": "goed",
+          "en": "good"
+        },
+        {
+          "nl": "voet",
+          "en": "foot"
+        }
+      ]
+    },
+    {
+      "title": "eu: the kiss sound",
+      "body": "**eu** has no English twin. Say *ee*, then round your lips as if you are about to kiss. Keep your tongue where it was. That is **eu**.",
+      "examples": [
+        {
+          "nl": "leuk",
+          "en": "nice, fun"
+        },
+        {
+          "nl": "deur",
+          "en": "door"
+        },
+        {
+          "nl": "keuken",
+          "en": "kitchen"
+        },
+        {
+          "nl": "neus",
+          "en": "nose"
+        }
+      ]
+    },
+    {
+      "title": "ui: smile, then pout",
+      "body": "**ui** is the hardest Dutch sound. Start with the *ow* of *house*, but with your mouth more open and your lips rounding at the end. Memory trick: smile, then pout.",
+      "examples": [
+        {
+          "nl": "huis",
+          "en": "house"
+        },
+        {
+          "nl": "uit",
+          "en": "out"
+        },
+        {
+          "nl": "buiten",
+          "en": "outside"
+        },
+        {
+          "nl": "ui",
+          "en": "onion"
+        }
+      ]
+    },
+    {
+      "title": "Spelling helps",
+      "body": "Two letters, one sound. When you see **ie, oe, eu** or **ui**, read them as one sound, never letter by letter.",
+      "examples": [
+        {
+          "nl": "Ik ben moe.",
+          "en": "I'm tired."
+        },
+        {
+          "nl": "Het huis is leuk.",
+          "en": "The house is nice."
+        },
+        {
+          "nl": "De fiets staat buiten.",
+          "en": "The bike is outside."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which sound?",
+      "prompt": "Listen, then tap the sound you heard.",
+      "items": [
+        {
+          "say": "niet",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "ie"
+        },
+        {
+          "say": "boek",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "oe"
+        },
+        {
+          "say": "leuk",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "eu"
+        },
+        {
+          "say": "huis",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "ui"
+        },
+        {
+          "say": "fiets",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "ie"
+        },
+        {
+          "say": "voet",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "oe"
+        },
+        {
+          "say": "deur",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "eu"
+        },
+        {
+          "say": "uit",
+          "options": [
+            "ie",
+            "oe",
+            "eu",
+            "ui"
+          ],
+          "answer": "ui"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "huis"
+        },
+        {
+          "word": "leuk"
+        },
+        {
+          "word": "boek"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "Mijn fiets staat bij de deur.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Waar staat de fiets?",
+        "options": [
+          "bij de deur",
+          "in de keuken",
+          "bij het huis van de buren"
+        ],
+        "answer": 0,
+        "explain": "\"bij de deur\" means by the door. Listen for eu in deur."
+      },
+      {
+        "scene": "Ik ben moe. Ik ga vroeg naar huis.",
+        "voice": "m",
+        "who": "A man at work",
+        "question": "Wat gaat de man doen?",
+        "options": [
+          "naar zijn werk gaan",
+          "naar huis gaan",
+          "een boek lezen"
+        ],
+        "answer": 1,
+        "explain": "\"naar huis\" means home. He is moe (tired)."
+      },
+      {
+        "scene": "Het boek kost negen euro.",
+        "voice": "f",
+        "who": "A shop assistant",
+        "question": "Hoeveel kost het boek?",
+        "options": [
+          "negen euro",
+          "tien euro",
+          "vijf euro"
+        ],
+        "answer": 0,
+        "explain": "\"negen euro\" is nine euros. Note the eu in euro."
+      },
+      {
+        "scene": "Doe de deur dicht, het is koud buiten.",
+        "voice": "m",
+        "who": "A father",
+        "question": "Wat moet je doen?",
+        "options": [
+          "het raam openmaken",
+          "de deur dichtdoen",
+          "naar buiten gaan"
+        ],
+        "answer": 1,
+        "explain": "\"Doe de deur dicht\" means close the door."
+      },
+      {
+        "scene": "De keuken is groot en heel leuk.",
+        "voice": "f",
+        "who": "A woman showing her house",
+        "question": "Wat zegt de vrouw over de keuken?",
+        "options": [
+          "De keuken is klein.",
+          "De keuken is groot.",
+          "De keuken is vies."
+        ],
+        "answer": 1,
+        "explain": "\"groot\" means big, and \"leuk\" means nice."
+      },
+      {
+        "scene": "Ik heb pijn aan mijn voet.",
+        "voice": "m",
+        "who": "A man at the doctor",
+        "question": "Waar heeft de man pijn?",
+        "options": [
+          "aan zijn voet",
+          "aan zijn hoofd",
+          "aan zijn buik"
+        ],
+        "answer": 0,
+        "explain": "\"voet\" (oe) is foot."
+      },
+      {
+        "scene": "We eten vanavond buiten in de tuin.",
+        "voice": "f",
+        "who": "A friend",
+        "question": "Waar eten ze vanavond?",
+        "options": [
+          "in de keuken",
+          "in de tuin",
+          "in een restaurant"
+        ],
+        "answer": 1,
+        "explain": "\"buiten in de tuin\" means outside in the garden."
+      },
+      {
+        "scene": "Het bier is op. Wil je thee of melk?",
+        "voice": "m",
+        "who": "A man at a party",
+        "question": "Wat is er op?",
+        "options": [
+          "de thee",
+          "de melk",
+          "het bier"
+        ],
+        "answer": 2,
+        "explain": "\"Het bier is op\" means the beer is finished."
+      },
+      {
+        "scene": "Mijn huis is vlak bij het station.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Waar is het huis?",
+        "options": [
+          "bij het station",
+          "bij de school",
+          "bij de winkel"
+        ],
+        "answer": 0,
+        "explain": "\"vlak bij het station\" means close to the station."
+      },
+      {
+        "scene": "Ik ga uit. Ik ben om tien uur thuis.",
+        "voice": "m",
+        "who": "A man leaving",
+        "question": "Wanneer is de man thuis?",
+        "options": [
+          "om negen uur",
+          "om tien uur",
+          "om elf uur"
+        ],
+        "answer": 1,
+        "explain": "\"om tien uur thuis\" means home at ten."
+      }
+    ]
+  }
+}

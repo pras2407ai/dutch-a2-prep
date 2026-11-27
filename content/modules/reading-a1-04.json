@@ -1,0 +1,242 @@
+{
+  "id": "reading-a1-04",
+  "title": "Signs and notices 4",
+  "tutorial": [
+    {
+      "title": "Notices at home",
+      "body": "Notes in your building or street often use these words.",
+      "examples": [
+        {
+          "nl": "let op",
+          "en": "attention"
+        },
+        {
+          "nl": "buiten gebruik",
+          "en": "out of order"
+        },
+        {
+          "nl": "werkzaamheden",
+          "en": "works, roadworks"
+        },
+        {
+          "nl": "afval",
+          "en": "rubbish"
+        },
+        {
+          "nl": "de buren",
+          "en": "the neighbours"
+        }
+      ]
+    },
+    {
+      "title": "Rubbish and recycling",
+      "body": "Waste is sorted in the Netherlands. You will see these words on bins and letters from the gemeente.",
+      "examples": [
+        {
+          "nl": "oud papier",
+          "en": "paper for recycling"
+        },
+        {
+          "nl": "glas",
+          "en": "glass"
+        },
+        {
+          "nl": "plastic",
+          "en": "plastic"
+        },
+        {
+          "nl": "groente-, fruit- en tuinafval",
+          "en": "food and garden waste"
+        },
+        {
+          "nl": "de bak",
+          "en": "the bin"
+        }
+      ]
+    },
+    {
+      "title": "Memory trick",
+      "body": "**Buiten gebruik**: *buiten* is outside, so the lift is outside of use. **Werkzaamheden**: from *werk*, work is happening here.",
+      "examples": [
+        {
+          "nl": "Lift buiten gebruik",
+          "en": "Lift out of order"
+        },
+        {
+          "nl": "Let op: nat!",
+          "en": "Careful: wet!"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What does it mean?",
+      "prompt": "Read the notice, then tap what it means.",
+      "items": [
+        {
+          "show": "Buiten gebruik",
+          "options": [
+            "out of order",
+            "outside only"
+          ],
+          "answer": "out of order",
+          "explain": ""
+        },
+        {
+          "show": "Werkzaamheden",
+          "options": [
+            "works going on",
+            "jobs available"
+          ],
+          "answer": "works going on",
+          "explain": ""
+        },
+        {
+          "show": "Let op",
+          "options": [
+            "attention",
+            "let go"
+          ],
+          "answer": "attention",
+          "explain": ""
+        },
+        {
+          "show": "Oud papier",
+          "options": [
+            "paper recycling",
+            "old newspaper for sale"
+          ],
+          "answer": "paper recycling",
+          "explain": ""
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Reading exam: read the short text, then answer the question. Read the question first, then look for the answer in the text.",
+    "pool": [
+      {
+        "text": "Lift buiten gebruik. Neem de trap.",
+        "who": "A note on the lift",
+        "question": "Wat moet u doen?",
+        "options": [
+          "de lift nemen",
+          "de trap nemen",
+          "wachten"
+        ],
+        "answer": 1,
+        "explain": "\"de trap\" is the stairs."
+      },
+      {
+        "text": "Woensdag 10 januari: geen water van 9.00 tot 12.00 uur.",
+        "who": "A letter in the hall",
+        "question": "Wanneer is er geen water?",
+        "options": [
+          "woensdag 's ochtends",
+          "woensdag 's middags",
+          "de hele woensdag"
+        ],
+        "answer": 0,
+        "explain": "9 to 12 is the morning."
+      },
+      {
+        "text": "Oud papier: elke eerste maandag van de maand.",
+        "who": "A calendar from the gemeente",
+        "question": "Hoe vaak wordt het oud papier opgehaald?",
+        "options": [
+          "elke maandag",
+          "één keer per maand",
+          "elke dag"
+        ],
+        "answer": 1,
+        "explain": "Only the first Monday of the month."
+      },
+      {
+        "text": "Uw pakket ligt bij de buren, huisnummer 12.",
+        "who": "A card from the postman",
+        "question": "Waar is het pakket?",
+        "options": [
+          "bij het postkantoor",
+          "bij de buren op nummer 12",
+          "voor de deur"
+        ],
+        "answer": 1,
+        "explain": "\"bij de buren\" means at the neighbours."
+      },
+      {
+        "text": "Let op: nat! Niet over de vloer lopen.",
+        "who": "A sign in the hall",
+        "question": "Waarom mag u niet over de vloer lopen?",
+        "options": [
+          "De vloer is nat.",
+          "De vloer is kapot.",
+          "De vloer is nieuw."
+        ],
+        "answer": 0,
+        "explain": "\"nat\" means wet."
+      },
+      {
+        "text": "Werkzaamheden: de Kerkstraat is dicht tot 1 maart.",
+        "who": "A sign on the street",
+        "question": "Wat is er met de Kerkstraat?",
+        "options": [
+          "Er is een feest.",
+          "U kunt er tot 1 maart niet door.",
+          "De straat is nieuw."
+        ],
+        "answer": 1,
+        "explain": "\"dicht tot 1 maart\" means closed until 1 March."
+      },
+      {
+        "text": "Fietsen in de fietsenkelder zetten, niet in de gang.",
+        "who": "A note in the building",
+        "question": "Waar moet u uw fiets zetten?",
+        "options": [
+          "in de gang",
+          "in de fietsenkelder",
+          "voor de deur"
+        ],
+        "answer": 1,
+        "explain": "\"fietsenkelder\" is the bike cellar."
+      },
+      {
+        "text": "Groene bak: groente, fruit en tuinafval. Geen plastic!",
+        "who": "A sticker on a bin",
+        "question": "Wat mag niet in de groene bak?",
+        "options": [
+          "appels",
+          "gras",
+          "plastic"
+        ],
+        "answer": 2,
+        "explain": "\"Geen plastic\" means no plastic."
+      },
+      {
+        "text": "Buurtfeest zaterdag 15 juni vanaf 14.00 uur. Iedereen is welkom!",
+        "who": "A poster in the street",
+        "question": "Wie mag naar het buurtfeest komen?",
+        "options": [
+          "alleen kinderen",
+          "iedereen",
+          "alleen mensen uit de straat"
+        ],
+        "answer": 1,
+        "explain": "\"Iedereen is welkom\" means everyone is welcome."
+      },
+      {
+        "text": "Na 22.00 uur geen glas in de glasbak gooien.",
+        "who": "A sign on a bottle bank",
+        "question": "Wanneer mag u geen glas weggooien?",
+        "options": [
+          "'s ochtends",
+          "'s middags",
+          "'s avonds na tien uur"
+        ],
+        "answer": 2,
+        "explain": "22.00 is ten in the evening."
+      }
+    ]
+  }
+}

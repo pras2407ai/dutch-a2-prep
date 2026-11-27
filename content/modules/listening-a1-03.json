@@ -1,0 +1,304 @@
+{
+  "id": "listening-a1-03",
+  "title": "ij/ei and ou/au",
+  "tutorial": [
+    {
+      "title": "ij and ei sound the same",
+      "body": "**ij** and **ei** are one sound, a bit like *ay* in *day* but more open. Dutch people call them *lange ij* (long ij) and *korte ei* (short ei), but the sound is the same. You just learn the spelling with the word.",
+      "examples": [
+        {
+          "nl": "mijn",
+          "en": "my"
+        },
+        {
+          "nl": "tijd",
+          "en": "time"
+        },
+        {
+          "nl": "ijs",
+          "en": "ice cream"
+        },
+        {
+          "nl": "klein",
+          "en": "small"
+        },
+        {
+          "nl": "trein",
+          "en": "train"
+        },
+        {
+          "nl": "reis",
+          "en": "trip"
+        }
+      ]
+    },
+    {
+      "title": "ou and au sound the same",
+      "body": "**ou** and **au** are also one sound, like *ow* in *how*, with rounded lips at the end.",
+      "examples": [
+        {
+          "nl": "oud",
+          "en": "old"
+        },
+        {
+          "nl": "koud",
+          "en": "cold"
+        },
+        {
+          "nl": "vrouw",
+          "en": "woman, wife"
+        },
+        {
+          "nl": "blauw",
+          "en": "blue"
+        },
+        {
+          "nl": "auto",
+          "en": "car"
+        },
+        {
+          "nl": "pauze",
+          "en": "break"
+        }
+      ]
+    },
+    {
+      "title": "Memory sentences",
+      "body": "Learn one sentence for each pair and the spellings come with it.",
+      "examples": [
+        {
+          "nl": "Wij reizen met de trein.",
+          "en": "We travel by train."
+        },
+        {
+          "nl": "De oude vrouw heeft een blauwe auto.",
+          "en": "The old woman has a blue car."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which sound?",
+      "prompt": "Listen, then tap the sound you heard.",
+      "items": [
+        {
+          "say": "mijn",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ij / ei"
+        },
+        {
+          "say": "trein",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ij / ei"
+        },
+        {
+          "say": "koud",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ou / au"
+        },
+        {
+          "say": "auto",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ou / au"
+        },
+        {
+          "say": "tijd",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ij / ei"
+        },
+        {
+          "say": "vrouw",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ou / au"
+        },
+        {
+          "say": "klein",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ij / ei"
+        },
+        {
+          "say": "blauw",
+          "options": [
+            "ij / ei",
+            "ou / au"
+          ],
+          "answer": "ou / au"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "mijn"
+        },
+        {
+          "word": "trein"
+        },
+        {
+          "word": "vrouw"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "De trein naar Utrecht vertrekt om twaalf uur.",
+        "voice": "f",
+        "who": "An announcement",
+        "question": "Hoe laat vertrekt de trein?",
+        "options": [
+          "om tien uur",
+          "om twaalf uur",
+          "om twee uur"
+        ],
+        "answer": 1,
+        "explain": "\"twaalf\" is twelve."
+      },
+      {
+        "scene": "Het is koud vandaag. Neem je jas mee.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Hoe is het weer?",
+        "options": [
+          "warm",
+          "koud",
+          "nat"
+        ],
+        "answer": 1,
+        "explain": "\"koud\" (ou) is cold."
+      },
+      {
+        "scene": "Mijn auto is blauw en klein.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Welke auto is van de vrouw?",
+        "options": [
+          "een grote rode auto",
+          "een kleine blauwe auto",
+          "een kleine witte auto"
+        ],
+        "answer": 1,
+        "explain": "\"blauw en klein\" is blue and small."
+      },
+      {
+        "scene": "Ik heb nu geen tijd. Ik bel je morgen.",
+        "voice": "m",
+        "who": "A man on the phone",
+        "question": "Wanneer belt de man?",
+        "options": [
+          "vandaag",
+          "morgen",
+          "volgende week"
+        ],
+        "answer": 1,
+        "explain": "\"Ik bel je morgen\" means I will call you tomorrow."
+      },
+      {
+        "scene": "Wij gaan in mei op reis naar Spanje.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wanneer gaan ze op reis?",
+        "options": [
+          "in maart",
+          "in mei",
+          "in juni"
+        ],
+        "answer": 1,
+        "explain": "\"mei\" (ei) is May."
+      },
+      {
+        "scene": "Mijn vrouw werkt in een winkel.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Waar werkt de vrouw van de man?",
+        "options": [
+          "in een winkel",
+          "in een school",
+          "in een ziekenhuis"
+        ],
+        "answer": 0,
+        "explain": "\"in een winkel\" means in a shop."
+      },
+      {
+        "scene": "Het ijs kost twee euro vijftig.",
+        "voice": "f",
+        "who": "An ice cream seller",
+        "question": "Hoeveel kost het ijs?",
+        "options": [
+          "twee euro",
+          "twee euro vijftig",
+          "vijf euro"
+        ],
+        "answer": 1,
+        "explain": "\"twee euro vijftig\" is €2.50."
+      },
+      {
+        "scene": "De pauze is om half elf.",
+        "voice": "m",
+        "who": "A manager",
+        "question": "Hoe laat is de pauze?",
+        "options": [
+          "om 10.30",
+          "om 11.30",
+          "om 11.00"
+        ],
+        "answer": 0,
+        "explain": "\"half elf\" is 10:30, half an hour before eleven."
+      },
+      {
+        "scene": "Mijn opa is heel oud. Hij is negentig.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Hoe oud is de opa?",
+        "options": [
+          "zeventig",
+          "tachtig",
+          "negentig"
+        ],
+        "answer": 2,
+        "explain": "\"negentig\" is ninety."
+      },
+      {
+        "scene": "Ik rijd elke dag met de fiets naar mijn werk.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Hoe gaat de man naar zijn werk?",
+        "options": [
+          "met de auto",
+          "met de fiets",
+          "met de trein"
+        ],
+        "answer": 1,
+        "explain": "\"met de fiets\" means by bike."
+      }
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "id": "reading-a1-03",
+  "title": "Signs and notices 3",
+  "tutorial": [
+    {
+      "title": "At the station",
+      "body": "Station screens and signs use the same few words.",
+      "examples": [
+        {
+          "nl": "spoor",
+          "en": "platform"
+        },
+        {
+          "nl": "vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "rijdt niet",
+          "en": "is not running"
+        }
+      ]
+    },
+    {
+      "title": "In the shop",
+      "body": "Sale signs and payment signs.",
+      "examples": [
+        {
+          "nl": "kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "korting",
+          "en": "discount"
+        },
+        {
+          "nl": "uitverkoop",
+          "en": "sale"
+        },
+        {
+          "nl": "pinnen",
+          "en": "pay by card"
+        },
+        {
+          "nl": "contant",
+          "en": "cash"
+        }
+      ]
+    },
+    {
+      "title": "Memory trick",
+      "body": "**Vertrek**: the train *treks* away. **Aankomst**: *aan* + *komst*, the coming-in. **Korting**: makes the price *kort* (short).",
+      "examples": [
+        {
+          "nl": "Vertrek 14.12",
+          "en": "Departs 14:12"
+        },
+        {
+          "nl": "50% korting",
+          "en": "50% off"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What does it mean?",
+      "prompt": "Read the sign, then tap what it means.",
+      "items": [
+        {
+          "show": "Vertraging +5 min",
+          "options": [
+            "5 minutes late",
+            "leaves in 5 minutes"
+          ],
+          "answer": "5 minutes late",
+          "explain": ""
+        },
+        {
+          "show": "Spoor 3",
+          "options": [
+            "platform 3",
+            "track closed"
+          ],
+          "answer": "platform 3",
+          "explain": ""
+        },
+        {
+          "show": "Alleen pinnen",
+          "options": [
+            "card only",
+            "cash only"
+          ],
+          "answer": "card only",
+          "explain": ""
+        },
+        {
+          "show": "Korting",
+          "options": [
+            "discount",
+            "sold out"
+          ],
+          "answer": "discount",
+          "explain": ""
+        },
+        {
+          "show": "Aankomst",
+          "options": [
+            "arrival",
+            "departure"
+          ],
+          "answer": "arrival",
+          "explain": ""
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Reading exam: read the short text, then answer the question. Read the question first, then look for the answer in the text.",
+    "pool": [
+      {
+        "text": "Spoor 5 | Intercity Amsterdam | vertrek 14.12",
+        "who": "A screen at the station",
+        "question": "Van welk spoor vertrekt de trein naar Amsterdam?",
+        "options": [
+          "spoor 4",
+          "spoor 5",
+          "spoor 14"
+        ],
+        "answer": 1,
+        "explain": "The platform (spoor) is 5. 14.12 is the time."
+      },
+      {
+        "text": "Sprinter Leiden — rijdt niet",
+        "who": "A screen at the station",
+        "question": "Wat betekent dit?",
+        "options": [
+          "De trein is te laat.",
+          "De trein gaat niet.",
+          "De trein is vol."
+        ],
+        "answer": 1,
+        "explain": "\"rijdt niet\" means is not running."
+      },
+      {
+        "text": "Intercity Utrecht 10.05 — vertraging +10 min",
+        "who": "A screen at the station",
+        "question": "Wat is er met de trein?",
+        "options": [
+          "Hij komt 10 minuten later.",
+          "Hij komt 10 minuten eerder.",
+          "Hij vertrekt over 10 minuten."
+        ],
+        "answer": 0,
+        "explain": "\"vertraging\" is delay."
+      },
+      {
+        "text": "Kassa 3 gesloten. Gebruik kassa 4.",
+        "who": "A sign in a supermarket",
+        "question": "Waar kunt u betalen?",
+        "options": [
+          "bij kassa 3",
+          "bij kassa 4",
+          "bij de ingang"
+        ],
+        "answer": 1,
+        "explain": "Checkout 3 is closed, so use 4."
+      },
+      {
+        "text": "Uitverkoop! Alle jassen 50% korting",
+        "who": "A poster in a shop",
+        "question": "Wat is er goedkoper?",
+        "options": [
+          "alle schoenen",
+          "alle jassen",
+          "alles in de winkel"
+        ],
+        "answer": 1,
+        "explain": "\"jassen\" are coats."
+      },
+      {
+        "text": "Alleen pinnen. Geen contant geld.",
+        "who": "A sign at the checkout",
+        "question": "Hoe kunt u betalen?",
+        "options": [
+          "met contant geld",
+          "met uw pinpas",
+          "met een cadeaubon"
+        ],
+        "answer": 1,
+        "explain": "\"pinnen\" means pay by debit card."
+      },
+      {
+        "text": "Bus 12 rijdt vandaag niet. Neem bus 14.",
+        "who": "A notice at a bus stop",
+        "question": "Welke bus moet u vandaag nemen?",
+        "options": [
+          "bus 12",
+          "bus 14",
+          "bus 4"
+        ],
+        "answer": 1,
+        "explain": "Bus 12 is not running, so take 14."
+      },
+      {
+        "text": "Lijn 8 — aankomst 10.45, vertrek 11.00",
+        "who": "A bus timetable",
+        "question": "Hoe laat vertrekt de bus?",
+        "options": [
+          "om 10.45",
+          "om 11.00",
+          "om 11.45"
+        ],
+        "answer": 1,
+        "explain": "\"vertrek\" is departure."
+      },
+      {
+        "text": "Ruilen of retour: binnen 30 dagen, met kassabon.",
+        "who": "A sign at the till",
+        "question": "Wat heeft u nodig om iets terug te brengen?",
+        "options": [
+          "de kassabon",
+          "uw paspoort",
+          "de doos"
+        ],
+        "answer": 0,
+        "explain": "\"kassabon\" is the receipt."
+      },
+      {
+        "text": "Kaartjes koopt u bij de automaat. Niet bij de chauffeur.",
+        "who": "A sign in a bus",
+        "question": "Waar koopt u een kaartje?",
+        "options": [
+          "in de bus bij de chauffeur",
+          "bij de automaat",
+          "in de winkel"
+        ],
+        "answer": 1,
+        "explain": "\"automaat\" is the ticket machine."
+      }
+    ]
+  }
+}

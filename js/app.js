@@ -122,6 +122,13 @@ async function viewModule(id) {
     return;
   }
 
+  // Fetch all of this module's audio now, so it is on the phone for offline use.
+  audio.prefetch([
+    ...mod.tutorial.flatMap((t) => (t.examples || []).map((e) => ({ text: e.nl }))),
+    ...mod.practice.flatMap((p) => p.items.map((it) => ({ text: it.say || it.word, voice: it.voice }))).filter((x) => x.text),
+    ...mod.quiz.pool.filter((q) => q.scene).map((q) => ({ text: q.scene, voice: q.voice })),
+  ]).catch(() => {});
+
   const steps = [
     ...mod.tutorial.map((t) => ({ kind: 'tutorial', t })),
     ...mod.practice.filter((p) => p.type !== 'speak' || speech.available).map((p) => ({ kind: 'practice', p })),
@@ -169,19 +176,22 @@ async function viewModule(id) {
       render(`${header('Practice')}
         <section class="card">
           <h2>${esc(p.title)}</h2><p class="muted">${esc(p.prompt)} (${k + 1}/${p.items.length})</p>
-          <button class="btn" id="play">🔊 Play</button>
-          <div class="choices">${it.options.map((o) => `<button class="big opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+          ${it.show ? `<blockquote>${md(it.show)}</blockquote>` : ''}
+          ${it.say ? '<button class="btn" id="play">🔊 Play</button>' : ''}
+          <div class="${it.options.some((o) => o.length > 14) ? 'answers' : 'choices'}">${it.options.map((o) => `<button class="big opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
           <p id="fb" class="fb"></p>
         </section>`);
-      const playIt = () => audio.play({ text: it.say, audio: it.audio });
-      on('#play', 'click', playIt);
-      playIt();
+      if (it.say) {
+        const playIt = () => audio.play({ text: it.say, voice: it.voice, audio: it.audio });
+        on('#play', 'click', playIt);
+        playIt();
+      }
       on('.opt', 'click', (e) => {
         const ok = e.currentTarget.dataset.o === it.answer;
         if (ok) right += 1;
         app.querySelectorAll('.opt').forEach((b) => { b.disabled = true; if (b.dataset.o === it.answer) b.classList.add('right'); });
         if (!ok) e.currentTarget.classList.add('wrong');
-        document.getElementById('fb').innerHTML = `${ok ? 'Goed!' : 'Not quite.'} It was <strong>${esc(it.say)}</strong>. <button class="btn" id="go">Next</button>`;
+        document.getElementById('fb').innerHTML = `${ok ? 'Goed!' : 'Not quite.'} ${it.say ? `It was <strong>${esc(it.say)}</strong>.` : `The answer is <strong>${esc(it.answer)}</strong>.`} ${it.explain ? esc(it.explain) : ''} <button class="btn" id="go">Next</button>`;
         on('#go', 'click', () => { k += 1; one(); });
       });
     };
@@ -238,7 +248,7 @@ async function viewModule(id) {
           <h2 class="q">${esc(q.question)}</h2>
           <div class="answers">${q.order.map((n, pos) => `<button class="ans" data-n="${n}"><b>${'ABC'[pos] || pos + 1}</b> ${esc(q.options[n])}</button>`).join('')}</div>
         </section>`);
-      if (q.scene) { const p = () => audio.play({ text: q.scene, audio: q.audio }); on('#play', 'click', p); p(); }
+      if (q.scene) { const p = () => audio.play({ text: q.scene, voice: q.voice, audio: q.audio }); on('#play', 'click', p); p(); }
       on('.ans', 'click', (e) => { q.picked = +e.currentTarget.dataset.n; k += 1; one(); });
     }
 

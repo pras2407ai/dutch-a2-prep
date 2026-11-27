@@ -1,0 +1,247 @@
+{
+  "id": "reading-a1-02",
+  "title": "Signs and notices 2",
+  "tutorial": [
+    {
+      "title": "Rules on signs",
+      "body": "Many signs tell you what you may not do. Look for these words.",
+      "examples": [
+        {
+          "nl": "verboden",
+          "en": "forbidden"
+        },
+        {
+          "nl": "niet",
+          "en": "not"
+        },
+        {
+          "nl": "geen",
+          "en": "no"
+        },
+        {
+          "nl": "alleen",
+          "en": "only"
+        },
+        {
+          "nl": "toegang",
+          "en": "access, entry"
+        }
+      ]
+    },
+    {
+      "title": "Memory tricks",
+      "body": "**Verboden** sounds like *forbidden*. **Geen** goes before a thing: *geen toegang* (no entry). **Niet** goes with an action: *niet roken* (do not smoke).",
+      "examples": [
+        {
+          "nl": "Verboden te roken",
+          "en": "No smoking"
+        },
+        {
+          "nl": "Niet parkeren",
+          "en": "No parking"
+        },
+        {
+          "nl": "Geen toegang",
+          "en": "No entry"
+        }
+      ]
+    },
+    {
+      "title": "Signs you will see",
+      "body": "These come up in buildings, parks and waiting rooms.",
+      "examples": [
+        {
+          "nl": "Alleen voor personeel",
+          "en": "Staff only"
+        },
+        {
+          "nl": "Honden aan de lijn",
+          "en": "Dogs on a lead"
+        },
+        {
+          "nl": "a.u.b.",
+          "en": "please"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What does it mean?",
+      "prompt": "Read the sign, then tap what it means.",
+      "items": [
+        {
+          "show": "Verboden te fietsen",
+          "options": [
+            "No cycling",
+            "Bikes for sale"
+          ],
+          "answer": "No cycling",
+          "explain": ""
+        },
+        {
+          "show": "Niet roken",
+          "options": [
+            "No smoking",
+            "Smoking area"
+          ],
+          "answer": "No smoking",
+          "explain": ""
+        },
+        {
+          "show": "Alleen voor personeel",
+          "options": [
+            "Staff only",
+            "Ask staff"
+          ],
+          "answer": "Staff only",
+          "explain": ""
+        },
+        {
+          "show": "Geen toegang",
+          "options": [
+            "No entry",
+            "Free entry"
+          ],
+          "answer": "No entry",
+          "explain": ""
+        },
+        {
+          "show": "Honden aan de lijn",
+          "options": [
+            "Dogs on a lead",
+            "No dogs"
+          ],
+          "answer": "Dogs on a lead",
+          "explain": ""
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Reading exam: read the short text, then answer the question. Read the question first, then look for the answer in the text.",
+    "pool": [
+      {
+        "text": "Verboden te roken in het hele gebouw.",
+        "who": "A sign in a building",
+        "question": "Wat mag niet?",
+        "options": [
+          "eten",
+          "roken",
+          "bellen"
+        ],
+        "answer": 1,
+        "explain": "\"Verboden te roken\" means no smoking."
+      },
+      {
+        "text": "Alleen voor personeel",
+        "who": "A sign on a door",
+        "question": "Wie mag hier naar binnen?",
+        "options": [
+          "iedereen",
+          "alleen klanten",
+          "alleen mensen die hier werken"
+        ],
+        "answer": 2,
+        "explain": "\"personeel\" means staff."
+      },
+      {
+        "text": "Honden aan de lijn",
+        "who": "A sign in a park",
+        "question": "Wat moet u doen met uw hond?",
+        "options": [
+          "thuis laten",
+          "aan de lijn houden",
+          "los laten lopen"
+        ],
+        "answer": 1,
+        "explain": "\"aan de lijn\" means on a lead."
+      },
+      {
+        "text": "Niet parkeren voor deze uitrit. Ook niet even!",
+        "who": "A sign on a garage",
+        "question": "Wat mag hier niet?",
+        "options": [
+          "de auto neerzetten",
+          "fietsen",
+          "lopen"
+        ],
+        "answer": 0,
+        "explain": "\"Niet parkeren\" means do not park."
+      },
+      {
+        "text": "Fietsen niet tegen de ruit zetten a.u.b.",
+        "who": "A sign on a shop window",
+        "question": "Waar mogen de fietsen niet staan?",
+        "options": [
+          "in de fietsenstalling",
+          "tegen het raam",
+          "op straat"
+        ],
+        "answer": 1,
+        "explain": "\"de ruit\" is the window."
+      },
+      {
+        "text": "Geen toegang voor onbevoegden",
+        "who": "A sign on a gate",
+        "question": "Wie mag hier niet komen?",
+        "options": [
+          "mensen zonder toestemming",
+          "kinderen",
+          "personeel"
+        ],
+        "answer": 0,
+        "explain": "\"onbevoegden\" are people without permission."
+      },
+      {
+        "text": "Mobiele telefoon uit in de wachtkamer",
+        "who": "A sign at the doctor's",
+        "question": "Wat moet u doen in de wachtkamer?",
+        "options": [
+          "bellen",
+          "uw telefoon uitzetten",
+          "buiten wachten"
+        ],
+        "answer": 1,
+        "explain": "\"uit\" here means switched off."
+      },
+      {
+        "text": "Kinderen onder 8 jaar alleen met een volwassene.",
+        "who": "A sign at a swimming pool",
+        "question": "Wie mag zonder volwassene zwemmen?",
+        "options": [
+          "een kind van 6",
+          "een kind van 7",
+          "een kind van 10"
+        ],
+        "answer": 2,
+        "explain": "Only children under 8 need an adult."
+      },
+      {
+        "text": "Hier geen afval neerzetten. Boete: €95",
+        "who": "A sign on a street",
+        "question": "Wat gebeurt er als u hier afval neerzet?",
+        "options": [
+          "U moet €95 betalen.",
+          "U krijgt €95.",
+          "Er gebeurt niets."
+        ],
+        "answer": 0,
+        "explain": "\"boete\" is a fine."
+      },
+      {
+        "text": "Stilte a.u.b. Examen bezig.",
+        "who": "A sign at a school",
+        "question": "Waarom moet u stil zijn?",
+        "options": [
+          "Er is een examen.",
+          "Er slaapt een baby.",
+          "De bibliotheek is dicht."
+        ],
+        "answer": 0,
+        "explain": "\"Examen bezig\" means an exam is in progress."
+      }
+    ]
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": "listening-a1-06",
+  "title": "Putting the sounds together",
+  "tutorial": [
+    {
+      "title": "All the sounds so far",
+      "body": "Tap each word. Each one has one of the sounds from this unit: short and long vowels, ie, oe, eu, ui, ij/ei, ou/au, g/ch, r and sch.",
+      "examples": [
+        {
+          "nl": "maan",
+          "en": "moon"
+        },
+        {
+          "nl": "fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "goed",
+          "en": "good"
+        },
+        {
+          "nl": "leuk",
+          "en": "nice"
+        },
+        {
+          "nl": "huis",
+          "en": "house"
+        },
+        {
+          "nl": "trein",
+          "en": "train"
+        },
+        {
+          "nl": "koud",
+          "en": "cold"
+        },
+        {
+          "nl": "school",
+          "en": "school"
+        }
+      ]
+    },
+    {
+      "title": "Words run together",
+      "body": "In normal speech, Dutch words join up. *Hoe gaat het?* sounds like *hoegaatet*. Do not try to hear every word. Listen for the important ones.",
+      "examples": [
+        {
+          "nl": "Hoe gaat het?",
+          "en": "How are you?"
+        },
+        {
+          "nl": "Dank je wel.",
+          "en": "Thank you."
+        },
+        {
+          "nl": "Ik weet het niet.",
+          "en": "I don't know."
+        },
+        {
+          "nl": "Tot morgen!",
+          "en": "See you tomorrow!"
+        }
+      ]
+    },
+    {
+      "title": "Exam tip: question first",
+      "body": "In the Listening exam, read the question before the scene plays. Then you know what to listen for: a time, a day, a place or a thing.",
+      "examples": [
+        {
+          "nl": "Wanneer?",
+          "en": "When?"
+        },
+        {
+          "nl": "Waar?",
+          "en": "Where?"
+        },
+        {
+          "nl": "Hoeveel?",
+          "en": "How much, how many?"
+        },
+        {
+          "nl": "Wat?",
+          "en": "What?"
+        },
+        {
+          "nl": "Wie?",
+          "en": "Who?"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Find the word",
+      "prompt": "Listen to the sentence, then tap the word you heard in it.",
+      "items": [
+        {
+          "say": "De bus komt om tien uur.",
+          "options": [
+            "tien",
+            "twee"
+          ],
+          "answer": "tien"
+        },
+        {
+          "say": "Mijn zus woont in Utrecht.",
+          "options": [
+            "zus",
+            "zoon"
+          ],
+          "answer": "zus"
+        },
+        {
+          "say": "Het huis is erg mooi.",
+          "options": [
+            "huis",
+            "haas"
+          ],
+          "answer": "huis"
+        },
+        {
+          "say": "Wij eten vandaag vis.",
+          "options": [
+            "vis",
+            "vies"
+          ],
+          "answer": "vis"
+        },
+        {
+          "say": "Ik heb een rode fiets.",
+          "options": [
+            "rode",
+            "oude"
+          ],
+          "answer": "rode"
+        },
+        {
+          "say": "Hij werkt op maandag.",
+          "options": [
+            "maandag",
+            "dinsdag"
+          ],
+          "answer": "maandag"
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "huis"
+        },
+        {
+          "word": "trein"
+        },
+        {
+          "word": "acht"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Like the Listening exam: you hear a short scene, then answer a question. Tap \"Play again\" if you need it.",
+    "pool": [
+      {
+        "scene": "Hallo, met Sara. Ik ben ziek. Ik kom vandaag niet werken.",
+        "voice": "f",
+        "who": "A woman calling work",
+        "question": "Waarom belt Sara?",
+        "options": [
+          "Ze is ziek.",
+          "Ze is te laat.",
+          "Ze heeft vakantie."
+        ],
+        "answer": 0,
+        "explain": "\"Ik ben ziek\" means I am ill."
+      },
+      {
+        "scene": "De bus naar het ziekenhuis komt om kwart over drie.",
+        "voice": "m",
+        "who": "A bus driver",
+        "question": "Hoe laat komt de bus?",
+        "options": [
+          "om 3.15",
+          "om 3.45",
+          "om 2.45"
+        ],
+        "answer": 0,
+        "explain": "\"kwart over drie\" is a quarter past three."
+      },
+      {
+        "scene": "Ik woon op de tweede verdieping, op nummer achttien.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wat is het huisnummer?",
+        "options": [
+          "acht",
+          "achttien",
+          "tachtig"
+        ],
+        "answer": 1,
+        "explain": "\"achttien\" is eighteen."
+      },
+      {
+        "scene": "Wij eten vanavond vis met rijst.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Wat eten ze vanavond?",
+        "options": [
+          "vlees met rijst",
+          "vis met aardappels",
+          "vis met rijst"
+        ],
+        "answer": 2,
+        "explain": "\"vis met rijst\" is fish with rice."
+      },
+      {
+        "scene": "Op zondag zijn we open van twaalf tot vijf.",
+        "voice": "f",
+        "who": "A shop assistant",
+        "question": "Wanneer is de winkel open op zondag?",
+        "options": [
+          "van 10 tot 5",
+          "van 12 tot 5",
+          "van 12 tot 6"
+        ],
+        "answer": 1,
+        "explain": "\"van twaalf tot vijf\" is from 12 to 5."
+      },
+      {
+        "scene": "Mijn vrouw komt uit Polen. Ik kom uit India.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Waar komt de man vandaan?",
+        "options": [
+          "uit Polen",
+          "uit India",
+          "uit Nederland"
+        ],
+        "answer": 1,
+        "explain": "He says \"Ik kom uit India\"."
+      },
+      {
+        "scene": "Neem de tweede straat links. De apotheek is naast de bakker.",
+        "voice": "f",
+        "who": "A woman giving directions",
+        "question": "Waar is de apotheek?",
+        "options": [
+          "naast de bakker",
+          "tegenover de bakker",
+          "naast de school"
+        ],
+        "answer": 0,
+        "explain": "\"naast de bakker\" means next to the baker."
+      },
+      {
+        "scene": "Het kost zeven euro per persoon. Kinderen zijn gratis.",
+        "voice": "m",
+        "who": "A man at a museum",
+        "question": "Hoeveel betalen kinderen?",
+        "options": [
+          "niets",
+          "zeven euro",
+          "drie euro"
+        ],
+        "answer": 0,
+        "explain": "\"gratis\" means free."
+      },
+      {
+        "scene": "Ik ga woensdag naar de dokter, om half elf.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wanneer gaat de vrouw naar de dokter?",
+        "options": [
+          "woensdag om 10.30",
+          "woensdag om 11.30",
+          "dinsdag om 10.30"
+        ],
+        "answer": 0,
+        "explain": "\"woensdag\" is Wednesday and \"half elf\" is 10:30."
+      },
+      {
+        "scene": "Ik zoek een huis met een tuin, voor mij en mijn twee kinderen.",
+        "voice": "m",
+        "who": "A man at an estate agent",
+        "question": "Wat zoekt de man?",
+        "options": [
+          "een huis met een tuin",
+          "een huis met een garage",
+          "een appartement in de stad"
+        ],
+        "answer": 0,
+        "explain": "\"een huis met een tuin\" is a house with a garden."
+      }
+    ]
+  }
+}

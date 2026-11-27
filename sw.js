@@ -1,6 +1,6 @@
 // Offline support. The app shell is cached on install. Lesson files and audio
 // are cached the first time they load, so they keep working without internet.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'js/app.js', 'js/course.js', 'js/store.js', 'js/sync.js', 'js/audio.js', 'js/speech.js', 'js/config.js',

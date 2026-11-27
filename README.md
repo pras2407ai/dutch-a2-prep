@@ -34,14 +34,16 @@ Open the site in Safari, tap **Share**, then **Add to Home Screen**.
 1. Write `content/modules/<module-id>.json`, using `listening-a1-01.json` as the model. The quiz pool needs at least 10 questions, so a retry gets a fresh set.
 2. Add the id to `AVAILABLE` in `js/course.js`.
 
-## Setting up the shared board
+## Shared board
 
-1. Supabase project "Dutch A2 Prep" (eu-central-1) has `supabase/schema.sql` applied, and `js/config.js` points to it. To recreate it: make a project and run `supabase/schema.sql`.
+The board runs on the Supabase project "Dutch A2 Prep" (eu-central-1), set up from `supabase/schema.sql`. `js/config.js` holds its URL and publishable key. To rebuild it elsewhere:
+
+1. Create a Supabase project and run `supabase/schema.sql`.
 2. Set the household code with the `insert into household …` line at the end of the schema.
 3. Put the project URL and publishable key in `js/config.js`.
 
-Until then, the app keeps progress on each phone only.
+If `js/config.js` is left empty, the app keeps progress on each phone only.
 
 ## Hosting
 
-The site is static, with no build step. GitHub Pages serves it from the `main` branch root.
+The site is static, with no build step. GitHub Pages serves it from the `main` branch root at https://pras2407ai.github.io/dutch-a2-prep/.

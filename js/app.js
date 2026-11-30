@@ -1,4 +1,5 @@
-import { SECTIONS, MODULES, AVAILABLE, PASS_MARK, QUIZ_SIZE, sectionById, todaysFocus } from './course.js';
+import { SECTIONS, MODULES, AVAILABLE, PASS_MARK, QUIZ_SIZE, sectionById } from './course.js';
+import * as plan from './plan.js';
 import * as store from './store.js';
 import * as sync from './sync.js';
 import * as audio from './audio.js';
@@ -13,6 +14,8 @@ const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replac
 const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const bar = (done, total) => `<div class="bar" role="progressbar" aria-valuenow="${done}" aria-valuemax="${total}"><span style="width:${total ? (100 * done) / total : 0}%"></span></div>`;
 const daysLeft = (iso) => Math.max(0, Math.ceil((Date.parse(iso) - Date.now()) / 864e5));
+const longDate = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const examDate = (sectionId) => store.get().plan?.exams?.[sectionId] || plan.DEFAULT_EXAMS[sectionId];
 function render(html) { audio.stop(); app.innerHTML = html; window.scrollTo(0, 0); }
 function on(sel, ev, fn) { app.querySelectorAll(sel).forEach((el) => el.addEventListener(ev, fn)); }
 
@@ -43,49 +46,135 @@ function viewWelcome() {
       } catch { msg.textContent = 'Could not check the code. Are you online?'; return; }
     }
     store.setLearner(who, code);
-    location.hash = '#/';
+    msg.textContent = 'Setting things up…';
+    try {
+      const [saved, everyone] = await Promise.all([sync.loadPlan(who), sync.board()]);
+      if (everyone?.[who]) store.restore(everyone[who].results, everyone[who].days);
+      if (saved) store.setPlan(saved);
+    } catch { /* offline: start fresh */ }
+    location.hash = store.get().plan ? '#/' : '#/setup/exams';
     route();
   });
+}
+
+// Step 1: exam timeline
+function viewSetupExams() {
+  const s = store.get();
+  const draft = { ...plan.DEFAULT_EXAMS, ...(s.plan?.exams || {}), ...(window.__draftExams || {}) };
+  const min = new Date(Date.now() + 14 * 864e5).toLocaleDateString('en-CA');
+  render(`
+    <p class="eyebrow">Step 1 of 2</p>
+    <h1>When are your exams?</h1>
+    <p class="muted">Pick the date for each exam. Not booked yet? Choose the date you're aiming for. You can change it later, and DUO lets you move a booking for free up to 7 days before.</p>
+    <section class="card">
+      ${SECTIONS.map((sec) => `
+        <label class="field daterow"><span><strong>${esc(sec.name)}</strong> <span class="muted small">${esc(sec.nl)}</span></span>
+          <input type="date" data-sec="${sec.id}" value="${draft[sec.id]}" min="${min}" required></label>`).join('')}
+    </section>
+    <section class="card timeline" id="tl"></section>
+    <button class="btn primary" id="next">Next: your study time</button>`);
+  const read = () => Object.fromEntries([...app.querySelectorAll('[data-sec]')].map((i) => [i.dataset.sec, i.value]));
+  const drawTimeline = () => {
+    const ex = read();
+    const groups = {};
+    for (const sec of SECTIONS) (groups[ex[sec.id]] ??= []).push(sec.name);
+    document.getElementById('tl').innerHTML = `<h3>Your timeline</h3><ol class="tl">${Object.keys(groups).filter(Boolean).sort().map((d) =>
+      `<li><span class="when">${esc(longDate(d))}</span><span>${esc(groups[d].join(' + '))}</span><span class="muted small">in ${daysLeft(d)} days</span></li>`).join('')}</ol>`;
+  };
+  on('[data-sec]', 'change', drawTimeline);
+  drawTimeline();
+  on('#next', 'click', () => {
+    const ex = read();
+    if (Object.values(ex).some((v) => !v)) { alert('Please pick a date for every exam.'); return; }
+    window.__draftExams = ex;
+    location.hash = '#/setup/plan';
+  });
+}
+
+// Step 2: minutes per day and days per week, with a recommendation
+function viewSetupPlan() {
+  const s = store.get();
+  const exams = window.__draftExams || s.plan?.exams;
+  if (!exams) { location.hash = '#/setup/exams'; return; }
+  const rec = plan.recommend(exams, s.results);
+  let minutes = s.plan?.minutes || rec?.minutes || 30;
+  let days = s.plan?.days || rec?.days || 5;
+  const draw = () => {
+    const c = plan.check(exams, minutes, days, s.results);
+    const pill = (kind, v) => `<button class="seg ${v === (kind === 'm' ? minutes : days) ? 'on' : ''}" data-${kind}="${v}">${kind === 'm' ? `${v} min` : v}${rec && v === (kind === 'm' ? rec.minutes : rec.days) ? '<span class="rec">recommended</span>' : ''}</button>`;
+    render(`
+      <p class="eyebrow">Step 2 of 2</p>
+      <h1>How much time can you study?</h1>
+      <p class="muted">Each 15 minutes is one module. ${rec ? `For your exam dates I recommend <strong>${rec.minutes} minutes a day, ${rec.days} days a week</strong>. That's the lightest plan that still finishes every exam's modules with a week left for mock exams.` : 'Even an hour a day, every day, does not fit all the modules before your exam dates. Consider moving an exam later.'}</p>
+      <section class="card">
+        <h3>Minutes per day</h3><div class="segs">${plan.MINUTE_OPTIONS.map((v) => pill('m', v)).join('')}</div>
+        <h3 class="gap">Days per week</h3><div class="segs">${plan.DAY_OPTIONS.map((v) => pill('d', v)).join('')}</div>
+      </section>
+      <section class="card ${c.ok ? 'ok' : 'warn'}">
+        <h3>${c.ok ? '✓ On track' : '⚠ Not enough time'}</h3>
+        <p class="small">${minutes / 15} module${minutes > 15 ? 's' : ''} a day × ${days} days = ${(minutes / 15) * days} modules a week.</p>
+        <ul class="small plancheck">${c.rows.map((r) => `<li><strong>${esc(r.sections.join(' + '))}</strong> by ${esc(longDate(r.date))}: ${r.need} modules to do, room for ${r.have}${r.short ? ` <span class="bad">· ${r.short} short</span>` : ''}</li>`).join('')}</ul>
+        ${c.ok ? '' : '<p class="small">Pick more time, or go back and move an exam date.</p>'}
+      </section>
+      <button class="btn primary" id="save">Save my plan</button>
+      <a class="btn" href="#/setup/exams">‹ Back to exam dates</a>`);
+    on('[data-m]', 'click', (e) => { minutes = +e.currentTarget.dataset.m; draw(); });
+    on('[data-d]', 'click', (e) => { days = +e.currentTarget.dataset.d; draw(); });
+    on('#save', 'click', () => {
+      const p = { exams, minutes, days, updated: new Date().toISOString() };
+      store.setPlan(p);
+      window.__draftExams = null;
+      sync.savePlan(p).catch(() => {});
+      location.hash = '#/';
+    });
+  };
+  draw();
 }
 
 // ---------- home ----------
 function viewHome() {
   const s = store.get();
-  const focus = todaysFocus();
-  const doneToday = s.days.includes(store.today());
-  let pick = null;
-  for (const id of focus.sections) {
-    const m = store.nextModule(id);
-    if (m && AVAILABLE.has(m.id)) { pick = m; break; }
-  }
-  if (!pick) {
-    // Nothing ready in today's sections yet: offer the next ready module anywhere.
-    for (const sec of SECTIONS) { const m = store.nextModule(sec.id); if (m && AVAILABLE.has(m.id)) { pick = m; break; } }
-  }
+  const p = s.plan;
+  const slots = plan.todaysSlots(p, s.results);
+  const goal = p.minutes / 15;
+  const done = store.doneToday();
+  const mocks = plan.mockWeek(p);
+  // One row per slot: the section's next module, then the one after if a section has two slots.
+  const seen = {};
+  const rows = slots.map((sec) => {
+    const n = (seen[sec] = (seen[sec] ?? -1) + 1);
+    const m = sectionById(sec).modules.filter((x) => !s.results[x.id]?.passed)[n];
+    return { sec, m };
+  });
+  const first = rows[0]?.m;
+  const weekDays = s.days.filter((d) => d >= plan.weekStart()).length;
   const streak = store.streak();
+  const next = [...SECTIONS].sort((a, b) => examDate(a.id).localeCompare(examDate(b.id)))[0];
   render(`
     <section class="card today">
-      <p class="eyebrow">${esc(focus.label)}</p>
-      <h1>Hoi ${esc(s.learner)}${doneToday ? ' · done for today ✓' : ''}</h1>
-      ${pick ? `
-        <p>Today's 15 minutes: <strong>${esc(sectionById(pick.section).name)} · ${esc(pick.title)}</strong></p>
-        <a class="btn primary" href="#/module/${pick.id}">${doneToday ? 'Do another one' : 'Start'}</a>`
+      <p class="eyebrow">Your plan: ${p.minutes} min a day, ${p.days} days a week</p>
+      <h1>Hoi ${esc(s.learner)}${done >= goal ? ' · done for today ✓' : ''}</h1>
+      ${rows.length ? `
+        <p>Today: <strong>${Math.min(done, goal)} of ${goal}</strong> module${goal > 1 ? 's' : ''} done.</p>
+        <ol class="todo">${rows.map((r) => `<li>${esc(sectionById(r.sec).name)} · ${esc(r.m.title)}</li>`).join('')}</ol>
+        <a class="btn primary" href="#/module/${first.id}">${done >= goal ? 'Do an extra one' : done ? 'Continue' : 'Start'}</a>`
         : `<p>New modules are on their way. Check back soon.</p>`}
-      ${focus.mock ? `<p class="muted">Mock-exam week: also try DUO's official practice exams at <a href="https://www.inburgeren.nl/examen-doen/oefenen.jsp" target="_blank" rel="noopener">inburgeren.nl</a> (on a computer, not Safari for Speaking).</p>` : ''}
-      <p class="muted">Streak: ${streak} day${streak === 1 ? '' : 's'}</p>
+      ${mocks.length ? `<p class="muted">Mock-exam week for ${esc(mocks.join(' and '))}: try DUO's official practice exams at <a href="https://www.inburgeren.nl/examen-doen/oefenen.jsp" target="_blank" rel="noopener">inburgeren.nl</a> (on a computer, not Safari for Speaking).</p>` : ''}
+      <p class="muted small">This week: ${weekDays} of ${p.days} days · Streak: ${streak} day${streak === 1 ? '' : 's'} · Next exam: ${esc(next.name)} in ${daysLeft(examDate(next.id))} days</p>
     </section>
     <h2 class="section-title">Your exams</h2>
     <div class="grid">
       ${SECTIONS.map((sec) => {
-        const p = store.sectionProgress(sec.id);
+        const pr = store.sectionProgress(sec.id);
         return `<a class="card section" href="#/section/${sec.id}">
           <h3>${esc(sec.name)}</h3>
-          <p class="muted small">Exam in ${daysLeft(sec.due)} days</p>
-          ${bar(p.done, p.total)}
-          <p class="small">${p.done} of ${p.total} modules</p>
+          <p class="muted small">Exam in ${daysLeft(examDate(sec.id))} days</p>
+          ${bar(pr.done, pr.total)}
+          <p class="small">${pr.done} of ${pr.total} modules</p>
         </a>`;
       }).join('')}
-    </div>`);
+    </div>
+    <a class="btn" href="#/setup/exams">Change exam dates or study time</a>`);
 }
 
 // ---------- section ----------
@@ -95,7 +184,7 @@ function viewSection(id) {
   render(`
     <a href="#/" class="back">‹ Home</a>
     <h1>${esc(sec.name)} <span class="muted">${esc(sec.nl)}</span></h1>
-    <p class="muted">Exam deadline ${new Date(sec.due).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}. Quiz style: ${esc(sec.quiz)}.</p>
+    <p class="muted">Your exam: ${esc(longDate(examDate(sec.id)))}. Quiz style: ${esc(sec.quiz)}.</p>
     ${sec.units.map((u) => `
       <h2 class="unit">${esc(u.name)} <span class="tag">${u.level}${u.level === 'B1' ? ' · optional' : ''}</span></h2>
       <ul class="modules">
@@ -273,7 +362,7 @@ async function viewModule(id) {
             <p>Right answer: <strong>${esc(q.options[q.answer])}</strong>${q.picked != null ? ` · you chose ${esc(q.options[q.picked])}` : ''}</p>
             <p class="muted">${esc(q.explain || '')}</p></section>`).join('')}` : ''}
         <div class="actions">
-          ${passed ? `<a class="btn primary" href="#/">Done</a>` : `<button class="btn primary" id="retry">Try a new set of questions</button>`}
+          ${passed ? `<a class="btn primary" href="#/">${store.doneToday() < store.get().plan.minutes / 15 ? 'Next module for today' : 'Done'}</a>` : `<button class="btn primary" id="retry">Try a new set of questions</button>`}
           <a class="btn" href="#/section/${meta.section}">Back to ${esc(sec.name)}</a>
         </div>`);
       on('#retry', 'click', () => showQuiz());
@@ -291,7 +380,7 @@ async function viewBoard() {
   if (sync.enabled()) {
     try { await sync.flush(); data = await sync.board(); } catch { /* offline */ }
   }
-  const people = data || { [me.learner]: { results: me.results, days: me.days } };
+  const people = data || { [me.learner]: { results: me.results, days: me.days, plan: me.plan } };
   const status = document.getElementById('status');
   if (!status) return; // navigated away
   status.textContent = data ? 'Live from both phones.' : sync.enabled() ? 'Offline: showing only this phone.' : 'The shared board is not set up yet: showing only this phone.';
@@ -304,7 +393,7 @@ async function viewBoard() {
     return { l, p, avg, total, streak: store.streak(p.days) };
   });
   document.getElementById('board').innerHTML = `
-    <div class="versus">${stats.map((s) => `<div class="card center"><h2>${s.l}</h2><p class="score">${s.total}</p><p class="small muted">modules passed</p><p class="small">🔥 ${s.streak}-day streak</p><p class="small">Quiz average this week: ${s.avg}/5</p></div>`).join('')}</div>
+    <div class="versus">${stats.map((s) => `<div class="card center"><h2>${s.l}</h2><p class="score">${s.total}</p><p class="small muted">modules passed</p><p class="small">🔥 ${s.streak}-day streak</p><p class="small">Quiz average this week: ${s.avg}/5</p>${s.p.plan ? `<p class="small muted">${s.p.plan.minutes} min × ${s.p.plan.days} days a week</p>` : ''}</div>`).join('')}</div>
     ${SECTIONS.map((sec) => `<section class="card"><h3>${esc(sec.name)}</h3>
       ${stats.map((s) => { const pr = store.sectionProgress(sec.id, s.p.results); return `<div class="row small"><span class="who">${s.l}</span>${bar(pr.done, pr.total)}<span>${pr.done}/${pr.total}</span></div>`; }).join('')}
     </section>`).join('')}`;
@@ -319,6 +408,7 @@ function viewSettings() {
       <p>Learning as <strong>${esc(s.learner)}</strong> on this phone.</p>
       <p class="muted small">Shared board: ${sync.enabled() ? (s.code ? 'connected' : 'no household code') : 'not set up yet'}. ${s.queue.length ? `${s.queue.length} result(s) waiting to sync.` : ''}</p>
       <p class="muted small">Pronunciation check: ${speech.available ? 'available' : 'not available on this browser'}.</p>
+      <a class="btn" href="#/setup/exams">Change exam dates or study time</a>
       <button class="btn" id="switch">Switch learner</button>
     </section>
     <section class="card">
@@ -334,6 +424,8 @@ function route() {
   const [, view, arg] = (location.hash || '#/').split('/');
   document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('active', a.dataset.nav === view));
   if (!s.learner) return viewWelcome();
+  if (view === 'setup') return arg === 'plan' ? viewSetupPlan() : viewSetupExams();
+  if (!s.plan) { location.hash = '#/setup/exams'; return; }
   if (view === 'section') return viewSection(arg);
   if (view === 'module') return viewModule(arg);
   if (view === 'board') return viewBoard();

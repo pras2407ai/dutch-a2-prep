@@ -5,7 +5,7 @@ import { SECTIONS, MODULES, PASS_MARK } from './course.js';
 const KEY = 'a2prep.v1';
 
 function blank() {
-  return { learner: null, code: '', results: {}, days: [], queue: [] };
+  return { learner: null, code: '', results: {}, days: [], queue: [], plan: null, done: {} };
 }
 
 let state = load();
@@ -33,6 +33,21 @@ export function setLearner(learner, code) {
   save();
 }
 
+// Bring back progress saved on the board (new phone or reinstall).
+export function restore(results = {}, days = []) {
+  for (const [id, r] of Object.entries(results)) {
+    const mine = state.results[id];
+    if (!mine || r.best > mine.best || (r.passed && !mine.passed)) state.results[id] = r;
+  }
+  state.days = [...new Set([...state.days, ...days])];
+  save();
+}
+
+export function setPlan(plan) { state.plan = plan; save(); }
+
+// Modules passed today, for the "x of y done today" count.
+export const doneToday = () => state.done[today()] || 0;
+
 export function result(moduleId) { return state.results[moduleId]; }
 export const isPassed = (moduleId) => !!state.results[moduleId]?.passed;
 
@@ -55,6 +70,7 @@ export function recordQuiz(moduleId, score) {
   state.results[moduleId] = { best: Math.max(prev.best, score), passed, attempts: prev.attempts + 1, at: new Date().toISOString() };
   const day = today();
   if (!state.days.includes(day)) state.days.push(day);
+  if (score >= PASS_MARK && !prev.passed) state.done[day] = (state.done[day] || 0) + 1;
   state.queue.push({ module: moduleId, score, passed: score >= PASS_MARK, day });
   save();
   return state.results[moduleId];

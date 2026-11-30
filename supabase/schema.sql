@@ -61,3 +61,24 @@ grant execute on function record_result(text, text, text, int, boolean, date) to
 
 -- Set the household code once (run separately, replacing the code):
 -- insert into household (code_hash) values (encode(sha256(convert_to('your-code', 'UTF8')), 'hex'));
+
+-- Study plans (exam dates, minutes per day, days per week), one per learner.
+create table if not exists plans (
+  learner text primary key references learners(name),
+  plan jsonb not null,
+  updated_at timestamptz not null default now()
+);
+alter table plans enable row level security;
+create policy "board is readable" on plans for select to anon, authenticated using (true);
+
+create or replace function save_plan(p_code text, p_learner text, p_plan jsonb)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not check_code(p_code) then raise exception 'bad household code'; end if;
+  if octet_length(p_plan::text) > 4000 then raise exception 'plan too large'; end if;
+  insert into plans (learner, plan, updated_at) values (p_learner, p_plan, now())
+  on conflict (learner) do update set plan = excluded.plan, updated_at = now();
+end;
+$$;
+revoke all on function save_plan(text, text, jsonb) from public;
+grant execute on function save_plan(text, text, jsonb) to anon, authenticated;

@@ -1,9 +1,9 @@
 // Offline support. The app shell is cached on install. Lesson files and audio
 // are cached the first time they load, so they keep working without internet.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
-  'js/app.js', 'js/course.js', 'js/store.js', 'js/sync.js', 'js/audio.js', 'js/speech.js', 'js/config.js',
+  'js/app.js', 'js/course.js', 'js/store.js', 'js/sync.js', 'js/audio.js', 'js/speech.js', 'js/config.js', 'js/plan.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 

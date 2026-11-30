@@ -102,17 +102,3 @@ function build() {
 export const SECTIONS = build();
 export const MODULES = Object.fromEntries(SECTIONS.flatMap((s) => s.modules).map((m) => [m.id, m]));
 export const sectionById = (id) => SECTIONS.find((s) => s.id === id);
-
-// The calendar from the blueprint: which section to work on today.
-export function todaysFocus(date = new Date()) {
-  const d = date.toISOString().slice(0, 10);
-  const start = Date.parse('2026-12-01');
-  const dayNo = Math.max(0, Math.floor((Date.parse(d) - start) / 864e5));
-  const alt = (a, b) => (dayNo % 2 === 0 ? a : b);
-  if (d <= '2027-03-14') return { sections: [alt('reading', 'listening'), alt('listening', 'reading')], label: 'Reading and Listening block' };
-  if (d <= '2027-03-31') return { sections: ['reading', 'listening'], label: 'Mock exams for Reading and Listening', mock: true };
-  if (d <= '2027-04-25') return { sections: ['writing'], label: 'Writing block' };
-  if (d <= '2027-04-30') return { sections: ['writing'], label: 'Mock exam for Writing', mock: true };
-  if (d <= '2027-06-20') return { sections: [alt('speaking', 'knm'), alt('knm', 'speaking')], label: 'Speaking and KNM block' };
-  return { sections: ['speaking', 'knm'], label: 'Mock exams for Speaking and KNM', mock: true };
-}

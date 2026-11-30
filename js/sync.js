@@ -35,6 +35,20 @@ export async function flush() {
   }
 }
 
+export async function savePlan(plan) {
+  const { learner, code } = store.get();
+  if (!enabled() || !learner || !code) return;
+  await rpc('save_plan', { p_code: code, p_learner: learner, p_plan: plan });
+}
+
+export async function loadPlan(learner) {
+  if (!enabled()) return null;
+  const r = await fetch(`${SUPABASE_URL}/rest/v1/plans?select=plan&learner=eq.${encodeURIComponent(learner)}`, { headers: headers() });
+  if (!r.ok) return null;
+  const rows = await r.json();
+  return rows[0]?.plan || null;
+}
+
 // Everyone's results, shaped like the local store: { PD: { results, days }, CM: {...} }
 export async function board() {
   if (!enabled()) return null;
@@ -42,11 +56,13 @@ export async function board() {
     if (!r.ok) throw new Error(`board failed: ${r.status}`);
     return r.json();
   });
-  const [results, days] = await Promise.all([
+  const [results, days, plans] = await Promise.all([
     get('results?select=learner,module_id,best_score,passed,attempts,updated_at'),
     get('study_days?select=learner,day'),
+    get('plans?select=learner,plan').catch(() => []),
   ]);
   const out = {};
+  for (const p of plans) { out[p.learner] ??= { results: {}, days: [] }; out[p.learner].plan = p.plan; }
   for (const r of results) {
     out[r.learner] ??= { results: {}, days: [] };
     out[r.learner].results[r.module_id] = { best: r.best_score, passed: r.passed, attempts: r.attempts, at: r.updated_at };

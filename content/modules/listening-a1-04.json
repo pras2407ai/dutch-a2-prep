@@ -184,7 +184,11 @@
           "morgen om negen uur"
         ],
         "answer": 1,
-        "explain": "\"morgen om acht uur\" is tomorrow at eight."
+        "explain": "\"morgen om acht uur\" is tomorrow at eight.",
+        "en": {
+          "text": "I'll come tomorrow at eight o'clock.",
+          "q": "When is the woman coming?"
+        }
       },
       {
         "scene": "Goedenavond. Een tafel voor twee, graag.",
@@ -197,7 +201,11 @@
           "de rekening"
         ],
         "answer": 0,
-        "explain": "\"een tafel voor twee\" is a table for two."
+        "explain": "\"een tafel voor twee\" is a table for two.",
+        "en": {
+          "text": "Good evening. A table for two, please.",
+          "q": "What does the man want?"
+        }
       },
       {
         "scene": "De winkel gaat om zes uur dicht.",
@@ -210,7 +218,11 @@
           "om zeven uur"
         ],
         "answer": 1,
-        "explain": "\"om zes uur dicht\" means closed at six."
+        "explain": "\"om zes uur dicht\" means closed at six.",
+        "en": {
+          "text": "The shop closes at six o'clock.",
+          "q": "What time does the shop close?"
+        }
       },
       {
         "scene": "Mijn dochter zit in groep acht.",
@@ -223,7 +235,11 @@
           "groep acht"
         ],
         "answer": 2,
-        "explain": "\"groep acht\" is year 8, the last year of primary school."
+        "explain": "\"groep acht\" is year 8, the last year of primary school.",
+        "en": {
+          "text": "My daughter is in year eight.",
+          "q": "Which year is the daughter in?"
+        }
       },
       {
         "scene": "Het is mooi weer vandaag. Zullen we gaan wandelen?",
@@ -236,7 +252,11 @@
           "zwemmen"
         ],
         "answer": 0,
-        "explain": "\"wandelen\" means to go for a walk."
+        "explain": "\"wandelen\" means to go for a walk.",
+        "en": {
+          "text": "The weather is nice today. Shall we go for a walk?",
+          "q": "What does the woman want to do?"
+        }
       },
       {
         "scene": "Ik werk vaak in de nacht in het ziekenhuis.",
@@ -249,7 +269,11 @@
           "in de nacht"
         ],
         "answer": 2,
-        "explain": "\"in de nacht\" is at night."
+        "explain": "\"in de nacht\" is at night.",
+        "en": {
+          "text": "I often work nights at the hospital.",
+          "q": "When does the man often work?"
+        }
       },
       {
         "scene": "De groente is goedkoop vandaag.",
@@ -262,7 +286,11 @@
           "het brood"
         ],
         "answer": 1,
-        "explain": "\"goedkoop\" means cheap."
+        "explain": "\"goedkoop\" means cheap.",
+        "en": {
+          "text": "The vegetables are cheap today.",
+          "q": "What is cheap?"
+        }
       },
       {
         "scene": "Mijn zoon is acht jaar en mijn dochter is tien.",
@@ -275,7 +303,11 @@
           "achttien"
         ],
         "answer": 0,
-        "explain": "The zoon (son) is acht (8). The dochter (daughter) is ten."
+        "explain": "The zoon (son) is acht (8). The dochter (daughter) is ten.",
+        "en": {
+          "text": "My son is eight and my daughter is ten.",
+          "q": "How old is the son?"
+        }
       },
       {
         "scene": "Op zaterdag ga ik altijd naar de markt.",
@@ -288,7 +320,11 @@
           "op zondag"
         ],
         "answer": 1,
-        "explain": "\"zaterdag\" is Saturday."
+        "explain": "\"zaterdag\" is Saturday.",
+        "en": {
+          "text": "On Saturdays I always go to the market.",
+          "q": "When does the woman go to the market?"
+        }
       },
       {
         "scene": "Ik reis graag met de trein, niet met het vliegtuig.",
@@ -301,8 +337,142 @@
           "met de auto"
         ],
         "answer": 0,
-        "explain": "\"graag met de trein\" means he likes going by train."
+        "explain": "\"graag met de trein\" means he likes going by train.",
+        "en": {
+          "text": "I like travelling by train, not by plane.",
+          "q": "How does the man like to travel?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "negen",
+      "en": "nine"
+    },
+    {
+      "nl": "goedenavond",
+      "en": "good evening"
+    },
+    {
+      "nl": "voor",
+      "en": "for, before, in front of"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "drie",
+      "en": "three"
+    },
+    {
+      "nl": "rekening",
+      "en": "bill"
+    },
+    {
+      "nl": "zes",
+      "en": "six"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "vijf",
+      "en": "five"
+    },
+    {
+      "nl": "zeven",
+      "en": "seven"
+    },
+    {
+      "nl": "zit",
+      "en": "sits, is (in)"
+    },
+    {
+      "nl": "groep",
+      "en": "group, school year"
+    },
+    {
+      "nl": "mooi",
+      "en": "nice, beautiful"
+    },
+    {
+      "nl": "weer",
+      "en": "weather; again"
+    },
+    {
+      "nl": "zullen",
+      "en": "shall (zullen we = shall we)"
+    },
+    {
+      "nl": "wandelen",
+      "en": "to walk"
+    },
+    {
+      "nl": "zwemmen",
+      "en": "to swim"
+    },
+    {
+      "nl": "ziekenhuis",
+      "en": "hospital"
+    },
+    {
+      "nl": "ochtend",
+      "en": "morning"
+    },
+    {
+      "nl": "middag",
+      "en": "afternoon"
+    },
+    {
+      "nl": "groente",
+      "en": "vegetables"
+    },
+    {
+      "nl": "goedkoop",
+      "en": "cheap"
+    },
+    {
+      "nl": "vlees",
+      "en": "meat"
+    },
+    {
+      "nl": "brood",
+      "en": "bread, loaf"
+    },
+    {
+      "nl": "jaar",
+      "en": "year, years old"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "vrijdag",
+      "en": "Friday"
+    },
+    {
+      "nl": "zondag",
+      "en": "Sunday"
+    },
+    {
+      "nl": "reis",
+      "en": "trip, travel"
+    },
+    {
+      "nl": "trein",
+      "en": "train"
+    },
+    {
+      "nl": "vliegtuig",
+      "en": "plane"
+    },
+    {
+      "nl": "reist",
+      "en": "travels"
+    }
+  ]
 }

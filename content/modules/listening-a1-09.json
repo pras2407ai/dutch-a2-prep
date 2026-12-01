@@ -132,7 +132,11 @@
           "3.00 uur"
         ],
         "answer": 0,
-        "explain": "\"half drie\" is 2:30."
+        "explain": "\"half drie\" is 2:30.",
+        "en": {
+          "text": "You can come at half past two.",
+          "q": "What time is the appointment?"
+        }
       },
       {
         "scene": "De vergadering begint om kwart over negen.",
@@ -145,7 +149,11 @@
           "9.45 uur"
         ],
         "answer": 1,
-        "explain": "\"kwart over negen\" is 9:15."
+        "explain": "\"kwart over negen\" is 9:15.",
+        "en": {
+          "text": "The meeting starts at a quarter past nine.",
+          "q": "What time does the meeting start?"
+        }
       },
       {
         "scene": "De trein naar Zwolle vertrekt om kwart voor vijf.",
@@ -158,7 +166,11 @@
           "5.45 uur"
         ],
         "answer": 0,
-        "explain": "\"kwart voor vijf\" is 4:45."
+        "explain": "\"kwart voor vijf\" is 4:45.",
+        "en": {
+          "text": "The train to Zwolle leaves at a quarter to five.",
+          "q": "What time does the train leave?"
+        }
       },
       {
         "scene": "De school is om half vier uit.",
@@ -171,7 +183,11 @@
           "4.00 uur"
         ],
         "answer": 0,
-        "explain": "\"half vier\" is 3:30."
+        "explain": "\"half vier\" is 3:30.",
+        "en": {
+          "text": "School finishes at half past three.",
+          "q": "What time does school finish?"
+        }
       },
       {
         "scene": "De film begint om tien over half acht.",
@@ -184,7 +200,11 @@
           "7.10 uur"
         ],
         "answer": 0,
-        "explain": "\"tien over half acht\" is 7:40."
+        "explain": "\"tien over half acht\" is 7:40.",
+        "en": {
+          "text": "The film starts at twenty to eight.",
+          "q": "What time does the film start?"
+        }
       },
       {
         "scene": "Wij gaan vandaag om zes uur dicht.",
@@ -197,7 +217,11 @@
           "6.30 uur"
         ],
         "answer": 1,
-        "explain": "\"zes uur\" is six o'clock."
+        "explain": "\"zes uur\" is six o'clock.",
+        "en": {
+          "text": "We're closing at six o'clock today.",
+          "q": "What time does the shop close?"
+        }
       },
       {
         "scene": "De les duurt van negen tot half elf.",
@@ -210,7 +234,11 @@
           "11.00 uur"
         ],
         "answer": 0,
-        "explain": "\"half elf\" is 10:30."
+        "explain": "\"half elf\" is 10:30.",
+        "en": {
+          "text": "The lesson runs from nine to half past ten.",
+          "q": "What time does the lesson end?"
+        }
       },
       {
         "scene": "Ik ben er om vijf voor half twee.",
@@ -223,7 +251,11 @@
           "2.25 uur"
         ],
         "answer": 0,
-        "explain": "\"vijf voor half twee\" is 1:25."
+        "explain": "\"vijf voor half twee\" is 1:25.",
+        "en": {
+          "text": "I'll be there at twenty-five past one.",
+          "q": "What time will the man be there?"
+        }
       },
       {
         "scene": "De bus komt om tien over zeven.",
@@ -236,7 +268,11 @@
           "7.40 uur"
         ],
         "answer": 1,
-        "explain": "\"tien over zeven\" is 7:10."
+        "explain": "\"tien over zeven\" is 7:10.",
+        "en": {
+          "text": "The bus comes at ten past seven.",
+          "q": "What time does the bus come?"
+        }
       },
       {
         "scene": "Het eten is om half zes klaar.",
@@ -249,8 +285,58 @@
           "6.00 uur"
         ],
         "answer": 0,
-        "explain": "\"half zes\" is 5:30."
+        "explain": "\"half zes\" is 5:30.",
+        "en": {
+          "text": "Dinner will be ready at half past five.",
+          "q": "What time will dinner be ready?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "vergadering",
+      "en": "meeting"
+    },
+    {
+      "nl": "trein",
+      "en": "train"
+    },
+    {
+      "nl": "vertrekt",
+      "en": "leaves, departs"
+    },
+    {
+      "nl": "school",
+      "en": "school"
+    },
+    {
+      "nl": "film",
+      "en": "film"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "duurt",
+      "en": "lasts"
+    },
+    {
+      "nl": "elf",
+      "en": "eleven"
+    },
+    {
+      "nl": "afgelopen",
+      "en": "over, finished"
+    },
+    {
+      "nl": "zeven",
+      "en": "seven"
+    },
+    {
+      "nl": "klaar",
+      "en": "ready"
+    }
+  ]
 }

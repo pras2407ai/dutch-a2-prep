@@ -214,7 +214,11 @@
           "bij het huis van de buren"
         ],
         "answer": 0,
-        "explain": "\"bij de deur\" means by the door. Listen for eu in deur."
+        "explain": "\"bij de deur\" means by the door. Listen for eu in deur.",
+        "en": {
+          "text": "My bike is by the door.",
+          "q": "Where is the bike?"
+        }
       },
       {
         "scene": "Ik ben moe. Ik ga vroeg naar huis.",
@@ -227,7 +231,11 @@
           "een boek lezen"
         ],
         "answer": 1,
-        "explain": "\"naar huis\" means home. He is moe (tired)."
+        "explain": "\"naar huis\" means home. He is moe (tired).",
+        "en": {
+          "text": "I'm tired. I'm going home early.",
+          "q": "What is the man going to do?"
+        }
       },
       {
         "scene": "Het boek kost negen euro.",
@@ -240,7 +248,11 @@
           "vijf euro"
         ],
         "answer": 0,
-        "explain": "\"negen euro\" is nine euros. Note the eu in euro."
+        "explain": "\"negen euro\" is nine euros. Note the eu in euro.",
+        "en": {
+          "text": "The book costs nine euros.",
+          "q": "How much does the book cost?"
+        }
       },
       {
         "scene": "Doe de deur dicht, het is koud buiten.",
@@ -253,7 +265,11 @@
           "naar buiten gaan"
         ],
         "answer": 1,
-        "explain": "\"Doe de deur dicht\" means close the door."
+        "explain": "\"Doe de deur dicht\" means close the door.",
+        "en": {
+          "text": "Close the door, it's cold outside.",
+          "q": "What do you have to do?"
+        }
       },
       {
         "scene": "De keuken is groot en heel leuk.",
@@ -266,7 +282,11 @@
           "De keuken is vies."
         ],
         "answer": 1,
-        "explain": "\"groot\" means big, and \"leuk\" means nice."
+        "explain": "\"groot\" means big, and \"leuk\" means nice.",
+        "en": {
+          "text": "The kitchen is big and very nice.",
+          "q": "What does the woman say about the kitchen?"
+        }
       },
       {
         "scene": "Ik heb pijn aan mijn voet.",
@@ -279,7 +299,11 @@
           "aan zijn buik"
         ],
         "answer": 0,
-        "explain": "\"voet\" (oe) is foot."
+        "explain": "\"voet\" (oe) is foot.",
+        "en": {
+          "text": "My foot hurts.",
+          "q": "Where does the man have pain?"
+        }
       },
       {
         "scene": "We eten vanavond buiten in de tuin.",
@@ -292,7 +316,11 @@
           "in een restaurant"
         ],
         "answer": 1,
-        "explain": "\"buiten in de tuin\" means outside in the garden."
+        "explain": "\"buiten in de tuin\" means outside in the garden.",
+        "en": {
+          "text": "We're eating outside in the garden this evening.",
+          "q": "Where are they eating this evening?"
+        }
       },
       {
         "scene": "Het bier is op. Wil je thee of melk?",
@@ -305,7 +333,11 @@
           "het bier"
         ],
         "answer": 2,
-        "explain": "\"Het bier is op\" means the beer is finished."
+        "explain": "\"Het bier is op\" means the beer is finished.",
+        "en": {
+          "text": "The beer has run out. Would you like tea or milk?",
+          "q": "What has run out?"
+        }
       },
       {
         "scene": "Mijn huis is vlak bij het station.",
@@ -318,7 +350,11 @@
           "bij de winkel"
         ],
         "answer": 0,
-        "explain": "\"vlak bij het station\" means close to the station."
+        "explain": "\"vlak bij het station\" means close to the station.",
+        "en": {
+          "text": "My house is close to the station.",
+          "q": "Where is the house?"
+        }
       },
       {
         "scene": "Ik ga uit. Ik ben om tien uur thuis.",
@@ -331,8 +367,142 @@
           "om elf uur"
         ],
         "answer": 1,
-        "explain": "\"om tien uur thuis\" means home at ten."
+        "explain": "\"om tien uur thuis\" means home at ten.",
+        "en": {
+          "text": "I'm going out. I'll be home at ten.",
+          "q": "When will the man be home?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "buren",
+      "en": "neighbours"
+    },
+    {
+      "nl": "vroeg",
+      "en": "early"
+    },
+    {
+      "nl": "lezen",
+      "en": "to read"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "negen",
+      "en": "nine"
+    },
+    {
+      "nl": "euro",
+      "en": "euro"
+    },
+    {
+      "nl": "vijf",
+      "en": "five"
+    },
+    {
+      "nl": "doe",
+      "en": "do (doe dicht = close)"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "koud",
+      "en": "cold"
+    },
+    {
+      "nl": "raam",
+      "en": "window"
+    },
+    {
+      "nl": "openmaken",
+      "en": "to open"
+    },
+    {
+      "nl": "dichtdoen",
+      "en": "to close"
+    },
+    {
+      "nl": "groot",
+      "en": "big"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "heel",
+      "en": "very"
+    },
+    {
+      "nl": "zegt",
+      "en": "says"
+    },
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "klein",
+      "en": "small"
+    },
+    {
+      "nl": "vies",
+      "en": "dirty"
+    },
+    {
+      "nl": "aan",
+      "en": "on, at, to"
+    },
+    {
+      "nl": "hoofd",
+      "en": "head"
+    },
+    {
+      "nl": "buik",
+      "en": "belly, stomach"
+    },
+    {
+      "nl": "vanavond",
+      "en": "this evening"
+    },
+    {
+      "nl": "tuin",
+      "en": "garden"
+    },
+    {
+      "nl": "restaurant",
+      "en": "restaurant"
+    },
+    {
+      "nl": "thee",
+      "en": "tea"
+    },
+    {
+      "nl": "of",
+      "en": "or"
+    },
+    {
+      "nl": "melk",
+      "en": "milk"
+    },
+    {
+      "nl": "vlak",
+      "en": "right (vlak bij = close to)"
+    },
+    {
+      "nl": "school",
+      "en": "school"
+    },
+    {
+      "nl": "elf",
+      "en": "eleven"
+    }
+  ]
 }

@@ -1,0 +1,541 @@
+{
+  "id": "basics-a1-01",
+  "title": "Question words",
+  "tutorial": [
+    {
+      "title": "Every exam question starts here",
+      "body": "Almost every question in the Reading, Listening and KNM exams starts with one of these words. Learn them first, and you know what to look or listen for.",
+      "examples": [
+        {
+          "nl": "Wie?",
+          "en": "Who?"
+        },
+        {
+          "nl": "Wat?",
+          "en": "What?"
+        },
+        {
+          "nl": "Waar?",
+          "en": "Where?"
+        },
+        {
+          "nl": "Wanneer?",
+          "en": "When?"
+        },
+        {
+          "nl": "Waarom?",
+          "en": "Why?"
+        },
+        {
+          "nl": "Hoe?",
+          "en": "How?"
+        }
+      ]
+    },
+    {
+      "title": "Time, amount and choice",
+      "body": "**Hoe laat** asks for a clock time. **Hoeveel** asks for a number or a price. **Welke** or **welk** asks you to pick one.",
+      "examples": [
+        {
+          "nl": "Hoe laat?",
+          "en": "What time?"
+        },
+        {
+          "nl": "Hoeveel?",
+          "en": "How much? How many?"
+        },
+        {
+          "nl": "Welke bus?",
+          "en": "Which bus?"
+        },
+        {
+          "nl": "Welk nummer?",
+          "en": "Which number?"
+        },
+        {
+          "nl": "Hoe lang?",
+          "en": "How long?"
+        },
+        {
+          "nl": "Hoe vaak?",
+          "en": "How often?"
+        }
+      ]
+    },
+    {
+      "title": "Memory tricks",
+      "body": "**Wie** sounds like *wee*: who is the wee one? **Waar** looks like *where*. **Wanneer**: *wan* + *neer*, when. **Waarom**: *waar* + *om*, what for, why.",
+      "examples": [
+        {
+          "nl": "Waar woont u?",
+          "en": "Where do you live?"
+        },
+        {
+          "nl": "Wanneer komt de bus?",
+          "en": "When does the bus come?"
+        },
+        {
+          "nl": "Wie is dat?",
+          "en": "Who is that?"
+        }
+      ]
+    },
+    {
+      "title": "Answer words",
+      "body": "The answer usually has one of these words in it. Spot them in the text or the audio.",
+      "examples": [
+        {
+          "nl": "om tien uur",
+          "en": "at ten o'clock"
+        },
+        {
+          "nl": "op maandag",
+          "en": "on Monday"
+        },
+        {
+          "nl": "in de keuken",
+          "en": "in the kitchen"
+        },
+        {
+          "nl": "omdat",
+          "en": "because"
+        },
+        {
+          "nl": "met de bus",
+          "en": "by bus"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "What does it ask?",
+      "prompt": "Read the question word, then tap what it asks for.",
+      "items": [
+        {
+          "show": "Wie?",
+          "options": [
+            "a person",
+            "a place"
+          ],
+          "answer": "a person",
+          "explain": ""
+        },
+        {
+          "show": "Waar?",
+          "options": [
+            "a place",
+            "a time"
+          ],
+          "answer": "a place",
+          "explain": ""
+        },
+        {
+          "show": "Wanneer?",
+          "options": [
+            "a day or time",
+            "a price"
+          ],
+          "answer": "a day or time",
+          "explain": ""
+        },
+        {
+          "show": "Hoeveel?",
+          "options": [
+            "a number or price",
+            "a reason"
+          ],
+          "answer": "a number or price",
+          "explain": ""
+        },
+        {
+          "show": "Waarom?",
+          "options": [
+            "a reason",
+            "a person"
+          ],
+          "answer": "a reason",
+          "explain": ""
+        },
+        {
+          "show": "Hoe laat?",
+          "options": [
+            "a clock time",
+            "a place"
+          ],
+          "answer": "a clock time",
+          "explain": ""
+        },
+        {
+          "show": "Welke?",
+          "options": [
+            "which one",
+            "how long"
+          ],
+          "answer": "which one",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "wanneer"
+        },
+        {
+          "word": "waarom"
+        },
+        {
+          "word": "hoeveel"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "text": "Wanneer is de winkel open?",
+        "who": "A question about a sign",
+        "question": "Wat wil de vraag weten?",
+        "options": [
+          "een dag of tijd",
+          "een plaats",
+          "een prijs"
+        ],
+        "answer": 0,
+        "explain": "\"Wanneer\" asks when.",
+        "en": {
+          "text": "When is the shop open?",
+          "q": "What does the question want to know?"
+        }
+      },
+      {
+        "text": "Waar is de ingang?",
+        "who": "A question about a text",
+        "question": "Wat wil de vraag weten?",
+        "options": [
+          "een persoon",
+          "een plaats",
+          "een tijd"
+        ],
+        "answer": 1,
+        "explain": "\"Waar\" asks where.",
+        "en": {
+          "text": "Where is the entrance?",
+          "q": "What does the question want to know?"
+        }
+      },
+      {
+        "text": "Hoeveel kost de jas?",
+        "who": "A question about a text",
+        "question": "Wat wil de vraag weten?",
+        "options": [
+          "een prijs",
+          "een reden",
+          "een dag"
+        ],
+        "answer": 0,
+        "explain": "\"Hoeveel\" asks how much.",
+        "en": {
+          "text": "How much does the coat cost?",
+          "q": "What does the question want to know?"
+        }
+      },
+      {
+        "text": "Wie mag hier parkeren?",
+        "who": "A question about a text",
+        "question": "Wat wil de vraag weten?",
+        "options": [
+          "een tijd",
+          "een persoon",
+          "een plaats"
+        ],
+        "answer": 1,
+        "explain": "\"Wie\" asks who.",
+        "en": {
+          "text": "Who may park here?",
+          "q": "What does the question want to know?"
+        }
+      },
+      {
+        "text": "Waarom belt de vrouw?",
+        "who": "A question about a text",
+        "question": "Wat wil de vraag weten?",
+        "options": [
+          "een reden",
+          "een prijs",
+          "een plaats"
+        ],
+        "answer": 0,
+        "explain": "\"Waarom\" asks why.",
+        "en": {
+          "text": "Why is the woman calling?",
+          "q": "What does the question want to know?"
+        }
+      },
+      {
+        "text": "Hoe laat vertrekt de trein?",
+        "who": "A question about a text",
+        "question": "Welk antwoord past?",
+        "options": [
+          "om 14.12 uur",
+          "op spoor 5",
+          "naar Utrecht"
+        ],
+        "answer": 0,
+        "explain": "\"Hoe laat\" asks for a clock time.",
+        "en": {
+          "text": "What time does the train leave?",
+          "q": "Which answer fits?"
+        }
+      },
+      {
+        "text": "Waar woont u?",
+        "who": "A question about a text",
+        "question": "Welk antwoord past?",
+        "options": [
+          "in Utrecht",
+          "om acht uur",
+          "drie euro"
+        ],
+        "answer": 0,
+        "explain": "\"Waar\" asks for a place.",
+        "en": {
+          "text": "Where do you live?",
+          "q": "Which answer fits?"
+        }
+      },
+      {
+        "text": "Wanneer is de afspraak?",
+        "who": "A question about a text",
+        "question": "Welk antwoord past?",
+        "options": [
+          "bij de dokter",
+          "op dinsdag",
+          "met de bus"
+        ],
+        "answer": 1,
+        "explain": "\"Wanneer\" asks for a day or time.",
+        "en": {
+          "text": "When is the appointment?",
+          "q": "Which answer fits?"
+        }
+      },
+      {
+        "text": "Welke bus gaat naar het station?",
+        "who": "A question about a text",
+        "question": "Welk antwoord past?",
+        "options": [
+          "bus 12",
+          "om 9 uur",
+          "twee euro"
+        ],
+        "answer": 0,
+        "explain": "\"Welke bus\" asks which bus.",
+        "en": {
+          "text": "Which bus goes to the station?",
+          "q": "Which answer fits?"
+        }
+      },
+      {
+        "text": "Hoe gaat de man naar zijn werk?",
+        "who": "A question about a text",
+        "question": "Welk antwoord past?",
+        "options": [
+          "met de fiets",
+          "om acht uur",
+          "in Den Haag"
+        ],
+        "answer": 0,
+        "explain": "\"Hoe\" asks how: by bike.",
+        "en": {
+          "text": "How does the man get to work?",
+          "q": "Which answer fits?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "winkel",
+      "en": "shop"
+    },
+    {
+      "nl": "open",
+      "en": "open"
+    },
+    {
+      "nl": "wil",
+      "en": "want (ik wil)"
+    },
+    {
+      "nl": "vraag",
+      "en": "question; ask (ik vraag)"
+    },
+    {
+      "nl": "weten",
+      "en": "to know"
+    },
+    {
+      "nl": "een",
+      "en": "a, one"
+    },
+    {
+      "nl": "dag",
+      "en": "day"
+    },
+    {
+      "nl": "of",
+      "en": "or"
+    },
+    {
+      "nl": "tijd",
+      "en": "time"
+    },
+    {
+      "nl": "plaats",
+      "en": "place"
+    },
+    {
+      "nl": "prijs",
+      "en": "price"
+    },
+    {
+      "nl": "ingang",
+      "en": "entrance"
+    },
+    {
+      "nl": "persoon",
+      "en": "person"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "jas",
+      "en": "coat"
+    },
+    {
+      "nl": "reden",
+      "en": "reason"
+    },
+    {
+      "nl": "mag",
+      "en": "may, is allowed"
+    },
+    {
+      "nl": "hier",
+      "en": "here"
+    },
+    {
+      "nl": "parkeren",
+      "en": "to park"
+    },
+    {
+      "nl": "belt",
+      "en": "calls"
+    },
+    {
+      "nl": "vrouw",
+      "en": "woman, wife"
+    },
+    {
+      "nl": "vertrekt",
+      "en": "leaves, departs"
+    },
+    {
+      "nl": "trein",
+      "en": "train"
+    },
+    {
+      "nl": "antwoord",
+      "en": "answer"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "spoor",
+      "en": "platform"
+    },
+    {
+      "nl": "naar",
+      "en": "to"
+    },
+    {
+      "nl": "acht",
+      "en": "eight"
+    },
+    {
+      "nl": "drie",
+      "en": "three"
+    },
+    {
+      "nl": "euro",
+      "en": "euro"
+    },
+    {
+      "nl": "afspraak",
+      "en": "appointment"
+    },
+    {
+      "nl": "bij",
+      "en": "at, by, near"
+    },
+    {
+      "nl": "dokter",
+      "en": "doctor"
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday"
+    },
+    {
+      "nl": "gaat",
+      "en": "goes"
+    },
+    {
+      "nl": "het",
+      "en": "the, it"
+    },
+    {
+      "nl": "station",
+      "en": "station"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "man",
+      "en": "man"
+    },
+    {
+      "nl": "zijn",
+      "en": "are, to be; his"
+    },
+    {
+      "nl": "werk",
+      "en": "work"
+    },
+    {
+      "nl": "fiets",
+      "en": "bike"
+    },
+    {
+      "nl": "den",
+      "en": "the (in Den Haag)"
+    },
+    {
+      "nl": "haag",
+      "en": "Hague (Den Haag)"
+    }
+  ]
+}

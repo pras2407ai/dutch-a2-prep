@@ -132,7 +132,11 @@
           "bellen"
         ],
         "answer": 1,
-        "explain": "\"Verboden te roken\" means no smoking."
+        "explain": "\"Verboden te roken\" means no smoking.",
+        "en": {
+          "text": "Smoking is forbidden in the whole building.",
+          "q": "What is not allowed?"
+        }
       },
       {
         "text": "Alleen voor personeel",
@@ -144,7 +148,11 @@
           "alleen mensen die hier werken"
         ],
         "answer": 2,
-        "explain": "\"personeel\" means staff."
+        "explain": "\"personeel\" means staff.",
+        "en": {
+          "text": "Staff only",
+          "q": "Who may go in here?"
+        }
       },
       {
         "text": "Honden aan de lijn",
@@ -156,7 +164,11 @@
           "los laten lopen"
         ],
         "answer": 1,
-        "explain": "\"aan de lijn\" means on a lead."
+        "explain": "\"aan de lijn\" means on a lead.",
+        "en": {
+          "text": "Dogs on a lead",
+          "q": "What must you do with your dog?"
+        }
       },
       {
         "text": "Niet parkeren voor deze uitrit. Ook niet even!",
@@ -168,7 +180,11 @@
           "lopen"
         ],
         "answer": 0,
-        "explain": "\"Niet parkeren\" means do not park."
+        "explain": "\"Niet parkeren\" means do not park.",
+        "en": {
+          "text": "No parking in front of this exit. Not even for a moment!",
+          "q": "What is not allowed here?"
+        }
       },
       {
         "text": "Fietsen niet tegen de ruit zetten a.u.b.",
@@ -180,7 +196,11 @@
           "op straat"
         ],
         "answer": 1,
-        "explain": "\"de ruit\" is the window."
+        "explain": "\"de ruit\" is the window.",
+        "en": {
+          "text": "Please do not put bikes against the window.",
+          "q": "Where may the bikes not stand?"
+        }
       },
       {
         "text": "Geen toegang voor onbevoegden",
@@ -192,7 +212,11 @@
           "personeel"
         ],
         "answer": 0,
-        "explain": "\"onbevoegden\" are people without permission."
+        "explain": "\"onbevoegden\" are people without permission.",
+        "en": {
+          "text": "No entry for unauthorised people",
+          "q": "Who may not come here?"
+        }
       },
       {
         "text": "Mobiele telefoon uit in de wachtkamer",
@@ -204,7 +228,11 @@
           "buiten wachten"
         ],
         "answer": 1,
-        "explain": "\"uit\" here means switched off."
+        "explain": "\"uit\" here means switched off.",
+        "en": {
+          "text": "Mobile phones off in the waiting room",
+          "q": "What must you do in the waiting room?"
+        }
       },
       {
         "text": "Kinderen onder 8 jaar alleen met een volwassene.",
@@ -216,7 +244,11 @@
           "een kind van 10"
         ],
         "answer": 2,
-        "explain": "Only children under 8 need an adult."
+        "explain": "Only children under 8 need an adult.",
+        "en": {
+          "text": "Children under 8 only with an adult.",
+          "q": "Who may swim without an adult?"
+        }
       },
       {
         "text": "Hier geen afval neerzetten. Boete: €95",
@@ -228,7 +260,11 @@
           "Er gebeurt niets."
         ],
         "answer": 0,
-        "explain": "\"boete\" is a fine."
+        "explain": "\"boete\" is a fine.",
+        "en": {
+          "text": "Do not leave rubbish here. Fine: €95",
+          "q": "What happens if you leave rubbish here?"
+        }
       },
       {
         "text": "Stilte a.u.b. Examen bezig.",
@@ -240,8 +276,206 @@
           "De bibliotheek is dicht."
         ],
         "answer": 0,
-        "explain": "\"Examen bezig\" means an exam is in progress."
+        "explain": "\"Examen bezig\" means an exam is in progress.",
+        "en": {
+          "text": "Silence please. Exam in progress.",
+          "q": "Why must you be quiet?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "hele",
+      "en": "whole"
+    },
+    {
+      "nl": "gebouw",
+      "en": "building"
+    },
+    {
+      "nl": "binnen",
+      "en": "inside"
+    },
+    {
+      "nl": "iedereen",
+      "en": "everyone"
+    },
+    {
+      "nl": "klanten",
+      "en": "customers"
+    },
+    {
+      "nl": "mensen",
+      "en": "people"
+    },
+    {
+      "nl": "hond",
+      "en": "dog"
+    },
+    {
+      "nl": "laten",
+      "en": "to let, leave"
+    },
+    {
+      "nl": "houden",
+      "en": "to keep, hold"
+    },
+    {
+      "nl": "los",
+      "en": "loose"
+    },
+    {
+      "nl": "lopen",
+      "en": "to walk"
+    },
+    {
+      "nl": "uitrit",
+      "en": "driveway exit"
+    },
+    {
+      "nl": "even",
+      "en": "just, for a moment"
+    },
+    {
+      "nl": "neerzetten",
+      "en": "to put down"
+    },
+    {
+      "nl": "tegen",
+      "en": "against"
+    },
+    {
+      "nl": "ruit",
+      "en": "window pane"
+    },
+    {
+      "nl": "zetten",
+      "en": "to put"
+    },
+    {
+      "nl": "mogen",
+      "en": "may, are allowed"
+    },
+    {
+      "nl": "staan",
+      "en": "to stand"
+    },
+    {
+      "nl": "fietsenstalling",
+      "en": "bike park"
+    },
+    {
+      "nl": "raam",
+      "en": "window"
+    },
+    {
+      "nl": "onbevoegden",
+      "en": "unauthorised people"
+    },
+    {
+      "nl": "zonder",
+      "en": "without"
+    },
+    {
+      "nl": "toestemming",
+      "en": "permission"
+    },
+    {
+      "nl": "mobiele",
+      "en": "mobile"
+    },
+    {
+      "nl": "telefoon",
+      "en": "phone"
+    },
+    {
+      "nl": "wachtkamer",
+      "en": "waiting room"
+    },
+    {
+      "nl": "uitzetten",
+      "en": "to switch off"
+    },
+    {
+      "nl": "buiten",
+      "en": "outside"
+    },
+    {
+      "nl": "onder",
+      "en": "under"
+    },
+    {
+      "nl": "jaar",
+      "en": "year, years old"
+    },
+    {
+      "nl": "volwassene",
+      "en": "adult"
+    },
+    {
+      "nl": "zwemmen",
+      "en": "to swim"
+    },
+    {
+      "nl": "afval",
+      "en": "rubbish, waste"
+    },
+    {
+      "nl": "boete",
+      "en": "fine (penalty)"
+    },
+    {
+      "nl": "gebeurt",
+      "en": "happens"
+    },
+    {
+      "nl": "als",
+      "en": "if, when, as"
+    },
+    {
+      "nl": "neerzet",
+      "en": "put down"
+    },
+    {
+      "nl": "krijgt",
+      "en": "gets"
+    },
+    {
+      "nl": "niets",
+      "en": "nothing"
+    },
+    {
+      "nl": "stilte",
+      "en": "silence"
+    },
+    {
+      "nl": "examen",
+      "en": "exam"
+    },
+    {
+      "nl": "bezig",
+      "en": "busy, in progress"
+    },
+    {
+      "nl": "stil",
+      "en": "quiet"
+    },
+    {
+      "nl": "slaapt",
+      "en": "sleeps"
+    },
+    {
+      "nl": "baby",
+      "en": "baby"
+    },
+    {
+      "nl": "bibliotheek",
+      "en": "library"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    }
+  ]
 }

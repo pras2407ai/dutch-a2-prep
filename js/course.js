@@ -3,6 +3,22 @@
 // content file exists in content/modules/ and its id is listed in AVAILABLE.
 
 export const AVAILABLE = new Set([
+  'basics-a1-01',
+  'basics-a1-02',
+  'basics-a1-03',
+  'basics-a1-04',
+  'basics-a1-05',
+  'basics-a1-06',
+  'basics-a1-07',
+  'basics-a1-08',
+  'reading-a1-01',
+  'reading-a1-02',
+  'reading-a1-03',
+  'reading-a1-04',
+  'reading-a1-05',
+  'reading-a1-06',
+  'reading-a1-07',
+  'reading-a1-08',
   'listening-a1-01',
   'listening-a1-02',
   'listening-a1-03',
@@ -13,20 +29,20 @@ export const AVAILABLE = new Set([
   'listening-a1-08',
   'listening-a1-09',
   'listening-a1-10',
-  'reading-a1-01',
-  'reading-a1-02',
-  'reading-a1-03',
-  'reading-a1-04',
-  'reading-a1-05',
-  'reading-a1-06',
-  'reading-a1-07',
-  'reading-a1-08',
 ]);
 
 export const PASS_MARK = 4; // out of 5
 export const QUIZ_SIZE = 5;
 
 const SECTION_DEFS = [
+  {
+    id: 'basics', name: 'Starter Dutch', nl: 'Basis', due: null, exam: false,
+    quiz: 'Pick the word that fits, or answer a short question',
+    levels: {
+      A1: [['Starter Dutch', 8, ['Question words', 'Me, you and the family', 'zijn and hebben', 'Verbs in the present',
+        'Word order', 'niet and geen', 'de, het and plurals', 'Little words: in, op, naar, met']]],
+    },
+  },
   {
     id: 'reading', name: 'Reading', nl: 'Lezen', due: '2027-03-31',
     quiz: 'A short text, then a multiple-choice question',
@@ -102,3 +118,4 @@ function build() {
 export const SECTIONS = build();
 export const MODULES = Object.fromEntries(SECTIONS.flatMap((s) => s.modules).map((m) => [m.id, m]));
 export const sectionById = (id) => SECTIONS.find((s) => s.id === id);
+export const EXAM_SECTIONS = SECTIONS.filter((s) => s.exam !== false);

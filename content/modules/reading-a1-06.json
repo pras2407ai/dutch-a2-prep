@@ -132,7 +132,11 @@
           "van 10 tot 12 uur 's avonds"
         ],
         "answer": 1,
-        "explain": "Bellen voor een afspraak: 10.00 – 12.00."
+        "explain": "Bellen voor een afspraak: 10.00 – 12.00.",
+        "en": {
+          "text": "GP practice / Walk-in hours: 8:00–10:00 / Call for an appointment: 10:00–12:00",
+          "q": "When can you call for an appointment?"
+        }
       },
       {
         "text": "Woensdag zijn de kinderen om 12.15 uur vrij.",
@@ -144,7 +148,11 @@
           "half een"
         ],
         "answer": 0,
-        "explain": "12.15 is a quarter past twelve."
+        "explain": "12.15 is a quarter past twelve.",
+        "en": {
+          "text": "On Wednesday the children finish at 12:15.",
+          "q": "What time do the children finish on Wednesday?"
+        }
       },
       {
         "text": "Open: di t/m zo, 10.00 – 17.00 uur\nLaatste toegang: 16.30 uur",
@@ -156,7 +164,11 @@
           "17.00 uur"
         ],
         "answer": 1,
-        "explain": "\"Laatste toegang\" is the last entry."
+        "explain": "\"Laatste toegang\" is the last entry.",
+        "en": {
+          "text": "Open: Tue to Sun, 10:00–17:00 / Last entry: 16:30",
+          "q": "What is the last time to go in?"
+        }
       },
       {
         "text": "Werkzaamheden aan de lift: maandag van 13.00 tot 16.00 uur.",
@@ -168,7 +180,11 @@
           "'s avonds"
         ],
         "answer": 1,
-        "explain": "13.00 to 16.00 is the afternoon."
+        "explain": "13.00 to 16.00 is the afternoon.",
+        "en": {
+          "text": "Works on the lift: Monday from 13:00 to 16:00.",
+          "q": "When is the lift not working on Monday?"
+        }
       },
       {
         "text": "Zet uw container uiterlijk om 7.30 uur aan de straat.",
@@ -180,7 +196,11 @@
           "om 17.30 uur"
         ],
         "answer": 0,
-        "explain": "\"uiterlijk\" means at the latest."
+        "explain": "\"uiterlijk\" means at the latest.",
+        "en": {
+          "text": "Put your bin out on the street by 7:30 at the latest.",
+          "q": "When must the bin be outside?"
+        }
       },
       {
         "text": "Openingstijden\nma t/m za 8.00 – 21.00 uur\nzo 12.00 – 18.00 uur",
@@ -192,7 +212,11 @@
           "tot 12 uur"
         ],
         "answer": 0,
-        "explain": "18.00 is 6 p.m."
+        "explain": "18.00 is 6 p.m.",
+        "en": {
+          "text": "Opening hours / Mon to Sat 8:00–21:00 / Sun 12:00–18:00",
+          "q": "Until what time is the supermarket open on Sunday?"
+        }
       },
       {
         "text": "Hoi! Het feest begint om 20.00 uur. Tot zaterdag!",
@@ -204,7 +228,11 @@
           "om 10 uur 's avonds"
         ],
         "answer": 0,
-        "explain": "20.00 is 8 in the evening."
+        "explain": "20.00 is 8 in the evening.",
+        "en": {
+          "text": "Hi! The party starts at 20:00. See you Saturday!",
+          "q": "What time does the party start?"
+        }
       },
       {
         "text": "Zwemles kinderen: elke woensdag 's middags",
@@ -216,7 +244,11 @@
           "woensdagavond"
         ],
         "answer": 1,
-        "explain": "'s middags is in the afternoon."
+        "explain": "'s middags is in the afternoon.",
+        "en": {
+          "text": "Children's swimming lessons: every Wednesday afternoon",
+          "q": "When is the swimming lesson?"
+        }
       },
       {
         "text": "Treinkaartje Amsterdam – Utrecht\nGeldig: 3 maart, vanaf 9.00 uur",
@@ -228,7 +260,11 @@
           "de hele maand maart"
         ],
         "answer": 1,
-        "explain": "\"vanaf 9.00 uur\" means from 9 onwards."
+        "explain": "\"vanaf 9.00 uur\" means from 9 onwards.",
+        "en": {
+          "text": "Train ticket Amsterdam – Utrecht / Valid: 3 March, from 9:00",
+          "q": "When can you use this ticket?"
+        }
       },
       {
         "text": "Keuken open van 17.00 tot 21.30 uur",
@@ -240,8 +276,186 @@
           "tot 21.30 uur"
         ],
         "answer": 2,
-        "explain": "The kitchen closes at 21.30."
+        "explain": "The kitchen closes at 21.30.",
+        "en": {
+          "text": "Kitchen open from 17:00 to 21:30",
+          "q": "Until what time can you still order food?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "huisartsenpraktijk",
+      "en": "GP practice"
+    },
+    {
+      "nl": "spreekuur",
+      "en": "surgery hours"
+    },
+    {
+      "nl": "voor",
+      "en": "for, before, in front of"
+    },
+    {
+      "nl": "woensdag",
+      "en": "Wednesday"
+    },
+    {
+      "nl": "vrij",
+      "en": "free, off (work/school)"
+    },
+    {
+      "nl": "kwart",
+      "en": "quarter"
+    },
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "twaalf",
+      "en": "twelve"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "half",
+      "en": "half (half tien = 9:30)"
+    },
+    {
+      "nl": "di",
+      "en": "Tue (dinsdag)"
+    },
+    {
+      "nl": "zo",
+      "en": "so; soon; like this"
+    },
+    {
+      "nl": "laatste",
+      "en": "last"
+    },
+    {
+      "nl": "binnen",
+      "en": "inside"
+    },
+    {
+      "nl": "te",
+      "en": "to, too"
+    },
+    {
+      "nl": "werkzaamheden",
+      "en": "works"
+    },
+    {
+      "nl": "aan",
+      "en": "on, at, to"
+    },
+    {
+      "nl": "lift",
+      "en": "lift"
+    },
+    {
+      "nl": "zet",
+      "en": "put"
+    },
+    {
+      "nl": "container",
+      "en": "wheelie bin"
+    },
+    {
+      "nl": "buiten",
+      "en": "outside"
+    },
+    {
+      "nl": "staan",
+      "en": "to stand"
+    },
+    {
+      "nl": "openingstijden",
+      "en": "opening hours"
+    },
+    {
+      "nl": "ma",
+      "en": "Mon (maandag)"
+    },
+    {
+      "nl": "za",
+      "en": "Sat (zaterdag)"
+    },
+    {
+      "nl": "supermarkt",
+      "en": "supermarket"
+    },
+    {
+      "nl": "zondag",
+      "en": "Sunday"
+    },
+    {
+      "nl": "hoi",
+      "en": "hi"
+    },
+    {
+      "nl": "feest",
+      "en": "party"
+    },
+    {
+      "nl": "zaterdag",
+      "en": "Saturday"
+    },
+    {
+      "nl": "zwemles",
+      "en": "swimming lesson"
+    },
+    {
+      "nl": "woensdagochtend",
+      "en": "Wednesday morning"
+    },
+    {
+      "nl": "woensdagmiddag",
+      "en": "Wednesday afternoon"
+    },
+    {
+      "nl": "woensdagavond",
+      "en": "Wednesday evening"
+    },
+    {
+      "nl": "treinkaartje",
+      "en": "train ticket"
+    },
+    {
+      "nl": "geldig",
+      "en": "valid"
+    },
+    {
+      "nl": "maart",
+      "en": "March"
+    },
+    {
+      "nl": "kaartje",
+      "en": "ticket"
+    },
+    {
+      "nl": "gebruiken",
+      "en": "to use"
+    },
+    {
+      "nl": "hele",
+      "en": "whole"
+    },
+    {
+      "nl": "maand",
+      "en": "month"
+    },
+    {
+      "nl": "nog",
+      "en": "still, yet"
+    },
+    {
+      "nl": "bestellen",
+      "en": "to order"
+    }
+  ]
 }

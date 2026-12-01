@@ -1,6 +1,6 @@
 // Personal study plan: exam dates, minutes per day and days per week.
 // Every 15 minutes is one module, so a 30-minute day is 2 modules.
-import { SECTIONS, AVAILABLE } from './course.js';
+import { SECTIONS, EXAM_SECTIONS, AVAILABLE } from './course.js';
 
 export const DEFAULT_EXAMS = { reading: '2027-03-31', listening: '2027-03-31', writing: '2027-04-30', speaking: '2027-06-30', knm: '2027-06-30' };
 export const MINUTE_OPTIONS = [15, 30, 45, 60];
@@ -31,13 +31,16 @@ function sessionsUntil(until, minutes, days, from) {
 
 // Checks a plan against the exam dates. Exams are taken in date order, and all the
 // work for earlier exams has to fit before them.
+// Starter Dutch has no exam: it counts towards the first exam, because it comes first.
+const examFor = (exams, id) => exams[id] || EXAM_SECTIONS.map((s) => exams[s.id]).sort()[0];
+
 export function check(exams, minutes, days, results, from = parse(todayIso())) {
-  const dates = [...new Set(Object.values(exams))].sort();
+  const dates = [...new Set(EXAM_SECTIONS.map((s) => exams[s.id]))].sort();
   let need = 0;
   const rows = [];
   let ok = true;
   for (const d of dates) {
-    const secs = SECTIONS.filter((s) => exams[s.id] === d);
+    const secs = SECTIONS.filter((s) => examFor(exams, s.id) === d);
     need += secs.reduce((a, s) => a + remaining(s.id, results), 0);
     const have = sessionsUntil(studyUntil(d, from), minutes, days, from);
     const short = Math.max(0, need - have);
@@ -67,8 +70,8 @@ export function todaysSlots(plan, results, from = parse(todayIso())) {
       if (!left[s.id]) continue;
       const next = s.modules.filter((m) => !results[m.id]?.passed)[picks.filter((p) => p === s.id).length];
       if (!next || !AVAILABLE.has(next.id)) continue;
-      const have = Math.max(1, sessionsUntil(studyUntil(plan.exams[s.id], from), plan.minutes, plan.days, from));
-      const score = left[s.id] / have;
+      const have = Math.max(1, sessionsUntil(studyUntil(examFor(plan.exams, s.id), from), plan.minutes, plan.days, from));
+      const score = s.exam === false ? Infinity : left[s.id] / have; // Starter Dutch always goes first
       if (score > bestScore) { best = s.id; bestScore = score; }
     }
     if (!best) break;
@@ -80,7 +83,7 @@ export function todaysSlots(plan, results, from = parse(todayIso())) {
 
 // Is today inside a mock-exam week for any exam?
 export function mockWeek(plan, from = parse(todayIso())) {
-  return SECTIONS.filter((s) => {
+  return EXAM_SECTIONS.filter((s) => {
     const exam = parse(plan.exams[s.id]);
     return from <= exam && from >= new Date(exam.getTime() - MOCK_DAYS * DAY);
   }).map((s) => s.name);

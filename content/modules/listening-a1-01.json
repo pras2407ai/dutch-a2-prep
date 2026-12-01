@@ -251,7 +251,11 @@
         ],
         "answer": 0,
         "explain": "\"maandag\" and \"negen uur\". The long aa in maandag and long uu in uur are the clues.",
-        "voice": "f"
+        "voice": "f",
+        "en": {
+          "text": "I'm calling about Monday's appointment. I can make it at nine.",
+          "q": "When can the woman come?"
+        }
       },
       {
         "scene": "Wij komen zo aan in Den Haag. Hier kunt u overstappen naar Rotterdam.",
@@ -264,7 +268,11 @@
         ],
         "answer": 1,
         "explain": "\"overstappen naar Rotterdam\" means change trains for Rotterdam.",
-        "voice": "m"
+        "voice": "m",
+        "en": {
+          "text": "We will soon arrive in The Hague. Here you can change for Rotterdam.",
+          "q": "What can you do in The Hague?"
+        }
       },
       {
         "scene": "Heeft u ook peren? Ik zie alleen appels.",
@@ -277,7 +285,11 @@
         ],
         "answer": 0,
         "explain": "\"peren\" (pears) has a long ee sound. \"pennen\" (pens) is short.",
-        "voice": "m"
+        "voice": "m",
+        "en": {
+          "text": "Do you have pears as well? I only see apples.",
+          "q": "What is the man looking for?"
+        }
       },
       {
         "scene": "De boom in de tuin is gevallen. Kunt u even helpen?",
@@ -290,7 +302,11 @@
         ],
         "answer": 1,
         "explain": "\"boom\" with a long oo is a tree. \"bom\" with a short o is a bomb.",
-        "voice": "f"
+        "voice": "f",
+        "en": {
+          "text": "The tree in the garden has fallen over. Could you help for a moment?",
+          "q": "What has happened?"
+        }
       },
       {
         "scene": "Ik heb een uur pauze. Zullen we samen lunchen?",
@@ -303,7 +319,11 @@
         ],
         "answer": 0,
         "explain": "\"een uur\" is one hour. \"half\" would make it half an hour.",
-        "voice": "m"
+        "voice": "m",
+        "en": {
+          "text": "I have an hour's break. Shall we have lunch together?",
+          "q": "How long is the break?"
+        }
       },
       {
         "scene": "U kunt morgen om half tien komen.",
@@ -316,7 +336,11 @@
         ],
         "answer": 0,
         "explain": "\"half tien\" means 9:30, half an hour before ten.",
-        "voice": "f"
+        "voice": "f",
+        "en": {
+          "text": "You can come tomorrow at half past nine.",
+          "q": "When is the appointment?"
+        }
       },
       {
         "scene": "De kaas kost vier euro en de kip kost zes euro.",
@@ -329,7 +353,11 @@
         ],
         "answer": 1,
         "explain": "\"De kaas kost vier euro\". The kip (chicken) is the one that costs six.",
-        "voice": "m"
+        "voice": "m",
+        "en": {
+          "text": "The cheese costs four euros and the chicken costs six euros.",
+          "q": "How much does the cheese cost?"
+        }
       },
       {
         "scene": "Ik ga even naar de bakker. Wil je ook een brood?",
@@ -342,7 +370,11 @@
         ],
         "answer": 0,
         "explain": "\"naar de bakker\" means to the baker's.",
-        "voice": "m"
+        "voice": "m",
+        "en": {
+          "text": "I'm just popping to the baker's. Do you want a loaf too?",
+          "q": "Where is the neighbour going?"
+        }
       },
       {
         "scene": "Morgen is de school dicht. Alle kinderen zijn vrij.",
@@ -355,7 +387,11 @@
         ],
         "answer": 1,
         "explain": "\"dicht\" means closed, and \"vrij\" means the children are off.",
-        "voice": "f"
+        "voice": "f",
+        "en": {
+          "text": "Tomorrow the school is closed. All the children are off.",
+          "q": "What is happening tomorrow?"
+        }
       },
       {
         "scene": "Mijn zus woont in Den Haag, maar mijn broer woont in Rotterdam.",
@@ -368,8 +404,178 @@
         ],
         "answer": 2,
         "explain": "The zus (sister) lives in Den Haag. The broer (brother) lives in Rotterdam.",
-        "voice": "f"
+        "voice": "f",
+        "en": {
+          "text": "My sister lives in The Hague, but my brother lives in Rotterdam.",
+          "q": "Where does the sister live?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "negen",
+      "en": "nine"
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday"
+    },
+    {
+      "nl": "zo",
+      "en": "so; soon; like this"
+    },
+    {
+      "nl": "aan",
+      "en": "on, at, to"
+    },
+    {
+      "nl": "overstappen",
+      "en": "to change (trains)"
+    },
+    {
+      "nl": "taxi",
+      "en": "taxi"
+    },
+    {
+      "nl": "nemen",
+      "en": "to take"
+    },
+    {
+      "nl": "zie",
+      "en": "see (ik zie)"
+    },
+    {
+      "nl": "alleen",
+      "en": "only, alone"
+    },
+    {
+      "nl": "zoekt",
+      "en": "looks for"
+    },
+    {
+      "nl": "pennen",
+      "en": "pens"
+    },
+    {
+      "nl": "tuin",
+      "en": "garden"
+    },
+    {
+      "nl": "gevallen",
+      "en": "fallen"
+    },
+    {
+      "nl": "even",
+      "en": "just, for a moment"
+    },
+    {
+      "nl": "helpen",
+      "en": "to help"
+    },
+    {
+      "nl": "gebeurd",
+      "en": "happened"
+    },
+    {
+      "nl": "gevonden",
+      "en": "found"
+    },
+    {
+      "nl": "bal",
+      "en": "ball"
+    },
+    {
+      "nl": "ligt",
+      "en": "lies, is (lying)"
+    },
+    {
+      "nl": "pauze",
+      "en": "break"
+    },
+    {
+      "nl": "zullen",
+      "en": "shall (zullen we = shall we)"
+    },
+    {
+      "nl": "samen",
+      "en": "together"
+    },
+    {
+      "nl": "lunchen",
+      "en": "to have lunch"
+    },
+    {
+      "nl": "half",
+      "en": "half (half tien = 9:30)"
+    },
+    {
+      "nl": "minuten",
+      "en": "minutes"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "vier",
+      "en": "four"
+    },
+    {
+      "nl": "euro",
+      "en": "euro"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "kip",
+      "en": "chicken"
+    },
+    {
+      "nl": "zes",
+      "en": "six"
+    },
+    {
+      "nl": "brood",
+      "en": "bread, loaf"
+    },
+    {
+      "nl": "buurman",
+      "en": "neighbour (man)"
+    },
+    {
+      "nl": "naartoe",
+      "en": "to (waar naartoe = where to)"
+    },
+    {
+      "nl": "slager",
+      "en": "butcher"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "alle",
+      "en": "all"
+    },
+    {
+      "nl": "vrij",
+      "en": "free, off (work/school)"
+    },
+    {
+      "nl": "juf",
+      "en": "teacher (primary school)"
+    },
+    {
+      "nl": "maar",
+      "en": "but"
+    }
+  ]
 }

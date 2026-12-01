@@ -1,0 +1,532 @@
+{
+  "id": "basics-a1-08",
+  "title": "Little words: in, op, naar, met",
+  "tutorial": [
+    {
+      "title": "Where?",
+      "body": "These small words say where something is. They are in almost every Reading and Listening answer.",
+      "examples": [
+        {
+          "nl": "in de keuken",
+          "en": "in the kitchen"
+        },
+        {
+          "nl": "op de tafel",
+          "en": "on the table"
+        },
+        {
+          "nl": "bij de deur",
+          "en": "by the door"
+        },
+        {
+          "nl": "naast de bakker",
+          "en": "next to the baker"
+        },
+        {
+          "nl": "tegenover het station",
+          "en": "opposite the station"
+        },
+        {
+          "nl": "achter het huis",
+          "en": "behind the house"
+        }
+      ]
+    },
+    {
+      "title": "Where to, with what?",
+      "body": "**naar** is *to* (a place). **met** is *with* or *by* (transport). **van** is *of* or *from*. **uit** is *from* (a country).",
+      "examples": [
+        {
+          "nl": "naar huis",
+          "en": "home (to home)"
+        },
+        {
+          "nl": "naar de dokter",
+          "en": "to the doctor"
+        },
+        {
+          "nl": "met de bus",
+          "en": "by bus"
+        },
+        {
+          "nl": "met mijn vrouw",
+          "en": "with my wife"
+        },
+        {
+          "nl": "van mij",
+          "en": "mine (of me)"
+        },
+        {
+          "nl": "Ik kom uit India.",
+          "en": "I'm from India."
+        }
+      ]
+    },
+    {
+      "title": "Time words",
+      "body": "**om** + clock time, **op** + day or date, **in** + month or season. Memory trick: *om* is the shortest, for the shortest thing, a moment.",
+      "examples": [
+        {
+          "nl": "om acht uur",
+          "en": "at eight o'clock"
+        },
+        {
+          "nl": "op maandag",
+          "en": "on Monday"
+        },
+        {
+          "nl": "op 3 mei",
+          "en": "on 3 May"
+        },
+        {
+          "nl": "in juni",
+          "en": "in June"
+        },
+        {
+          "nl": "van 9 tot 5",
+          "en": "from 9 to 5"
+        },
+        {
+          "nl": "na de les",
+          "en": "after the lesson"
+        }
+      ]
+    },
+    {
+      "title": "Today, tomorrow and more",
+      "body": "These time words decide many exam answers. Listen for them first.",
+      "examples": [
+        {
+          "nl": "vandaag",
+          "en": "today"
+        },
+        {
+          "nl": "morgen",
+          "en": "tomorrow"
+        },
+        {
+          "nl": "gisteren",
+          "en": "yesterday"
+        },
+        {
+          "nl": "nu",
+          "en": "now"
+        },
+        {
+          "nl": "straks",
+          "en": "later"
+        },
+        {
+          "nl": "altijd",
+          "en": "always"
+        },
+        {
+          "nl": "vaak",
+          "en": "often"
+        },
+        {
+          "nl": "nooit",
+          "en": "never"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which word?",
+      "prompt": "Tap the word that fits.",
+      "items": [
+        {
+          "show": "___ acht uur",
+          "options": [
+            "om",
+            "op"
+          ],
+          "answer": "om",
+          "explain": "Clock time: om."
+        },
+        {
+          "show": "___ maandag",
+          "options": [
+            "op",
+            "om"
+          ],
+          "answer": "op",
+          "explain": "Day: op."
+        },
+        {
+          "show": "___ juni",
+          "options": [
+            "in",
+            "op"
+          ],
+          "answer": "in",
+          "explain": "Month: in."
+        },
+        {
+          "show": "___ de bus",
+          "options": [
+            "met",
+            "naar"
+          ],
+          "answer": "met",
+          "explain": "Transport: met."
+        },
+        {
+          "show": "___ de dokter gaan",
+          "options": [
+            "naar",
+            "met"
+          ],
+          "answer": "naar",
+          "explain": "Going to a place: naar."
+        },
+        {
+          "show": "gisteren",
+          "options": [
+            "yesterday",
+            "tomorrow"
+          ],
+          "answer": "yesterday",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "vandaag"
+        },
+        {
+          "word": "morgen"
+        },
+        {
+          "word": "gisteren"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "text": "De les begint ___ negen uur.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "om",
+          "op",
+          "in"
+        ],
+        "answer": 0,
+        "explain": "Clock time: om.",
+        "en": {
+          "text": "The lesson starts ___ nine o'clock.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik heb ___ dinsdag een afspraak.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "op",
+          "om",
+          "in"
+        ],
+        "answer": 0,
+        "explain": "Day: op dinsdag.",
+        "en": {
+          "text": "I have an appointment ___ Tuesday.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "We gaan ___ juli op vakantie.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "in",
+          "op",
+          "om"
+        ],
+        "answer": 0,
+        "explain": "Month: in juli.",
+        "en": {
+          "text": "We're going on holiday ___ July.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik ga ___ de trein naar Amsterdam.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "met",
+          "naar",
+          "op"
+        ],
+        "answer": 0,
+        "explain": "Transport: met de trein.",
+        "en": {
+          "text": "I'm going to Amsterdam ___ train.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Morgen ga ik ___ de tandarts.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "naar",
+          "met",
+          "om"
+        ],
+        "answer": 0,
+        "explain": "Going to: naar.",
+        "en": {
+          "text": "Tomorrow I'm going ___ the dentist.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "scene": "De apotheek is naast de supermarkt.",
+        "voice": "f",
+        "who": "A woman giving directions",
+        "question": "Waar is de apotheek?",
+        "options": [
+          "naast de supermarkt",
+          "in de supermarkt",
+          "tegenover de supermarkt"
+        ],
+        "answer": 0,
+        "explain": "\"naast\" is next to.",
+        "en": {
+          "text": "The pharmacy is next to the supermarket.",
+          "q": "Where is the pharmacy?"
+        }
+      },
+      {
+        "scene": "Gisteren was ik ziek, maar vandaag gaat het goed.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Wanneer was de man ziek?",
+        "options": [
+          "gisteren",
+          "vandaag",
+          "morgen"
+        ],
+        "answer": 0,
+        "explain": "\"gisteren\" is yesterday.",
+        "en": {
+          "text": "Yesterday I was ill, but today I'm fine.",
+          "q": "When was the man ill?"
+        }
+      },
+      {
+        "scene": "Mijn fiets staat achter het huis.",
+        "voice": "f",
+        "who": "A neighbour",
+        "question": "Waar staat de fiets?",
+        "options": [
+          "achter het huis",
+          "voor het huis",
+          "in het huis"
+        ],
+        "answer": 0,
+        "explain": "\"achter\" is behind.",
+        "en": {
+          "text": "My bike is behind the house.",
+          "q": "Where is the bike?"
+        }
+      },
+      {
+        "scene": "Ik kom nooit met de auto. Ik kom altijd met de fiets.",
+        "voice": "m",
+        "who": "A colleague",
+        "question": "Hoe komt de man naar zijn werk?",
+        "options": [
+          "met de fiets",
+          "met de auto",
+          "met de bus"
+        ],
+        "answer": 0,
+        "explain": "\"altijd met de fiets\": always by bike.",
+        "en": {
+          "text": "I never come by car. I always come by bike.",
+          "q": "How does the man get to work?"
+        }
+      },
+      {
+        "text": "Wij zijn er van 9.00 tot 17.00 uur.",
+        "who": "A note on a door",
+        "question": "Wanneer zijn ze er?",
+        "options": [
+          "van 9 tot 5",
+          "na 5 uur",
+          "voor 9 uur"
+        ],
+        "answer": 0,
+        "explain": "\"van … tot …\" is from … to ….",
+        "en": {
+          "text": "We are here from 9:00 to 17:00.",
+          "q": "When are they here?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "begint",
+      "en": "starts"
+    },
+    {
+      "nl": "negen",
+      "en": "nine"
+    },
+    {
+      "nl": "welk",
+      "en": "which"
+    },
+    {
+      "nl": "woord",
+      "en": "word"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "heb",
+      "en": "have (ik heb = I have)"
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday"
+    },
+    {
+      "nl": "een",
+      "en": "a, one"
+    },
+    {
+      "nl": "afspraak",
+      "en": "appointment"
+    },
+    {
+      "nl": "we",
+      "en": "we"
+    },
+    {
+      "nl": "juli",
+      "en": "July"
+    },
+    {
+      "nl": "vakantie",
+      "en": "holiday"
+    },
+    {
+      "nl": "ga",
+      "en": "go (ik ga = I go)"
+    },
+    {
+      "nl": "trein",
+      "en": "train"
+    },
+    {
+      "nl": "tandarts",
+      "en": "dentist"
+    },
+    {
+      "nl": "apotheek",
+      "en": "pharmacy"
+    },
+    {
+      "nl": "is",
+      "en": "is"
+    },
+    {
+      "nl": "supermarkt",
+      "en": "supermarket"
+    },
+    {
+      "nl": "waar",
+      "en": "where; true"
+    },
+    {
+      "nl": "was",
+      "en": "was"
+    },
+    {
+      "nl": "ziek",
+      "en": "ill, sick"
+    },
+    {
+      "nl": "maar",
+      "en": "but"
+    },
+    {
+      "nl": "gaat",
+      "en": "goes"
+    },
+    {
+      "nl": "goed",
+      "en": "good"
+    },
+    {
+      "nl": "wanneer",
+      "en": "when"
+    },
+    {
+      "nl": "man",
+      "en": "man"
+    },
+    {
+      "nl": "fiets",
+      "en": "bike"
+    },
+    {
+      "nl": "staat",
+      "en": "stands, is"
+    },
+    {
+      "nl": "voor",
+      "en": "for, before, in front of"
+    },
+    {
+      "nl": "auto",
+      "en": "car"
+    },
+    {
+      "nl": "hoe",
+      "en": "how"
+    },
+    {
+      "nl": "komt",
+      "en": "comes"
+    },
+    {
+      "nl": "zijn",
+      "en": "are, to be; his"
+    },
+    {
+      "nl": "werk",
+      "en": "work"
+    },
+    {
+      "nl": "wij",
+      "en": "we"
+    },
+    {
+      "nl": "er",
+      "en": "there"
+    },
+    {
+      "nl": "ze",
+      "en": "she, they"
+    }
+  ]
+}

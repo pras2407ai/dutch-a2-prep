@@ -1,0 +1,260 @@
+l01.0|I'm calling about Monday's appointment. I can make it at nine.|When can the woman come?
+l01.1|We will soon arrive in The Hague. Here you can change for Rotterdam.|What can you do in The Hague?
+l01.2|Do you have pears as well? I only see apples.|What is the man looking for?
+l01.3|The tree in the garden has fallen over. Could you help for a moment?|What has happened?
+l01.4|I have an hour's break. Shall we have lunch together?|How long is the break?
+l01.5|You can come tomorrow at half past nine.|When is the appointment?
+l01.6|The cheese costs four euros and the chicken costs six euros.|How much does the cheese cost?
+l01.7|I'm just popping to the baker's. Do you want a loaf too?|Where is the neighbour going?
+l01.8|Tomorrow the school is closed. All the children are off.|What is happening tomorrow?
+l01.9|My sister lives in The Hague, but my brother lives in Rotterdam.|Where does the sister live?
+l02.0|My bike is by the door.|Where is the bike?
+l02.1|I'm tired. I'm going home early.|What is the man going to do?
+l02.2|The book costs nine euros.|How much does the book cost?
+l02.3|Close the door, it's cold outside.|What do you have to do?
+l02.4|The kitchen is big and very nice.|What does the woman say about the kitchen?
+l02.5|My foot hurts.|Where does the man have pain?
+l02.6|We're eating outside in the garden this evening.|Where are they eating this evening?
+l02.7|The beer has run out. Would you like tea or milk?|What has run out?
+l02.8|My house is close to the station.|Where is the house?
+l02.9|I'm going out. I'll be home at ten.|When will the man be home?
+l03.0|The train to Utrecht leaves at twelve o'clock.|What time does the train leave?
+l03.1|It's cold today. Take your coat with you.|What is the weather like?
+l03.2|My car is blue and small.|Which car belongs to the woman?
+l03.3|I don't have time now. I'll call you tomorrow.|When will the man call?
+l03.4|We're going on a trip to Spain in May.|When are they going on their trip?
+l03.5|My wife works in a shop.|Where does the man's wife work?
+l03.6|The ice cream costs two euros fifty.|How much does the ice cream cost?
+l03.7|The break is at half past ten.|What time is the break?
+l03.8|My grandpa is very old. He is ninety.|How old is the grandpa?
+l03.9|I cycle to work every day.|How does the man get to work?
+l04.0|I'll come tomorrow at eight o'clock.|When is the woman coming?
+l04.1|Good evening. A table for two, please.|What does the man want?
+l04.2|The shop closes at six o'clock.|What time does the shop close?
+l04.3|My daughter is in year eight.|Which year is the daughter in?
+l04.4|The weather is nice today. Shall we go for a walk?|What does the woman want to do?
+l04.5|I often work nights at the hospital.|When does the man often work?
+l04.6|The vegetables are cheap today.|What is cheap?
+l04.7|My son is eight and my daughter is ten.|How old is the son?
+l04.8|On Saturdays I always go to the market.|When does the woman go to the market?
+l04.9|I like travelling by train, not by plane.|How does the man like to travel?
+l05.0|School starts at half past eight.|What time does school start?
+l05.1|I live in Rotterdam, in a red house.|Where does the man live?
+l05.2|Could I have three cheese rolls?|What is the woman buying?
+l05.3|You have to write your name here.|What do you have to do?
+l05.4|The restaurant is closed on Mondays.|When is the restaurant closed?
+l05.5|I'd like rice with chicken, please.|What does the man want to eat?
+l05.6|My brother works in Scheveningen, by the sea.|Where does the brother work?
+l05.7|The room is clean. You can go in.|What is the room like?
+l05.8|Four euros, please. Would you like a receipt?|How much does the customer have to pay?
+l05.9|I'm travelling to Groningen tomorrow.|Where is the man travelling to tomorrow?
+l06.0|Hello, it's Sara. I'm ill. I won't be coming to work today.|Why is Sara calling?
+l06.1|The bus to the hospital comes at a quarter past three.|What time does the bus come?
+l06.2|I live on the second floor, at number eighteen.|What is the house number?
+l06.3|We're having fish with rice this evening.|What are they eating this evening?
+l06.4|On Sundays we're open from twelve to five.|When is the shop open on Sunday?
+l06.5|My wife is from Poland. I'm from India.|Where is the man from?
+l06.6|Take the second street on the left. The pharmacy is next to the baker's.|Where is the pharmacy?
+l06.7|It's seven euros per person. Children are free.|How much do children pay?
+l06.8|I'm going to the doctor on Wednesday, at half past ten.|When is the woman going to the doctor?
+l06.9|I'm looking for a house with a garden, for me and my two children.|What is the man looking for?
+l07.0|That will be three euros fifty, then.|How much does the customer have to pay?
+l07.1|A kilo of apples costs two euros.|How much does a kilo of apples cost?
+l07.2|You live at number fourteen, right?|What number does the man live at?
+l07.3|My daughter is six and my son is nine.|How old is the son?
+l07.4|Two coffees and one tea. That's seven euros.|How much does it cost?
+l07.5|Take bus eleven to the centre.|Which bus goes to the centre?
+l07.6|Fifteen people are coming to the party.|How many people are coming to the party?
+l07.7|These shoes cost nineteen euros.|How much do the shoes cost?
+l07.8|There are twelve children in the class.|How many children are in the class?
+l07.9|You are in the queue. You are number eight.|What number does the customer have?
+l08.0|You live at number thirty-six?|What is the house number?
+l08.1|My father is seventy-three.|How old is the father?
+l08.2|This coat costs forty-five euros.|How much does the coat cost?
+l08.3|My number is zero six, twelve, thirty-four, fifty-six.|What is the phone number?
+l08.4|The house costs eighty euros a night.|How much does the house cost per night?
+l08.5|The exam lasts sixty-five minutes.|How long does the exam last?
+l08.6|The rent is seven hundred euros a month.|How much is the rent?
+l08.7|The repair costs twenty-two euros.|How much does the repair cost?
+l08.8|There are thirty-nine houses in my street.|How many houses are in the street?
+l08.9|You need to take bus fifty-eight.|Which bus do you need to take?
+l09.0|You can come at half past two.|What time is the appointment?
+l09.1|The meeting starts at a quarter past nine.|What time does the meeting start?
+l09.2|The train to Zwolle leaves at a quarter to five.|What time does the train leave?
+l09.3|School finishes at half past three.|What time does school finish?
+l09.4|The film starts at twenty to eight.|What time does the film start?
+l09.5|We're closing at six o'clock today.|What time does the shop close?
+l09.6|The lesson runs from nine to half past ten.|What time does the lesson end?
+l09.7|I'll be there at twenty-five past one.|What time will the man be there?
+l09.8|The bus comes at ten past seven.|What time does the bus come?
+l09.9|Dinner will be ready at half past five.|What time will dinner be ready?
+l10.0|Your appointment is on Thursday at ten o'clock.|When is the appointment?
+l10.1|I don't work on Wednesdays.|When does the man not work?
+l10.2|My birthday is on the fifth of May.|When is the birthday?
+l10.3|We're going on holiday on the twentieth of July.|When are they going on holiday?
+l10.4|The school trip is on Friday the eighth of June.|When is the school trip?
+l10.5|The market is on the square every Saturday.|When is the market?
+l10.6|The painter is coming on Tuesday the third.|When is the painter coming?
+l10.7|We are closed on Sundays.|When is the shop closed?
+l10.8|I start my new job on the first of September.|When does the woman start her new job?
+l10.9|We have lessons on Monday and Thursday.|On which days do they have lessons?
+r01.0|Jansen Bakery / Mon to Fri 7:00–18:00 / Sat 7:00–17:00 / Sun closed|When is the bakery closed?
+r01.1|Entrance at the back →|Where is the entrance?
+r01.2|Attention! This door must always stay closed.|What must you do?
+r01.3|The library is closed from 22 up to and including 29 December.|When can you not go to the library?
+r01.4|Exit. No entrance.|What does this sign mean?
+r01.5|De Linde Pharmacy / Open today until 21:00|Until what time is the pharmacy open today?
+r01.6|Toilets: 1st floor. Lift on the left.|Where are the toilets?
+r01.7|PULL|What must you do with the door?
+r01.8|Town hall / Mon to Thu open / Fri by appointment only|When do you need an appointment?
+r01.9|Now also open on Sunday! / Sun 12:00–17:00|What is true?
+r02.0|Smoking is forbidden in the whole building.|What is not allowed?
+r02.1|Staff only|Who may go in here?
+r02.2|Dogs on a lead|What must you do with your dog?
+r02.3|No parking in front of this exit. Not even for a moment!|What is not allowed here?
+r02.4|Please do not put bikes against the window.|Where may the bikes not stand?
+r02.5|No entry for unauthorised people|Who may not come here?
+r02.6|Mobile phones off in the waiting room|What must you do in the waiting room?
+r02.7|Children under 8 only with an adult.|Who may swim without an adult?
+r02.8|Do not leave rubbish here. Fine: €95|What happens if you leave rubbish here?
+r02.9|Silence please. Exam in progress.|Why must you be quiet?
+r03.0|Platform 5 / Intercity Amsterdam / departs 14:12|Which platform does the train to Amsterdam leave from?
+r03.1|Sprinter Leiden — not running|What does this mean?
+r03.2|Intercity Utrecht 10:05 — delayed +10 min|What is happening with the train?
+r03.3|Checkout 3 closed. Use checkout 4.|Where can you pay?
+r03.4|Sale! All coats 50% off|What is cheaper?
+r03.5|Card only. No cash.|How can you pay?
+r03.6|Bus 12 is not running today. Take bus 14.|Which bus should you take today?
+r03.7|Line 8 — arrives 10:45, departs 11:00|What time does the bus leave?
+r03.8|Exchange or return: within 30 days, with receipt.|What do you need to bring something back?
+r03.9|Buy tickets at the machine. Not from the driver.|Where do you buy a ticket?
+r04.0|Lift out of order. Take the stairs.|What must you do?
+r04.1|Wednesday 10 January: no water from 9:00 to 12:00.|When is there no water?
+r04.2|Paper recycling: every first Monday of the month.|How often is the paper collected?
+r04.3|Your parcel is with the neighbours, house number 12.|Where is the parcel?
+r04.4|Careful: wet! Do not walk on the floor.|Why may you not walk on the floor?
+r04.5|Works: Kerkstraat is closed until 1 March.|What is happening with Kerkstraat?
+r04.6|Put bikes in the bike cellar, not in the hall.|Where must you put your bike?
+r04.7|Green bin: vegetables, fruit and garden waste. No plastic!|What may not go in the green bin?
+r04.8|Street party Saturday 15 June from 14:00. Everyone is welcome!|Who may come to the street party?
+r04.9|No glass in the bottle bank after 22:00.|When may you not throw away glass?
+r05.0|Tomatoes / €1.99 per kilo|How much does one kilo of tomatoes cost?
+r05.1|Coffee 500 grams / buy 2, pay for 1 / €5.49|You take 2 packs of coffee. How much do you pay?
+r05.2|All T-shirts / were €15, now €10|How much does a T-shirt cost now?
+r05.3|Coffee €2.80 / Tea €2.50 / Apple pie €3.90|What is the cheapest?
+r05.4|Entry / Adults €6 / Children up to 12 €4 / Children under 3 free|How much does a 2-year-old child pay?
+r05.5|Bread rolls €0.75 each|You buy 4 rolls. How much do you pay?
+r05.6|Bike hire / €12.50 per day / €50 per week|How much does a bike cost for one day?
+r05.7|Tuesday: all films €7.50 / Other days: €11|On which day is the film cheaper?
+r05.8|Flowers / 1 bunch €4 / 3 bunches €10|You buy 3 bunches of flowers. How much do you pay?
+r05.9|Bike park: first 24 hours free. After that €1.35 per day.|What does the bike park cost for the first 24 hours?
+r06.0|GP practice / Walk-in hours: 8:00–10:00 / Call for an appointment: 10:00–12:00|When can you call for an appointment?
+r06.1|On Wednesday the children finish at 12:15.|What time do the children finish on Wednesday?
+r06.2|Open: Tue to Sun, 10:00–17:00 / Last entry: 16:30|What is the last time to go in?
+r06.3|Works on the lift: Monday from 13:00 to 16:00.|When is the lift not working on Monday?
+r06.4|Put your bin out on the street by 7:30 at the latest.|When must the bin be outside?
+r06.5|Opening hours / Mon to Sat 8:00–21:00 / Sun 12:00–18:00|Until what time is the supermarket open on Sunday?
+r06.6|Hi! The party starts at 20:00. See you Saturday!|What time does the party start?
+r06.7|Children's swimming lessons: every Wednesday afternoon|When is the swimming lesson?
+r06.8|Train ticket Amsterdam – Utrecht / Valid: 3 March, from 9:00|When can you use this ticket?
+r06.9|Kitchen open from 17:00 to 21:30|Until what time can you still order food?
+r07.0|Teacher training day: Monday 14 April. The children are off.|When are the children off?
+r07.1|Dentist appointment / 12-06-2027 at 9:15|When is the appointment?
+r07.2|From 1 July up to and including 31 August we are closed on Saturdays.|When is the library closed on Saturdays?
+r07.3|We are closed on 25 and 26 December.|When is the shop closed?
+r07.4|I'm away next week. I'll be back on Monday 10 March.|When is the writer back?
+r07.5|Your passport is valid until 03-02-2029.|Until when is the passport valid?
+r07.6|Every first Wednesday of the month: coffee morning for the neighbours.|How often is there a coffee morning?
+r07.7|Flea market / Saturday 7 September / 10:00–15:00|When is the flea market?
+r07.8|Summer holiday: 19 July up to and including 31 August|When does the summer holiday start?
+r07.9|Note: closed from Mon 3 to Fri 7 March for maintenance.|On which day is the swimming pool open?
+r08.0|Bread €2.49 / Milk €1.15 / Cheese €4.80 / Total €8.44|How much does the cheese cost?
+r08.1|Single The Hague – Leiden / €4.10 / Valid on: 15-03-2027|What kind of ticket is this?
+r08.2|Christmas concert / Friday 20 December, 19:30 / Tickets €12.50 (children €6)|What time does the concert start?
+r08.3|Hi Ana, tomorrow's lesson is not at 10:00 but at 11:00. Regards, Mark|What time is the lesson tomorrow?
+r08.4|Parking €2.50 per hour / Max. €15 per day|You park for 8 hours. How much do you pay?
+r08.5|FitNu gym / Join in January: first month free! / After that €25 per month|What do you pay for the first month if you join in January?
+r08.6|Your next check-up is on Tuesday 8 April at 14:45.|When is the check-up?
+r08.7|Entry / Adults €15 / 65+ €12 / Children 4–17 €7.50 / Museum pass free|How much does a 10-year-old child pay?
+r08.8|The rent of €750 must be paid by the 1st of the month at the latest.|When must you pay the rent?
+r08.9|Line 3 to the Centre / 7:05 – 7:35 – 8:05 – 8:35 / Then every half hour|You are at the stop at 7:40. When does the next bus come?
+b01.0|When is the shop open?|What does the question want to know?
+b01.1|Where is the entrance?|What does the question want to know?
+b01.2|How much does the coat cost?|What does the question want to know?
+b01.3|Who may park here?|What does the question want to know?
+b01.4|Why is the woman calling?|What does the question want to know?
+b01.5|What time does the train leave?|Which answer fits?
+b01.6|Where do you live?|Which answer fits?
+b01.7|When is the appointment?|Which answer fits?
+b01.8|Which bus goes to the station?|Which answer fits?
+b01.9|How does the man get to work?|Which answer fits?
+b02.0|My sister lives in Utrecht.|Who lives in Utrecht?
+b02.1|My son is seven years old.|Who is the man talking about?
+b02.2|My husband works in a hospital.|Who works in a hospital?
+b02.3|My daughter and my son go to school.|Who go to school?
+b02.4|Good morning, madam. What is ___ name?|Which word fits?
+b02.5|This is Ahmed. ___ is from Syria.|Which word fits?
+b02.6|This is Maria. ___ works in a shop.|Which word fits?
+b02.7|Peter lives in Delft. ___ house is small.|Which word fits?
+b02.8|Anna has a cat. ___ cat is black.|Which word fits?
+b02.9|You (all) are off tomorrow.|Who is the teacher talking to?
+b03.0|I ___ from India.|Which word fits?
+b03.1|___ you have an appointment?|Which word fits?
+b03.2|My wife ___ ill.|Which word fits?
+b03.3|We ___ two children.|Which word fits?
+b03.4|The children ___ off tomorrow.|Which word fits?
+b03.5|He ___ no time.|Which word fits?
+b03.6|How old ___ you?|Which word fits?
+b03.7|I have a pain in my head.|What does the woman have?
+b03.8|I'm tired and I'm hungry.|How is the man?
+b03.9|You (all) ___ a nice house.|Which word fits?
+b04.0|I ___ in Rotterdam.|Which word fits?
+b04.1|My husband ___ in a factory.|Which word fits?
+b04.2|We ___ Dutch every day.|Which word fits?
+b04.3|You ___ pay here.|Which word fits?
+b04.4|___ I park here?|Which word fits?
+b04.5|The children ___ to school at eight o'clock.|Which word fits?
+b04.6|I want to ___ a ticket.|Which word fits?
+b04.7|I can't come today. I have to work.|Why isn't the man coming?
+b04.8|Can you help me? I'm looking for a coat.|What does the woman want?
+b04.9|Would you like coffee or tea?|What is the man asking?
+b05.0|Tomorrow ___ I to the doctor.|Which word fits?
+b05.1|Where ___ you?|Which word fits?
+b05.2|I want to ___ an appointment.|Which word fits?
+b05.3|Choose the right sentence: today + work + I + at home|Which sentence is right?
+b05.4|Choose the right question: come + you + tomorrow|Which question is right?
+b05.5|Choose the right sentence: you + must + here + wait|Which sentence is right?
+b05.6|On Saturday we ___ to the market.|Which word fits?
+b05.7|What time ___ the shop open?|Which word fits?
+b05.8|Tomorrow I'm working at home.|Where is the woman working tomorrow?
+b05.9|You have to fill in this form.|What do you have to do?
+b06.0|I have ___ car.|Which word fits?
+b06.1|I can ___ come tomorrow.|Which word fits?
+b06.2|There is ___ lesson today.|Which word fits?
+b06.3|The soup is ___ hot.|Which word fits?
+b06.4|Not open today.|Is the shop open today?
+b06.5|No entry|May you go in here?
+b06.6|I don't have time tomorrow. Could it be on Friday?|What is the problem?
+b06.7|I don't smoke and I don't drink alcohol.|What is true?
+b06.8|No, sorry, we have no bread left.|What is there no more of?
+b06.9|My son is ___ ill. He is going to school.|Which word fits?
+b07.0|___ children are playing outside.|Which word fits?
+b07.1|I live in ___ big house.|Which word fits?
+b07.2|___ girl is called Lisa.|Which word fits?
+b07.3|How much does ___ coat cost?|Which word fits?
+b07.4|I'm buying two ___.|Which word fits?
+b07.5|There are many ___ in my street.|Which word fits?
+b07.6|I have three ___.|Which word fits?
+b07.7|How much are those shoes?|What is the woman asking about?
+b07.8|Two kilos of apples, please.|What is the man buying?
+b07.9|___ book is mine.|Which word fits?
+b08.0|The lesson starts ___ nine o'clock.|Which word fits?
+b08.1|I have an appointment ___ Tuesday.|Which word fits?
+b08.2|We're going on holiday ___ July.|Which word fits?
+b08.3|I'm going to Amsterdam ___ train.|Which word fits?
+b08.4|Tomorrow I'm going ___ the dentist.|Which word fits?
+b08.5|The pharmacy is next to the supermarket.|Where is the pharmacy?
+b08.6|Yesterday I was ill, but today I'm fine.|When was the man ill?
+b08.7|My bike is behind the house.|Where is the bike?
+b08.8|I never come by car. I always come by bike.|How does the man get to work?
+b08.9|We are here from 9:00 to 17:00.|When are they here?

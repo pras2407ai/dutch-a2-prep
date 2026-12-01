@@ -128,7 +128,11 @@
           "€ 0,99"
         ],
         "answer": 0,
-        "explain": "One kilo costs €1.99."
+        "explain": "One kilo costs €1.99.",
+        "en": {
+          "text": "Tomatoes / €1.99 per kilo",
+          "q": "How much does one kilo of tomatoes cost?"
+        }
       },
       {
         "text": "Koffie 500 gram\n2 halen, 1 betalen\n€ 5,49",
@@ -140,7 +144,11 @@
           "€ 2,75"
         ],
         "answer": 0,
-        "explain": "Fetch 2, pay for 1: you pay €5.49."
+        "explain": "Fetch 2, pay for 1: you pay €5.49.",
+        "en": {
+          "text": "Coffee 500 grams / buy 2, pay for 1 / €5.49",
+          "q": "You take 2 packs of coffee. How much do you pay?"
+        }
       },
       {
         "text": "Alle T-shirts\nvan € 15,- voor € 10,-",
@@ -152,7 +160,11 @@
           "€ 5,-"
         ],
         "answer": 1,
-        "explain": "\"voor € 10\" is the new price."
+        "explain": "\"voor € 10\" is the new price.",
+        "en": {
+          "text": "All T-shirts / were €15, now €10",
+          "q": "How much does a T-shirt cost now?"
+        }
       },
       {
         "text": "Koffie € 2,80\nThee € 2,50\nAppeltaart € 3,90",
@@ -164,7 +176,11 @@
           "appeltaart"
         ],
         "answer": 1,
-        "explain": "Tea is €2.50, the lowest price."
+        "explain": "Tea is €2.50, the lowest price.",
+        "en": {
+          "text": "Coffee €2.80 / Tea €2.50 / Apple pie €3.90",
+          "q": "What is the cheapest?"
+        }
       },
       {
         "text": "Entree\nVolwassenen € 6,-\nKinderen t/m 12 jaar € 4,-\nKinderen onder 3 jaar gratis",
@@ -176,7 +192,11 @@
           "€ 6,-"
         ],
         "answer": 0,
-        "explain": "Under 3 is gratis (free)."
+        "explain": "Under 3 is gratis (free).",
+        "en": {
+          "text": "Entry / Adults €6 / Children up to 12 €4 / Children under 3 free",
+          "q": "How much does a 2-year-old child pay?"
+        }
       },
       {
         "text": "Broodjes € 0,75 per stuk",
@@ -188,7 +208,11 @@
           "€ 7,50"
         ],
         "answer": 1,
-        "explain": "4 × €0.75 = €3.00."
+        "explain": "4 × €0.75 = €3.00.",
+        "en": {
+          "text": "Bread rolls €0.75 each",
+          "q": "You buy 4 rolls. How much do you pay?"
+        }
       },
       {
         "text": "Fiets huren\n€ 12,50 per dag\n€ 50,- per week",
@@ -200,7 +224,11 @@
           "€ 125,-"
         ],
         "answer": 0,
-        "explain": "\"per dag\" is per day."
+        "explain": "\"per dag\" is per day.",
+        "en": {
+          "text": "Bike hire / €12.50 per day / €50 per week",
+          "q": "How much does a bike cost for one day?"
+        }
       },
       {
         "text": "Dinsdag: alle films € 7,50\nAndere dagen: € 11,-",
@@ -212,7 +240,11 @@
           "op zaterdag"
         ],
         "answer": 1,
-        "explain": "On Tuesday every film is €7.50."
+        "explain": "On Tuesday every film is €7.50.",
+        "en": {
+          "text": "Tuesday: all films €7.50 / Other days: €11",
+          "q": "On which day is the film cheaper?"
+        }
       },
       {
         "text": "Bloemen\n1 bos € 4,-\n3 bossen € 10,-",
@@ -224,7 +256,11 @@
           "€ 12,-"
         ],
         "answer": 1,
-        "explain": "Three bunches cost €10."
+        "explain": "Three bunches cost €10.",
+        "en": {
+          "text": "Flowers / 1 bunch €4 / 3 bunches €10",
+          "q": "You buy 3 bunches of flowers. How much do you pay?"
+        }
       },
       {
         "text": "Fietsenstalling: eerste 24 uur gratis. Daarna € 1,35 per dag.",
@@ -236,8 +272,150 @@
           "€ 24,-"
         ],
         "answer": 0,
-        "explain": "The first 24 hours are gratis."
+        "explain": "The first 24 hours are gratis.",
+        "en": {
+          "text": "Bike park: first 24 hours free. After that €1.35 per day.",
+          "q": "What does the bike park cost for the first 24 hours?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "tomaten",
+      "en": "tomatoes"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "één",
+      "en": "one"
+    },
+    {
+      "nl": "koffie",
+      "en": "coffee"
+    },
+    {
+      "nl": "gram",
+      "en": "grams"
+    },
+    {
+      "nl": "neemt",
+      "en": "takes"
+    },
+    {
+      "nl": "pakken",
+      "en": "packs"
+    },
+    {
+      "nl": "betaalt",
+      "en": "pays"
+    },
+    {
+      "nl": "alle",
+      "en": "all"
+    },
+    {
+      "nl": "shirts",
+      "en": "shirts"
+    },
+    {
+      "nl": "shirt",
+      "en": "shirt"
+    },
+    {
+      "nl": "thee",
+      "en": "tea"
+    },
+    {
+      "nl": "appeltaart",
+      "en": "apple pie"
+    },
+    {
+      "nl": "goedkoopst",
+      "en": "cheapest"
+    },
+    {
+      "nl": "entree",
+      "en": "entrance fee"
+    },
+    {
+      "nl": "volwassenen",
+      "en": "adults"
+    },
+    {
+      "nl": "jaar",
+      "en": "year, years old"
+    },
+    {
+      "nl": "onder",
+      "en": "under"
+    },
+    {
+      "nl": "niets",
+      "en": "nothing"
+    },
+    {
+      "nl": "huren",
+      "en": "to rent"
+    },
+    {
+      "nl": "week",
+      "en": "week"
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday"
+    },
+    {
+      "nl": "films",
+      "en": "films"
+    },
+    {
+      "nl": "andere",
+      "en": "other"
+    },
+    {
+      "nl": "dagen",
+      "en": "days"
+    },
+    {
+      "nl": "film",
+      "en": "film"
+    },
+    {
+      "nl": "goedkoper",
+      "en": "cheaper"
+    },
+    {
+      "nl": "zaterdag",
+      "en": "Saturday"
+    },
+    {
+      "nl": "bloemen",
+      "en": "flowers"
+    },
+    {
+      "nl": "bos",
+      "en": "bunch"
+    },
+    {
+      "nl": "bossen",
+      "en": "bunches"
+    },
+    {
+      "nl": "fietsenstalling",
+      "en": "bike park"
+    },
+    {
+      "nl": "eerste",
+      "en": "first"
+    },
+    {
+      "nl": "daarna",
+      "en": "after that"
+    }
+  ]
 }

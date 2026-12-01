@@ -1,0 +1,485 @@
+{
+  "id": "basics-a1-07",
+  "title": "de, het and plurals",
+  "tutorial": [
+    {
+      "title": "Two words for \"the\"",
+      "body": "Dutch has **de** and **het**. Most words take **de**. Small words (diminutives, ending in -je) and most verbs-as-nouns take **het**. Learn each word with its de or het.",
+      "examples": [
+        {
+          "nl": "de man",
+          "en": "the man"
+        },
+        {
+          "nl": "de straat",
+          "en": "the street"
+        },
+        {
+          "nl": "het huis",
+          "en": "the house"
+        },
+        {
+          "nl": "het kind",
+          "en": "the child"
+        },
+        {
+          "nl": "het meisje",
+          "en": "the girl"
+        },
+        {
+          "nl": "het eten",
+          "en": "the food"
+        }
+      ]
+    },
+    {
+      "title": "One rule that always works",
+      "body": "In the plural, it is **always de**: *het huis* becomes *de huizen*. And **een** (a) works for both de and het words.",
+      "examples": [
+        {
+          "nl": "het kind → de kinderen",
+          "en": "the child → the children"
+        },
+        {
+          "nl": "een huis",
+          "en": "a house"
+        },
+        {
+          "nl": "een man",
+          "en": "a man"
+        }
+      ]
+    },
+    {
+      "title": "Making plurals",
+      "body": "Most words add **-en**. Words ending in **-el, -er, -em, -je** and many English-looking words add **-s**. Memory trick: if the word already sounds soft at the end, add s.",
+      "examples": [
+        {
+          "nl": "de fiets → fietsen",
+          "en": "bike → bikes"
+        },
+        {
+          "nl": "de appel → appels",
+          "en": "apple → apples"
+        },
+        {
+          "nl": "de kamer → kamers",
+          "en": "room → rooms"
+        },
+        {
+          "nl": "het broodje → broodjes",
+          "en": "roll → rolls"
+        },
+        {
+          "nl": "de auto → auto's",
+          "en": "car → cars"
+        }
+      ]
+    },
+    {
+      "title": "this, that",
+      "body": "**deze** and **die** go with de-words and all plurals. **dit** and **dat** go with het-words.",
+      "examples": [
+        {
+          "nl": "deze jas",
+          "en": "this coat"
+        },
+        {
+          "nl": "die schoenen",
+          "en": "those shoes"
+        },
+        {
+          "nl": "dit huis",
+          "en": "this house"
+        },
+        {
+          "nl": "dat boek",
+          "en": "that book"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "de or het?",
+      "prompt": "Tap the right word.",
+      "items": [
+        {
+          "show": "___ huis",
+          "options": [
+            "het",
+            "de"
+          ],
+          "answer": "het",
+          "explain": ""
+        },
+        {
+          "show": "___ straat",
+          "options": [
+            "de",
+            "het"
+          ],
+          "answer": "de",
+          "explain": ""
+        },
+        {
+          "show": "___ kinderen",
+          "options": [
+            "de",
+            "het"
+          ],
+          "answer": "de",
+          "explain": "Plurals are always de."
+        },
+        {
+          "show": "___ broodje",
+          "options": [
+            "het",
+            "de"
+          ],
+          "answer": "het",
+          "explain": "Words ending in -je are het."
+        },
+        {
+          "show": "___ huizen",
+          "options": [
+            "de",
+            "het"
+          ],
+          "answer": "de",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "het huis"
+        },
+        {
+          "word": "de huizen"
+        },
+        {
+          "word": "de kinderen"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "text": "___ kinderen spelen buiten.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "De",
+          "Het",
+          "Een"
+        ],
+        "answer": 0,
+        "explain": "Plural: always de.",
+        "en": {
+          "text": "___ children are playing outside.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik woon in ___ groot huis.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "een",
+          "de",
+          "deze"
+        ],
+        "answer": 0,
+        "explain": "een works with het-words too.",
+        "en": {
+          "text": "I live in ___ big house.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "___ meisje heet Lisa.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "De",
+          "Het",
+          "Die"
+        ],
+        "answer": 1,
+        "explain": "Words ending in -je take het.",
+        "en": {
+          "text": "___ girl is called Lisa.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Hoeveel kost ___ jas?",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "deze",
+          "dit",
+          "het"
+        ],
+        "answer": 0,
+        "explain": "jas is a de-word: deze jas.",
+        "en": {
+          "text": "How much does ___ coat cost?",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik koop twee ___.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "broodjes",
+          "broodje",
+          "broodjen"
+        ],
+        "answer": 0,
+        "explain": "-je words add -s.",
+        "en": {
+          "text": "I'm buying two ___.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "In mijn straat staan veel ___.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "huizen",
+          "huis",
+          "huizes"
+        ],
+        "answer": 0,
+        "explain": "het huis → de huizen.",
+        "en": {
+          "text": "There are many ___ in my street.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik heb drie ___.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "kinderen",
+          "kinds",
+          "kind"
+        ],
+        "answer": 0,
+        "explain": "kind → kinderen (an irregular one).",
+        "en": {
+          "text": "I have three ___.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "scene": "Hoeveel kosten die schoenen?",
+        "voice": "f",
+        "who": "A woman in a shop",
+        "question": "Waar vraagt de vrouw naar?",
+        "options": [
+          "de prijs van schoenen",
+          "de maat van een jas",
+          "de weg naar de winkel"
+        ],
+        "answer": 0,
+        "explain": "\"Hoeveel kosten\" asks the price.",
+        "en": {
+          "text": "How much are those shoes?",
+          "q": "What is the woman asking about?"
+        }
+      },
+      {
+        "scene": "Twee kilo appels, alstublieft.",
+        "voice": "m",
+        "who": "A man at the market",
+        "question": "Wat koopt de man?",
+        "options": [
+          "appels",
+          "een appel",
+          "peren"
+        ],
+        "answer": 0,
+        "explain": "\"appels\" is apples, more than one.",
+        "en": {
+          "text": "Two kilos of apples, please.",
+          "q": "What is the man buying?"
+        }
+      },
+      {
+        "text": "___ boek is van mij.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "Dit",
+          "Deze",
+          "De"
+        ],
+        "answer": 0,
+        "explain": "het boek → dit boek.",
+        "en": {
+          "text": "___ book is mine.",
+          "q": "Which word fits?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "spelen",
+      "en": "to play"
+    },
+    {
+      "nl": "buiten",
+      "en": "outside"
+    },
+    {
+      "nl": "welk",
+      "en": "which"
+    },
+    {
+      "nl": "woord",
+      "en": "word"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "ik",
+      "en": "I"
+    },
+    {
+      "nl": "woon",
+      "en": "live (ik woon)"
+    },
+    {
+      "nl": "in",
+      "en": "in"
+    },
+    {
+      "nl": "groot",
+      "en": "big"
+    },
+    {
+      "nl": "heet",
+      "en": "is called; hot"
+    },
+    {
+      "nl": "hoeveel",
+      "en": "how much, how many"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "koop",
+      "en": "buy (ik koop)"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "mijn",
+      "en": "my"
+    },
+    {
+      "nl": "staan",
+      "en": "to stand"
+    },
+    {
+      "nl": "veel",
+      "en": "a lot, many"
+    },
+    {
+      "nl": "heb",
+      "en": "have (ik heb = I have)"
+    },
+    {
+      "nl": "drie",
+      "en": "three"
+    },
+    {
+      "nl": "kosten",
+      "en": "cost"
+    },
+    {
+      "nl": "waar",
+      "en": "where; true"
+    },
+    {
+      "nl": "vraagt",
+      "en": "asks"
+    },
+    {
+      "nl": "vrouw",
+      "en": "woman, wife"
+    },
+    {
+      "nl": "naar",
+      "en": "to"
+    },
+    {
+      "nl": "prijs",
+      "en": "price"
+    },
+    {
+      "nl": "van",
+      "en": "of, from"
+    },
+    {
+      "nl": "maat",
+      "en": "size"
+    },
+    {
+      "nl": "weg",
+      "en": "way, road; gone"
+    },
+    {
+      "nl": "winkel",
+      "en": "shop"
+    },
+    {
+      "nl": "kilo",
+      "en": "kilo"
+    },
+    {
+      "nl": "alstublieft",
+      "en": "please, here you are"
+    },
+    {
+      "nl": "wat",
+      "en": "what"
+    },
+    {
+      "nl": "koopt",
+      "en": "buys"
+    },
+    {
+      "nl": "peren",
+      "en": "pears"
+    },
+    {
+      "nl": "is",
+      "en": "is"
+    },
+    {
+      "nl": "mij",
+      "en": "me"
+    }
+  ]
+}

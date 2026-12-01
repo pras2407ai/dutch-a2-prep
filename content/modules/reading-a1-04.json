@@ -127,7 +127,11 @@
           "wachten"
         ],
         "answer": 1,
-        "explain": "\"de trap\" is the stairs."
+        "explain": "\"de trap\" is the stairs.",
+        "en": {
+          "text": "Lift out of order. Take the stairs.",
+          "q": "What must you do?"
+        }
       },
       {
         "text": "Woensdag 10 januari: geen water van 9.00 tot 12.00 uur.",
@@ -139,7 +143,11 @@
           "de hele woensdag"
         ],
         "answer": 0,
-        "explain": "9 to 12 is the morning."
+        "explain": "9 to 12 is the morning.",
+        "en": {
+          "text": "Wednesday 10 January: no water from 9:00 to 12:00.",
+          "q": "When is there no water?"
+        }
       },
       {
         "text": "Oud papier: elke eerste maandag van de maand.",
@@ -151,7 +159,11 @@
           "elke dag"
         ],
         "answer": 1,
-        "explain": "Only the first Monday of the month."
+        "explain": "Only the first Monday of the month.",
+        "en": {
+          "text": "Paper recycling: every first Monday of the month.",
+          "q": "How often is the paper collected?"
+        }
       },
       {
         "text": "Uw pakket ligt bij de buren, huisnummer 12.",
@@ -163,7 +175,11 @@
           "voor de deur"
         ],
         "answer": 1,
-        "explain": "\"bij de buren\" means at the neighbours."
+        "explain": "\"bij de buren\" means at the neighbours.",
+        "en": {
+          "text": "Your parcel is with the neighbours, house number 12.",
+          "q": "Where is the parcel?"
+        }
       },
       {
         "text": "Let op: nat! Niet over de vloer lopen.",
@@ -175,7 +191,11 @@
           "De vloer is nieuw."
         ],
         "answer": 0,
-        "explain": "\"nat\" means wet."
+        "explain": "\"nat\" means wet.",
+        "en": {
+          "text": "Careful: wet! Do not walk on the floor.",
+          "q": "Why may you not walk on the floor?"
+        }
       },
       {
         "text": "Werkzaamheden: de Kerkstraat is dicht tot 1 maart.",
@@ -187,7 +207,11 @@
           "De straat is nieuw."
         ],
         "answer": 1,
-        "explain": "\"dicht tot 1 maart\" means closed until 1 March."
+        "explain": "\"dicht tot 1 maart\" means closed until 1 March.",
+        "en": {
+          "text": "Works: Kerkstraat is closed until 1 March.",
+          "q": "What is happening with Kerkstraat?"
+        }
       },
       {
         "text": "Fietsen in de fietsenkelder zetten, niet in de gang.",
@@ -199,7 +223,11 @@
           "voor de deur"
         ],
         "answer": 1,
-        "explain": "\"fietsenkelder\" is the bike cellar."
+        "explain": "\"fietsenkelder\" is the bike cellar.",
+        "en": {
+          "text": "Put bikes in the bike cellar, not in the hall.",
+          "q": "Where must you put your bike?"
+        }
       },
       {
         "text": "Groene bak: groente, fruit en tuinafval. Geen plastic!",
@@ -211,7 +239,11 @@
           "plastic"
         ],
         "answer": 2,
-        "explain": "\"Geen plastic\" means no plastic."
+        "explain": "\"Geen plastic\" means no plastic.",
+        "en": {
+          "text": "Green bin: vegetables, fruit and garden waste. No plastic!",
+          "q": "What may not go in the green bin?"
+        }
       },
       {
         "text": "Buurtfeest zaterdag 15 juni vanaf 14.00 uur. Iedereen is welkom!",
@@ -223,7 +255,11 @@
           "alleen mensen uit de straat"
         ],
         "answer": 1,
-        "explain": "\"Iedereen is welkom\" means everyone is welcome."
+        "explain": "\"Iedereen is welkom\" means everyone is welcome.",
+        "en": {
+          "text": "Street party Saturday 15 June from 14:00. Everyone is welcome!",
+          "q": "Who may come to the street party?"
+        }
       },
       {
         "text": "Na 22.00 uur geen glas in de glasbak gooien.",
@@ -235,8 +271,202 @@
           "'s avonds na tien uur"
         ],
         "answer": 2,
-        "explain": "22.00 is ten in the evening."
+        "explain": "22.00 is ten in the evening.",
+        "en": {
+          "text": "No glass in the bottle bank after 22:00.",
+          "q": "When may you not throw away glass?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "neem",
+      "en": "take (neem = take!)"
+    },
+    {
+      "nl": "trap",
+      "en": "stairs"
+    },
+    {
+      "nl": "nemen",
+      "en": "to take"
+    },
+    {
+      "nl": "woensdag",
+      "en": "Wednesday"
+    },
+    {
+      "nl": "januari",
+      "en": "January"
+    },
+    {
+      "nl": "'s",
+      "en": "the ('s ochtends = in the morning)"
+    },
+    {
+      "nl": "ochtends",
+      "en": "in the morning ('s ochtends)"
+    },
+    {
+      "nl": "middags",
+      "en": "in the afternoon ('s middags)"
+    },
+    {
+      "nl": "hele",
+      "en": "whole"
+    },
+    {
+      "nl": "eerste",
+      "en": "first"
+    },
+    {
+      "nl": "maand",
+      "en": "month"
+    },
+    {
+      "nl": "wordt",
+      "en": "is (being), becomes"
+    },
+    {
+      "nl": "opgehaald",
+      "en": "collected"
+    },
+    {
+      "nl": "één",
+      "en": "one"
+    },
+    {
+      "nl": "keer",
+      "en": "time (één keer = once)"
+    },
+    {
+      "nl": "per",
+      "en": "per, each"
+    },
+    {
+      "nl": "pakket",
+      "en": "parcel"
+    },
+    {
+      "nl": "ligt",
+      "en": "lies, is (lying)"
+    },
+    {
+      "nl": "huisnummer",
+      "en": "house number"
+    },
+    {
+      "nl": "postkantoor",
+      "en": "post office"
+    },
+    {
+      "nl": "voor",
+      "en": "for, before, in front of"
+    },
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "vloer",
+      "en": "floor"
+    },
+    {
+      "nl": "lopen",
+      "en": "to walk"
+    },
+    {
+      "nl": "kapot",
+      "en": "broken"
+    },
+    {
+      "nl": "nieuw",
+      "en": "new"
+    },
+    {
+      "nl": "kerkstraat",
+      "en": "Church Street"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "maart",
+      "en": "March"
+    },
+    {
+      "nl": "feest",
+      "en": "party"
+    },
+    {
+      "nl": "door",
+      "en": "through"
+    },
+    {
+      "nl": "fietsenkelder",
+      "en": "bike cellar"
+    },
+    {
+      "nl": "zetten",
+      "en": "to put"
+    },
+    {
+      "nl": "gang",
+      "en": "corridor, hall"
+    },
+    {
+      "nl": "groene",
+      "en": "green"
+    },
+    {
+      "nl": "gras",
+      "en": "grass"
+    },
+    {
+      "nl": "buurtfeest",
+      "en": "street party"
+    },
+    {
+      "nl": "zaterdag",
+      "en": "Saturday"
+    },
+    {
+      "nl": "vanaf",
+      "en": "from (onwards)"
+    },
+    {
+      "nl": "iedereen",
+      "en": "everyone"
+    },
+    {
+      "nl": "welkom",
+      "en": "welcome"
+    },
+    {
+      "nl": "alleen",
+      "en": "only, alone"
+    },
+    {
+      "nl": "mensen",
+      "en": "people"
+    },
+    {
+      "nl": "glasbak",
+      "en": "bottle bank"
+    },
+    {
+      "nl": "gooien",
+      "en": "to throw"
+    },
+    {
+      "nl": "weggooien",
+      "en": "to throw away"
+    },
+    {
+      "nl": "avonds",
+      "en": "in the evening ('s avonds)"
+    }
+  ]
 }

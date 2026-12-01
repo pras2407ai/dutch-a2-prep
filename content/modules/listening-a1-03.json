@@ -180,7 +180,11 @@
           "om twee uur"
         ],
         "answer": 1,
-        "explain": "\"twaalf\" is twelve."
+        "explain": "\"twaalf\" is twelve.",
+        "en": {
+          "text": "The train to Utrecht leaves at twelve o'clock.",
+          "q": "What time does the train leave?"
+        }
       },
       {
         "scene": "Het is koud vandaag. Neem je jas mee.",
@@ -193,7 +197,11 @@
           "nat"
         ],
         "answer": 1,
-        "explain": "\"koud\" (ou) is cold."
+        "explain": "\"koud\" (ou) is cold.",
+        "en": {
+          "text": "It's cold today. Take your coat with you.",
+          "q": "What is the weather like?"
+        }
       },
       {
         "scene": "Mijn auto is blauw en klein.",
@@ -206,7 +214,11 @@
           "een kleine witte auto"
         ],
         "answer": 1,
-        "explain": "\"blauw en klein\" is blue and small."
+        "explain": "\"blauw en klein\" is blue and small.",
+        "en": {
+          "text": "My car is blue and small.",
+          "q": "Which car belongs to the woman?"
+        }
       },
       {
         "scene": "Ik heb nu geen tijd. Ik bel je morgen.",
@@ -219,7 +231,11 @@
           "volgende week"
         ],
         "answer": 1,
-        "explain": "\"Ik bel je morgen\" means I will call you tomorrow."
+        "explain": "\"Ik bel je morgen\" means I will call you tomorrow.",
+        "en": {
+          "text": "I don't have time now. I'll call you tomorrow.",
+          "q": "When will the man call?"
+        }
       },
       {
         "scene": "Wij gaan in mei op reis naar Spanje.",
@@ -232,7 +248,11 @@
           "in juni"
         ],
         "answer": 1,
-        "explain": "\"mei\" (ei) is May."
+        "explain": "\"mei\" (ei) is May.",
+        "en": {
+          "text": "We're going on a trip to Spain in May.",
+          "q": "When are they going on their trip?"
+        }
       },
       {
         "scene": "Mijn vrouw werkt in een winkel.",
@@ -245,7 +265,11 @@
           "in een ziekenhuis"
         ],
         "answer": 0,
-        "explain": "\"in een winkel\" means in a shop."
+        "explain": "\"in een winkel\" means in a shop.",
+        "en": {
+          "text": "My wife works in a shop.",
+          "q": "Where does the man's wife work?"
+        }
       },
       {
         "scene": "Het ijs kost twee euro vijftig.",
@@ -258,7 +282,11 @@
           "vijf euro"
         ],
         "answer": 1,
-        "explain": "\"twee euro vijftig\" is €2.50."
+        "explain": "\"twee euro vijftig\" is €2.50.",
+        "en": {
+          "text": "The ice cream costs two euros fifty.",
+          "q": "How much does the ice cream cost?"
+        }
       },
       {
         "scene": "De pauze is om half elf.",
@@ -271,7 +299,11 @@
           "om 11.00"
         ],
         "answer": 0,
-        "explain": "\"half elf\" is 10:30, half an hour before eleven."
+        "explain": "\"half elf\" is 10:30, half an hour before eleven.",
+        "en": {
+          "text": "The break is at half past ten.",
+          "q": "What time is the break?"
+        }
       },
       {
         "scene": "Mijn opa is heel oud. Hij is negentig.",
@@ -284,7 +316,11 @@
           "negentig"
         ],
         "answer": 2,
-        "explain": "\"negentig\" is ninety."
+        "explain": "\"negentig\" is ninety.",
+        "en": {
+          "text": "My grandpa is very old. He is ninety.",
+          "q": "How old is the grandpa?"
+        }
       },
       {
         "scene": "Ik rijd elke dag met de fiets naar mijn werk.",
@@ -297,8 +333,142 @@
           "met de trein"
         ],
         "answer": 1,
-        "explain": "\"met de fiets\" means by bike."
+        "explain": "\"met de fiets\" means by bike.",
+        "en": {
+          "text": "I cycle to work every day.",
+          "q": "How does the man get to work?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "vertrekt",
+      "en": "leaves, departs"
+    },
+    {
+      "nl": "twaalf",
+      "en": "twelve"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "neem",
+      "en": "take (neem = take!)"
+    },
+    {
+      "nl": "mee",
+      "en": "along, with you"
+    },
+    {
+      "nl": "weer",
+      "en": "weather; again"
+    },
+    {
+      "nl": "warm",
+      "en": "warm"
+    },
+    {
+      "nl": "nat",
+      "en": "wet"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "grote",
+      "en": "big"
+    },
+    {
+      "nl": "rode",
+      "en": "red"
+    },
+    {
+      "nl": "kleine",
+      "en": "small"
+    },
+    {
+      "nl": "witte",
+      "en": "white"
+    },
+    {
+      "nl": "belt",
+      "en": "calls"
+    },
+    {
+      "nl": "volgende",
+      "en": "next"
+    },
+    {
+      "nl": "week",
+      "en": "week"
+    },
+    {
+      "nl": "spanje",
+      "en": "Spain"
+    },
+    {
+      "nl": "maart",
+      "en": "March"
+    },
+    {
+      "nl": "school",
+      "en": "school"
+    },
+    {
+      "nl": "ziekenhuis",
+      "en": "hospital"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "euro",
+      "en": "euro"
+    },
+    {
+      "nl": "vijftig",
+      "en": "fifty"
+    },
+    {
+      "nl": "vijf",
+      "en": "five"
+    },
+    {
+      "nl": "half",
+      "en": "half (half tien = 9:30)"
+    },
+    {
+      "nl": "elf",
+      "en": "eleven"
+    },
+    {
+      "nl": "opa",
+      "en": "grandpa"
+    },
+    {
+      "nl": "heel",
+      "en": "very"
+    },
+    {
+      "nl": "negentig",
+      "en": "ninety"
+    },
+    {
+      "nl": "zeventig",
+      "en": "seventy"
+    },
+    {
+      "nl": "tachtig",
+      "en": "eighty"
+    },
+    {
+      "nl": "rijd",
+      "en": "ride, drive (ik rijd)"
+    }
+  ]
 }

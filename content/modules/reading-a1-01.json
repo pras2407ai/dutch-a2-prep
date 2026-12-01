@@ -171,7 +171,11 @@
           "op maandag"
         ],
         "answer": 1,
-        "explain": "\"zo gesloten\": closed on Sunday."
+        "explain": "\"zo gesloten\": closed on Sunday.",
+        "en": {
+          "text": "Jansen Bakery / Mon to Fri 7:00–18:00 / Sat 7:00–17:00 / Sun closed",
+          "q": "When is the bakery closed?"
+        }
       },
       {
         "text": "Ingang aan de achterkant →",
@@ -183,7 +187,11 @@
           "naast de lift"
         ],
         "answer": 1,
-        "explain": "\"achterkant\" is the back."
+        "explain": "\"achterkant\" is the back.",
+        "en": {
+          "text": "Entrance at the back →",
+          "q": "Where is the entrance?"
+        }
       },
       {
         "text": "Let op! Deze deur moet altijd dicht blijven.",
@@ -195,7 +203,11 @@
           "de deur op slot doen"
         ],
         "answer": 1,
-        "explain": "\"dicht blijven\" means stay closed."
+        "explain": "\"dicht blijven\" means stay closed.",
+        "en": {
+          "text": "Attention! This door must always stay closed.",
+          "q": "What must you do?"
+        }
       },
       {
         "text": "De bibliotheek is van 22 tot en met 29 december gesloten.",
@@ -207,7 +219,11 @@
           "op 30 december"
         ],
         "answer": 1,
-        "explain": "25 December is between the 22nd and the 29th."
+        "explain": "25 December is between the 22nd and the 29th.",
+        "en": {
+          "text": "The library is closed from 22 up to and including 29 December.",
+          "q": "When can you not go to the library?"
+        }
       },
       {
         "text": "Uitgang. Geen ingang.",
@@ -219,7 +235,11 @@
           "Deze deur is kapot."
         ],
         "answer": 0,
-        "explain": "\"Uitgang\" is a way out, \"geen ingang\" means no way in."
+        "explain": "\"Uitgang\" is a way out, \"geen ingang\" means no way in.",
+        "en": {
+          "text": "Exit. No entrance.",
+          "q": "What does this sign mean?"
+        }
       },
       {
         "text": "Apotheek De Linde\nVandaag open tot 21.00 uur",
@@ -231,7 +251,11 @@
           "tot 12 uur 's nachts"
         ],
         "answer": 1,
-        "explain": "21.00 is 9 in the evening."
+        "explain": "21.00 is 9 in the evening.",
+        "en": {
+          "text": "De Linde Pharmacy / Open today until 21:00",
+          "q": "Until what time is the pharmacy open today?"
+        }
       },
       {
         "text": "Toiletten: 1e verdieping. Lift links.",
@@ -243,7 +267,11 @@
           "op de tweede verdieping"
         ],
         "answer": 1,
-        "explain": "\"1e verdieping\" is the first floor."
+        "explain": "\"1e verdieping\" is the first floor.",
+        "en": {
+          "text": "Toilets: 1st floor. Lift on the left.",
+          "q": "Where are the toilets?"
+        }
       },
       {
         "text": "TREKKEN",
@@ -255,7 +283,11 @@
           "op de knop drukken"
         ],
         "answer": 1,
-        "explain": "\"trekken\" means pull."
+        "explain": "\"trekken\" means pull.",
+        "en": {
+          "text": "PULL",
+          "q": "What must you do with the door?"
+        }
       },
       {
         "text": "Gemeentehuis\nma t/m do open\nvr alleen op afspraak",
@@ -267,7 +299,11 @@
           "op vrijdag"
         ],
         "answer": 2,
-        "explain": "\"vr alleen op afspraak\": on Friday only with an appointment."
+        "explain": "\"vr alleen op afspraak\": on Friday only with an appointment.",
+        "en": {
+          "text": "Town hall / Mon to Thu open / Fri by appointment only",
+          "q": "When do you need an appointment?"
+        }
       },
       {
         "text": "Nu ook open op zondag!\nzo 12.00 – 17.00",
@@ -279,8 +315,178 @@
           "De winkel is op zondag de hele dag open."
         ],
         "answer": 1,
-        "explain": "From 12 to 5 is the afternoon (de middag)."
+        "explain": "From 12 to 5 is the afternoon (de middag).",
+        "en": {
+          "text": "Now also open on Sunday! / Sun 12:00–17:00",
+          "q": "What is true?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "bakkerij",
+      "en": "bakery"
+    },
+    {
+      "nl": "zaterdag",
+      "en": "Saturday"
+    },
+    {
+      "nl": "zondag",
+      "en": "Sunday"
+    },
+    {
+      "nl": "aan",
+      "en": "on, at, to"
+    },
+    {
+      "nl": "achterkant",
+      "en": "back (side)"
+    },
+    {
+      "nl": "voorkant",
+      "en": "front"
+    },
+    {
+      "nl": "lift",
+      "en": "lift"
+    },
+    {
+      "nl": "let",
+      "en": "pay attention (let op = watch out)"
+    },
+    {
+      "nl": "blijven",
+      "en": "to stay"
+    },
+    {
+      "nl": "laten",
+      "en": "to let, leave"
+    },
+    {
+      "nl": "houden",
+      "en": "to keep, hold"
+    },
+    {
+      "nl": "slot",
+      "en": "lock (op slot = locked)"
+    },
+    {
+      "nl": "bibliotheek",
+      "en": "library"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "december",
+      "en": "December"
+    },
+    {
+      "nl": "betekent",
+      "en": "means"
+    },
+    {
+      "nl": "bord",
+      "en": "sign, board"
+    },
+    {
+      "nl": "buiten",
+      "en": "outside"
+    },
+    {
+      "nl": "binnen",
+      "en": "inside"
+    },
+    {
+      "nl": "kapot",
+      "en": "broken"
+    },
+    {
+      "nl": "apotheek",
+      "en": "pharmacy"
+    },
+    {
+      "nl": "'s",
+      "en": "the ('s ochtends = in the morning)"
+    },
+    {
+      "nl": "ochtends",
+      "en": "in the morning ('s ochtends)"
+    },
+    {
+      "nl": "avonds",
+      "en": "in the evening ('s avonds)"
+    },
+    {
+      "nl": "nachts",
+      "en": "at night ('s nachts)"
+    },
+    {
+      "nl": "toiletten",
+      "en": "toilets"
+    },
+    {
+      "nl": "verdieping",
+      "en": "floor"
+    },
+    {
+      "nl": "links",
+      "en": "left"
+    },
+    {
+      "nl": "begane",
+      "en": "ground (begane grond = ground floor)"
+    },
+    {
+      "nl": "grond",
+      "en": "ground"
+    },
+    {
+      "nl": "eerste",
+      "en": "first"
+    },
+    {
+      "nl": "tweede",
+      "en": "second"
+    },
+    {
+      "nl": "knop",
+      "en": "button"
+    },
+    {
+      "nl": "drukken",
+      "en": "to press"
+    },
+    {
+      "nl": "gemeentehuis",
+      "en": "town hall"
+    },
+    {
+      "nl": "alleen",
+      "en": "only, alone"
+    },
+    {
+      "nl": "nodig",
+      "en": "needed"
+    },
+    {
+      "nl": "donderdag",
+      "en": "Thursday"
+    },
+    {
+      "nl": "vrijdag",
+      "en": "Friday"
+    },
+    {
+      "nl": "middags",
+      "en": "in the afternoon ('s middags)"
+    },
+    {
+      "nl": "hele",
+      "en": "whole"
+    }
+  ]
 }

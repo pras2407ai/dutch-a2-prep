@@ -176,7 +176,11 @@
           "Ze heeft vakantie."
         ],
         "answer": 0,
-        "explain": "\"Ik ben ziek\" means I am ill."
+        "explain": "\"Ik ben ziek\" means I am ill.",
+        "en": {
+          "text": "Hello, it's Sara. I'm ill. I won't be coming to work today.",
+          "q": "Why is Sara calling?"
+        }
       },
       {
         "scene": "De bus naar het ziekenhuis komt om kwart over drie.",
@@ -189,7 +193,11 @@
           "om 2.45"
         ],
         "answer": 0,
-        "explain": "\"kwart over drie\" is a quarter past three."
+        "explain": "\"kwart over drie\" is a quarter past three.",
+        "en": {
+          "text": "The bus to the hospital comes at a quarter past three.",
+          "q": "What time does the bus come?"
+        }
       },
       {
         "scene": "Ik woon op de tweede verdieping, op nummer achttien.",
@@ -202,7 +210,11 @@
           "tachtig"
         ],
         "answer": 1,
-        "explain": "\"achttien\" is eighteen."
+        "explain": "\"achttien\" is eighteen.",
+        "en": {
+          "text": "I live on the second floor, at number eighteen.",
+          "q": "What is the house number?"
+        }
       },
       {
         "scene": "Wij eten vanavond vis met rijst.",
@@ -215,7 +227,11 @@
           "vis met rijst"
         ],
         "answer": 2,
-        "explain": "\"vis met rijst\" is fish with rice."
+        "explain": "\"vis met rijst\" is fish with rice.",
+        "en": {
+          "text": "We're having fish with rice this evening.",
+          "q": "What are they eating this evening?"
+        }
       },
       {
         "scene": "Op zondag zijn we open van twaalf tot vijf.",
@@ -228,7 +244,11 @@
           "van 12 tot 6"
         ],
         "answer": 1,
-        "explain": "\"van twaalf tot vijf\" is from 12 to 5."
+        "explain": "\"van twaalf tot vijf\" is from 12 to 5.",
+        "en": {
+          "text": "On Sundays we're open from twelve to five.",
+          "q": "When is the shop open on Sunday?"
+        }
       },
       {
         "scene": "Mijn vrouw komt uit Polen. Ik kom uit India.",
@@ -241,7 +261,11 @@
           "uit Nederland"
         ],
         "answer": 1,
-        "explain": "He says \"Ik kom uit India\"."
+        "explain": "He says \"Ik kom uit India\".",
+        "en": {
+          "text": "My wife is from Poland. I'm from India.",
+          "q": "Where is the man from?"
+        }
       },
       {
         "scene": "Neem de tweede straat links. De apotheek is naast de bakker.",
@@ -254,7 +278,11 @@
           "naast de school"
         ],
         "answer": 0,
-        "explain": "\"naast de bakker\" means next to the baker."
+        "explain": "\"naast de bakker\" means next to the baker.",
+        "en": {
+          "text": "Take the second street on the left. The pharmacy is next to the baker's.",
+          "q": "Where is the pharmacy?"
+        }
       },
       {
         "scene": "Het kost zeven euro per persoon. Kinderen zijn gratis.",
@@ -267,7 +295,11 @@
           "drie euro"
         ],
         "answer": 0,
-        "explain": "\"gratis\" means free."
+        "explain": "\"gratis\" means free.",
+        "en": {
+          "text": "It's seven euros per person. Children are free.",
+          "q": "How much do children pay?"
+        }
       },
       {
         "scene": "Ik ga woensdag naar de dokter, om half elf.",
@@ -280,7 +312,11 @@
           "dinsdag om 10.30"
         ],
         "answer": 0,
-        "explain": "\"woensdag\" is Wednesday and \"half elf\" is 10:30."
+        "explain": "\"woensdag\" is Wednesday and \"half elf\" is 10:30.",
+        "en": {
+          "text": "I'm going to the doctor on Wednesday, at half past ten.",
+          "q": "When is the woman going to the doctor?"
+        }
       },
       {
         "scene": "Ik zoek een huis met een tuin, voor mij en mijn twee kinderen.",
@@ -293,8 +329,198 @@
           "een appartement in de stad"
         ],
         "answer": 0,
-        "explain": "\"een huis met een tuin\" is a house with a garden."
+        "explain": "\"een huis met een tuin\" is a house with a garden.",
+        "en": {
+          "text": "I'm looking for a house with a garden, for me and my two children.",
+          "q": "What is the man looking for?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "hallo",
+      "en": "hello"
+    },
+    {
+      "nl": "belt",
+      "en": "calls"
+    },
+    {
+      "nl": "te",
+      "en": "to, too"
+    },
+    {
+      "nl": "vakantie",
+      "en": "holiday"
+    },
+    {
+      "nl": "ziekenhuis",
+      "en": "hospital"
+    },
+    {
+      "nl": "kwart",
+      "en": "quarter"
+    },
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "drie",
+      "en": "three"
+    },
+    {
+      "nl": "tweede",
+      "en": "second"
+    },
+    {
+      "nl": "verdieping",
+      "en": "floor"
+    },
+    {
+      "nl": "achttien",
+      "en": "eighteen"
+    },
+    {
+      "nl": "huisnummer",
+      "en": "house number"
+    },
+    {
+      "nl": "tachtig",
+      "en": "eighty"
+    },
+    {
+      "nl": "vanavond",
+      "en": "this evening"
+    },
+    {
+      "nl": "rijst",
+      "en": "rice"
+    },
+    {
+      "nl": "vlees",
+      "en": "meat"
+    },
+    {
+      "nl": "aardappels",
+      "en": "potatoes"
+    },
+    {
+      "nl": "zondag",
+      "en": "Sunday"
+    },
+    {
+      "nl": "twaalf",
+      "en": "twelve"
+    },
+    {
+      "nl": "vijf",
+      "en": "five"
+    },
+    {
+      "nl": "polen",
+      "en": "Poland"
+    },
+    {
+      "nl": "vandaan",
+      "en": "from (waar vandaan = where from)"
+    },
+    {
+      "nl": "nederland",
+      "en": "the Netherlands"
+    },
+    {
+      "nl": "neem",
+      "en": "take (neem = take!)"
+    },
+    {
+      "nl": "links",
+      "en": "left"
+    },
+    {
+      "nl": "apotheek",
+      "en": "pharmacy"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "zeven",
+      "en": "seven"
+    },
+    {
+      "nl": "euro",
+      "en": "euro"
+    },
+    {
+      "nl": "per",
+      "en": "per, each"
+    },
+    {
+      "nl": "persoon",
+      "en": "person"
+    },
+    {
+      "nl": "gratis",
+      "en": "free"
+    },
+    {
+      "nl": "niets",
+      "en": "nothing"
+    },
+    {
+      "nl": "woensdag",
+      "en": "Wednesday"
+    },
+    {
+      "nl": "half",
+      "en": "half (half tien = 9:30)"
+    },
+    {
+      "nl": "elf",
+      "en": "eleven"
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday"
+    },
+    {
+      "nl": "zoek",
+      "en": "look for (ik zoek)"
+    },
+    {
+      "nl": "tuin",
+      "en": "garden"
+    },
+    {
+      "nl": "voor",
+      "en": "for, before, in front of"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "zoekt",
+      "en": "looks for"
+    },
+    {
+      "nl": "garage",
+      "en": "garage"
+    },
+    {
+      "nl": "appartement",
+      "en": "flat, apartment"
+    },
+    {
+      "nl": "stad",
+      "en": "city"
+    }
+  ]
 }

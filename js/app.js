@@ -1,4 +1,4 @@
-import { SECTIONS, MODULES, AVAILABLE, PASS_MARK, QUIZ_SIZE, sectionById } from './course.js';
+import { SECTIONS, EXAM_SECTIONS, MODULES, AVAILABLE, PASS_MARK, QUIZ_SIZE, sectionById } from './course.js';
 import * as plan from './plan.js';
 import * as store from './store.js';
 import * as sync from './sync.js';
@@ -67,7 +67,7 @@ function viewSetupExams() {
     <h1>When are your exams?</h1>
     <p class="muted">Pick the date for each exam. Not booked yet? Choose the date you're aiming for. You can change it later, and DUO lets you move a booking for free up to 7 days before.</p>
     <section class="card">
-      ${SECTIONS.map((sec) => `
+      ${EXAM_SECTIONS.map((sec) => `
         <label class="field daterow"><span><strong>${esc(sec.name)}</strong> <span class="muted small">${esc(sec.nl)}</span></span>
           <input type="date" data-sec="${sec.id}" value="${draft[sec.id]}" min="${min}" required></label>`).join('')}
     </section>
@@ -77,7 +77,7 @@ function viewSetupExams() {
   const drawTimeline = () => {
     const ex = read();
     const groups = {};
-    for (const sec of SECTIONS) (groups[ex[sec.id]] ??= []).push(sec.name);
+    for (const sec of EXAM_SECTIONS) (groups[ex[sec.id]] ??= []).push(sec.name);
     document.getElementById('tl').innerHTML = `<h3>Your timeline</h3><ol class="tl">${Object.keys(groups).filter(Boolean).sort().map((d) =>
       `<li><span class="when">${esc(longDate(d))}</span><span>${esc(groups[d].join(' + '))}</span><span class="muted small">in ${daysLeft(d)} days</span></li>`).join('')}</ol>`;
   };
@@ -149,7 +149,7 @@ function viewHome() {
   const first = rows[0]?.m;
   const weekDays = s.days.filter((d) => d >= plan.weekStart()).length;
   const streak = store.streak();
-  const next = [...SECTIONS].sort((a, b) => examDate(a.id).localeCompare(examDate(b.id)))[0];
+  const next = [...EXAM_SECTIONS].sort((a, b) => examDate(a.id).localeCompare(examDate(b.id)))[0];
   render(`
     <section class="card today">
       <p class="eyebrow">Your plan: ${p.minutes} min a day, ${p.days} days a week</p>
@@ -162,13 +162,13 @@ function viewHome() {
       ${mocks.length ? `<p class="muted">Mock-exam week for ${esc(mocks.join(' and '))}: try DUO's official practice exams at <a href="https://www.inburgeren.nl/examen-doen/oefenen.jsp" target="_blank" rel="noopener">inburgeren.nl</a> (on a computer, not Safari for Speaking).</p>` : ''}
       <p class="muted small">This week: ${weekDays} of ${p.days} days · Streak: ${streak} day${streak === 1 ? '' : 's'} · Next exam: ${esc(next.name)} in ${daysLeft(examDate(next.id))} days</p>
     </section>
-    <h2 class="section-title">Your exams</h2>
+    <h2 class="section-title">Your course</h2>
     <div class="grid">
       ${SECTIONS.map((sec) => {
         const pr = store.sectionProgress(sec.id);
         return `<a class="card section" href="#/section/${sec.id}">
           <h3>${esc(sec.name)}</h3>
-          <p class="muted small">Exam in ${daysLeft(examDate(sec.id))} days</p>
+          <p class="muted small">${sec.exam === false ? (pr.done >= pr.total ? 'Done ✓' : 'Start here') : `Exam in ${daysLeft(examDate(sec.id))} days`}</p>
           ${bar(pr.done, pr.total)}
           <p class="small">${pr.done} of ${pr.total} modules</p>
         </a>`;
@@ -184,7 +184,7 @@ function viewSection(id) {
   render(`
     <a href="#/" class="back">‹ Home</a>
     <h1>${esc(sec.name)} <span class="muted">${esc(sec.nl)}</span></h1>
-    <p class="muted">Your exam: ${esc(longDate(examDate(sec.id)))}. Quiz style: ${esc(sec.quiz)}.</p>
+    <p class="muted">${sec.exam === false ? 'Do this first: the words and grammar that every exam question uses.' : `Your exam: ${esc(longDate(examDate(sec.id)))}.`} Quiz style: ${esc(sec.quiz)}.</p>
     ${sec.units.map((u) => `
       <h2 class="unit">${esc(u.name)} <span class="tag">${u.level}${u.level === 'B1' ? ' · optional' : ''}</span></h2>
       <ul class="modules">
@@ -215,12 +215,14 @@ async function viewModule(id) {
   audio.prefetch([
     ...mod.tutorial.flatMap((t) => (t.examples || []).map((e) => ({ text: e.nl }))),
     ...mod.practice.flatMap((p) => p.items.map((it) => ({ text: it.say || it.word, voice: it.voice }))).filter((x) => x.text),
+    ...(mod.words || []).map((w) => ({ text: w.nl })),
     ...mod.quiz.pool.filter((q) => q.scene).map((q) => ({ text: q.scene, voice: q.voice })),
   ]).catch(() => {});
 
   const steps = [
     ...mod.tutorial.map((t) => ({ kind: 'tutorial', t })),
     ...mod.practice.filter((p) => p.type !== 'speak' || speech.available).map((p) => ({ kind: 'practice', p })),
+    ...(mod.words?.length ? [{ kind: 'words' }] : []),
     { kind: 'quiz' },
   ];
   let i = 0;
@@ -238,7 +240,21 @@ async function viewModule(id) {
     const step = steps[i];
     if (step.kind === 'tutorial') return showTutorial(step.t);
     if (step.kind === 'practice') return step.p.type === 'speak' ? showSpeak(step.p) : showChoose(step.p);
+    if (step.kind === 'words') return showWords();
     return showQuiz();
+  }
+
+  // Every word the quiz uses that this module didn't teach, with English and audio.
+  function showWords() {
+    render(`${header('Words')}
+      <section class="card">
+        <h2>Words in this quiz</h2>
+        <p class="muted">The quiz uses these words too. Read them through and tap any word to hear it. You don't need to learn them all today: they come back again and again.</p>
+        <ul class="wordlist">${mod.words.map((w, k) => `<li><button class="wl" data-k="${k}"><span class="nl">🔊 ${esc(w.nl)}</span><span class="muted">${esc(w.en)}</span></button></li>`).join('')}</ul>
+      </section>
+      <button class="btn primary" id="next">I'm ready for the quiz</button>`);
+    on('.wl', 'click', (e) => audio.play({ text: mod.words[+e.currentTarget.dataset.k].nl }));
+    on('#next', 'click', next);
   }
 
   function showTutorial(t) {
@@ -338,7 +354,20 @@ async function viewModule(id) {
           <div class="answers">${q.order.map((n, pos) => `<button class="ans" data-n="${n}"><b>${'ABC'[pos] || pos + 1}</b> ${esc(q.options[n])}</button>`).join('')}</div>
         </section>`);
       if (q.scene) { const p = () => audio.play({ text: q.scene, voice: q.voice, audio: q.audio }); on('#play', 'click', p); p(); }
-      on('.ans', 'click', (e) => { q.picked = +e.currentTarget.dataset.n; k += 1; one(); });
+      on('.ans', 'click', (e) => {
+        q.picked = +e.currentTarget.dataset.n;
+        const ok = q.picked === q.answer;
+        app.querySelectorAll('.ans').forEach((b) => { b.disabled = true; if (+b.dataset.n === q.answer) b.classList.add('right'); });
+        if (!ok) e.currentTarget.classList.add('wrong');
+        const fb = document.createElement('section');
+        fb.className = 'card review';
+        fb.innerHTML = `<p><strong>${ok ? 'Goed!' : 'Not quite.'}</strong> ${esc(q.explain || '')}</p>
+          ${q.en ? `<p class="small"><span class="muted">In English:</span> ${q.scene || q.text ? `“${esc(q.en.text)}”<br>` : ''}<em>${esc(q.en.q)}</em></p>` : ''}
+          <button class="btn primary" id="go">${k + 1 < qs.length ? 'Next question' : 'See my score'}</button>`;
+        app.appendChild(fb);
+        fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        on('#go', 'click', () => { k += 1; one(); });
+      });
     }
 
     function finish() {
@@ -360,7 +389,8 @@ async function viewModule(id) {
             ${q.scene ? `<p class="muted small">${esc(q.who || '')}</p><p class="nl">“${esc(q.scene)}”</p>` : ''}
             <p><strong>${esc(q.question)}</strong></p>
             <p>Right answer: <strong>${esc(q.options[q.answer])}</strong>${q.picked != null ? ` · you chose ${esc(q.options[q.picked])}` : ''}</p>
-            <p class="muted">${esc(q.explain || '')}</p></section>`).join('')}` : ''}
+            <p class="muted">${esc(q.explain || '')}</p>
+            ${q.en ? `<p class="small muted">In English: “${esc(q.en.text)}” ${esc(q.en.q)}</p>` : ''}</section>`).join('')}` : ''}
         <div class="actions">
           ${passed ? `<a class="btn primary" href="#/">${store.doneToday() < store.get().plan.minutes / 15 ? 'Next module for today' : 'Done'}</a>` : `<button class="btn primary" id="retry">Try a new set of questions</button>`}
           <a class="btn" href="#/section/${meta.section}">Back to ${esc(sec.name)}</a>

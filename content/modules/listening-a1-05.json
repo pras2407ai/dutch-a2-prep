@@ -152,7 +152,11 @@
           "om 9.00"
         ],
         "answer": 0,
-        "explain": "\"half negen\" is 8:30."
+        "explain": "\"half negen\" is 8:30.",
+        "en": {
+          "text": "School starts at half past eight.",
+          "q": "What time does school start?"
+        }
       },
       {
         "scene": "Ik woon in Rotterdam, in een rood huis.",
@@ -165,7 +169,11 @@
           "in Utrecht"
         ],
         "answer": 1,
-        "explain": "He says \"in Rotterdam\"."
+        "explain": "He says \"in Rotterdam\".",
+        "en": {
+          "text": "I live in Rotterdam, in a red house.",
+          "q": "Where does the man live?"
+        }
       },
       {
         "scene": "Mag ik drie broodjes kaas?",
@@ -178,7 +186,11 @@
           "drie stukken kaas"
         ],
         "answer": 1,
-        "explain": "\"drie broodjes\" is three rolls."
+        "explain": "\"drie broodjes\" is three rolls.",
+        "en": {
+          "text": "Could I have three cheese rolls?",
+          "q": "What is the woman buying?"
+        }
       },
       {
         "scene": "U moet uw naam hier schrijven.",
@@ -191,7 +203,11 @@
           "een foto maken"
         ],
         "answer": 0,
-        "explain": "\"schrijven\" means to write."
+        "explain": "\"schrijven\" means to write.",
+        "en": {
+          "text": "You have to write your name here.",
+          "q": "What do you have to do?"
+        }
       },
       {
         "scene": "Het restaurant is op maandag dicht.",
@@ -204,7 +220,11 @@
           "op zondag"
         ],
         "answer": 0,
-        "explain": "\"op maandag dicht\" means closed on Monday."
+        "explain": "\"op maandag dicht\" means closed on Monday.",
+        "en": {
+          "text": "The restaurant is closed on Mondays.",
+          "q": "When is the restaurant closed?"
+        }
       },
       {
         "scene": "Ik wil graag rijst met kip.",
@@ -217,7 +237,11 @@
           "rijst met kip"
         ],
         "answer": 2,
-        "explain": "\"rijst met kip\" is rice with chicken."
+        "explain": "\"rijst met kip\" is rice with chicken.",
+        "en": {
+          "text": "I'd like rice with chicken, please.",
+          "q": "What does the man want to eat?"
+        }
       },
       {
         "scene": "Mijn broer werkt in Scheveningen, bij de zee.",
@@ -230,7 +254,11 @@
           "in een winkel"
         ],
         "answer": 0,
-        "explain": "\"bij de zee\" means by the sea."
+        "explain": "\"bij de zee\" means by the sea.",
+        "en": {
+          "text": "My brother works in Scheveningen, by the sea.",
+          "q": "Where does the brother work?"
+        }
       },
       {
         "scene": "De kamer is schoon. U kunt naar binnen.",
@@ -243,7 +271,11 @@
           "klein"
         ],
         "answer": 1,
-        "explain": "\"schoon\" (sch) means clean."
+        "explain": "\"schoon\" (sch) means clean.",
+        "en": {
+          "text": "The room is clean. You can go in.",
+          "q": "What is the room like?"
+        }
       },
       {
         "scene": "Vier euro, alstublieft. Wilt u een bonnetje?",
@@ -256,7 +288,11 @@
           "veertien euro"
         ],
         "answer": 1,
-        "explain": "\"vier euro\" is four euros."
+        "explain": "\"vier euro\" is four euros.",
+        "en": {
+          "text": "Four euros, please. Would you like a receipt?",
+          "q": "How much does the customer have to pay?"
+        }
       },
       {
         "scene": "Ik reis morgen naar Groningen.",
@@ -269,8 +305,138 @@
           "naar Den Haag"
         ],
         "answer": 0,
-        "explain": "He says \"naar Groningen\"."
+        "explain": "He says \"naar Groningen\".",
+        "en": {
+          "text": "I'm travelling to Groningen tomorrow.",
+          "q": "Where is the man travelling to tomorrow?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "half",
+      "en": "half (half tien = 9:30)"
+    },
+    {
+      "nl": "negen",
+      "en": "nine"
+    },
+    {
+      "nl": "kaas",
+      "en": "cheese"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "stukken",
+      "en": "pieces"
+    },
+    {
+      "nl": "naam",
+      "en": "name"
+    },
+    {
+      "nl": "zeggen",
+      "en": "to say"
+    },
+    {
+      "nl": "foto",
+      "en": "photo"
+    },
+    {
+      "nl": "restaurant",
+      "en": "restaurant"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday"
+    },
+    {
+      "nl": "zondag",
+      "en": "Sunday"
+    },
+    {
+      "nl": "graag",
+      "en": "please, gladly"
+    },
+    {
+      "nl": "kip",
+      "en": "chicken"
+    },
+    {
+      "nl": "vis",
+      "en": "fish"
+    },
+    {
+      "nl": "aardappels",
+      "en": "potatoes"
+    },
+    {
+      "nl": "zee",
+      "en": "sea"
+    },
+    {
+      "nl": "binnen",
+      "en": "inside"
+    },
+    {
+      "nl": "vies",
+      "en": "dirty"
+    },
+    {
+      "nl": "klein",
+      "en": "small"
+    },
+    {
+      "nl": "vier",
+      "en": "four"
+    },
+    {
+      "nl": "euro",
+      "en": "euro"
+    },
+    {
+      "nl": "alstublieft",
+      "en": "please, here you are"
+    },
+    {
+      "nl": "bonnetje",
+      "en": "receipt"
+    },
+    {
+      "nl": "klant",
+      "en": "customer"
+    },
+    {
+      "nl": "veertien",
+      "en": "fourteen"
+    },
+    {
+      "nl": "reis",
+      "en": "trip, travel"
+    },
+    {
+      "nl": "reist",
+      "en": "travels"
+    },
+    {
+      "nl": "naartoe",
+      "en": "to (waar naartoe = where to)"
+    },
+    {
+      "nl": "den",
+      "en": "the (in Den Haag)"
+    },
+    {
+      "nl": "haag",
+      "en": "Hague (Den Haag)"
+    }
+  ]
 }

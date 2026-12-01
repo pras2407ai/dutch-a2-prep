@@ -136,7 +136,11 @@
           "spoor 14"
         ],
         "answer": 1,
-        "explain": "The platform (spoor) is 5. 14.12 is the time."
+        "explain": "The platform (spoor) is 5. 14.12 is the time.",
+        "en": {
+          "text": "Platform 5 / Intercity Amsterdam / departs 14:12",
+          "q": "Which platform does the train to Amsterdam leave from?"
+        }
       },
       {
         "text": "Sprinter Leiden — rijdt niet",
@@ -148,7 +152,11 @@
           "De trein is vol."
         ],
         "answer": 1,
-        "explain": "\"rijdt niet\" means is not running."
+        "explain": "\"rijdt niet\" means is not running.",
+        "en": {
+          "text": "Sprinter Leiden — not running",
+          "q": "What does this mean?"
+        }
       },
       {
         "text": "Intercity Utrecht 10.05 — vertraging +10 min",
@@ -160,7 +168,11 @@
           "Hij vertrekt over 10 minuten."
         ],
         "answer": 0,
-        "explain": "\"vertraging\" is delay."
+        "explain": "\"vertraging\" is delay.",
+        "en": {
+          "text": "Intercity Utrecht 10:05 — delayed +10 min",
+          "q": "What is happening with the train?"
+        }
       },
       {
         "text": "Kassa 3 gesloten. Gebruik kassa 4.",
@@ -172,7 +184,11 @@
           "bij de ingang"
         ],
         "answer": 1,
-        "explain": "Checkout 3 is closed, so use 4."
+        "explain": "Checkout 3 is closed, so use 4.",
+        "en": {
+          "text": "Checkout 3 closed. Use checkout 4.",
+          "q": "Where can you pay?"
+        }
       },
       {
         "text": "Uitverkoop! Alle jassen 50% korting",
@@ -184,7 +200,11 @@
           "alles in de winkel"
         ],
         "answer": 1,
-        "explain": "\"jassen\" are coats."
+        "explain": "\"jassen\" are coats.",
+        "en": {
+          "text": "Sale! All coats 50% off",
+          "q": "What is cheaper?"
+        }
       },
       {
         "text": "Alleen pinnen. Geen contant geld.",
@@ -196,7 +216,11 @@
           "met een cadeaubon"
         ],
         "answer": 1,
-        "explain": "\"pinnen\" means pay by debit card."
+        "explain": "\"pinnen\" means pay by debit card.",
+        "en": {
+          "text": "Card only. No cash.",
+          "q": "How can you pay?"
+        }
       },
       {
         "text": "Bus 12 rijdt vandaag niet. Neem bus 14.",
@@ -208,7 +232,11 @@
           "bus 4"
         ],
         "answer": 1,
-        "explain": "Bus 12 is not running, so take 14."
+        "explain": "Bus 12 is not running, so take 14.",
+        "en": {
+          "text": "Bus 12 is not running today. Take bus 14.",
+          "q": "Which bus should you take today?"
+        }
       },
       {
         "text": "Lijn 8 — aankomst 10.45, vertrek 11.00",
@@ -220,7 +248,11 @@
           "om 11.45"
         ],
         "answer": 1,
-        "explain": "\"vertrek\" is departure."
+        "explain": "\"vertrek\" is departure.",
+        "en": {
+          "text": "Line 8 — arrives 10:45, departs 11:00",
+          "q": "What time does the bus leave?"
+        }
       },
       {
         "text": "Ruilen of retour: binnen 30 dagen, met kassabon.",
@@ -232,7 +264,11 @@
           "de doos"
         ],
         "answer": 0,
-        "explain": "\"kassabon\" is the receipt."
+        "explain": "\"kassabon\" is the receipt.",
+        "en": {
+          "text": "Exchange or return: within 30 days, with receipt.",
+          "q": "What do you need to bring something back?"
+        }
       },
       {
         "text": "Kaartjes koopt u bij de automaat. Niet bij de chauffeur.",
@@ -244,8 +280,174 @@
           "in de winkel"
         ],
         "answer": 1,
-        "explain": "\"automaat\" is the ticket machine."
+        "explain": "\"automaat\" is the ticket machine.",
+        "en": {
+          "text": "Buy tickets at the machine. Not from the driver.",
+          "q": "Where do you buy a ticket?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "intercity",
+      "en": "intercity train"
+    },
+    {
+      "nl": "vertrekt",
+      "en": "leaves, departs"
+    },
+    {
+      "nl": "trein",
+      "en": "train"
+    },
+    {
+      "nl": "sprinter",
+      "en": "Sprinter (local train)"
+    },
+    {
+      "nl": "betekent",
+      "en": "means"
+    },
+    {
+      "nl": "te",
+      "en": "to, too"
+    },
+    {
+      "nl": "vol",
+      "en": "full"
+    },
+    {
+      "nl": "minuten",
+      "en": "minutes"
+    },
+    {
+      "nl": "later",
+      "en": "later"
+    },
+    {
+      "nl": "eerder",
+      "en": "earlier"
+    },
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "gesloten",
+      "en": "closed"
+    },
+    {
+      "nl": "gebruik",
+      "en": "use"
+    },
+    {
+      "nl": "ingang",
+      "en": "entrance"
+    },
+    {
+      "nl": "alle",
+      "en": "all"
+    },
+    {
+      "nl": "jassen",
+      "en": "coats"
+    },
+    {
+      "nl": "goedkoper",
+      "en": "cheaper"
+    },
+    {
+      "nl": "alles",
+      "en": "everything"
+    },
+    {
+      "nl": "geld",
+      "en": "money"
+    },
+    {
+      "nl": "pinpas",
+      "en": "bank card"
+    },
+    {
+      "nl": "cadeaubon",
+      "en": "gift voucher"
+    },
+    {
+      "nl": "neem",
+      "en": "take (neem = take!)"
+    },
+    {
+      "nl": "nemen",
+      "en": "to take"
+    },
+    {
+      "nl": "lijn",
+      "en": "line, lead (dog)"
+    },
+    {
+      "nl": "ruilen",
+      "en": "to exchange"
+    },
+    {
+      "nl": "of",
+      "en": "or"
+    },
+    {
+      "nl": "retour",
+      "en": "return (ticket)"
+    },
+    {
+      "nl": "binnen",
+      "en": "inside"
+    },
+    {
+      "nl": "dagen",
+      "en": "days"
+    },
+    {
+      "nl": "kassabon",
+      "en": "receipt"
+    },
+    {
+      "nl": "nodig",
+      "en": "needed"
+    },
+    {
+      "nl": "iets",
+      "en": "something"
+    },
+    {
+      "nl": "terug",
+      "en": "back"
+    },
+    {
+      "nl": "brengen",
+      "en": "to bring"
+    },
+    {
+      "nl": "paspoort",
+      "en": "passport"
+    },
+    {
+      "nl": "doos",
+      "en": "box"
+    },
+    {
+      "nl": "kaartjes",
+      "en": "tickets"
+    },
+    {
+      "nl": "automaat",
+      "en": "(ticket) machine"
+    },
+    {
+      "nl": "chauffeur",
+      "en": "driver"
+    },
+    {
+      "nl": "kaartje",
+      "en": "ticket"
+    }
+  ]
 }

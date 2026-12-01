@@ -144,7 +144,11 @@
           "op 14 augustus"
         ],
         "answer": 1,
-        "explain": "\"maandag 14 april\"."
+        "explain": "\"maandag 14 april\".",
+        "en": {
+          "text": "Teacher training day: Monday 14 April. The children are off.",
+          "q": "When are the children off?"
+        }
       },
       {
         "text": "Afspraak tandarts\n12-06-2027 om 9.15 uur",
@@ -156,7 +160,11 @@
           "12 juli"
         ],
         "answer": 0,
-        "explain": "Day first: 12-06 is 12 June."
+        "explain": "Day first: 12-06 is 12 June.",
+        "en": {
+          "text": "Dentist appointment / 12-06-2027 at 9:15",
+          "q": "When is the appointment?"
+        }
       },
       {
         "text": "Van 1 juli t/m 31 augustus zijn wij op zaterdag gesloten.",
@@ -168,7 +176,11 @@
           "in september"
         ],
         "answer": 1,
-        "explain": "1 July up to and including 31 August."
+        "explain": "1 July up to and including 31 August.",
+        "en": {
+          "text": "From 1 July up to and including 31 August we are closed on Saturdays.",
+          "q": "When is the library closed on Saturdays?"
+        }
       },
       {
         "text": "Op 25 en 26 december zijn wij gesloten.",
@@ -180,7 +192,11 @@
           "met Pasen"
         ],
         "answer": 0,
-        "explain": "25 and 26 December are Christmas (kerst)."
+        "explain": "25 and 26 December are Christmas (kerst).",
+        "en": {
+          "text": "We are closed on 25 and 26 December.",
+          "q": "When is the shop closed?"
+        }
       },
       {
         "text": "Ik ben er volgende week niet. Ik ben terug op maandag 10 maart.",
@@ -192,7 +208,11 @@
           "volgende week"
         ],
         "answer": 1,
-        "explain": "\"terug op maandag 10 maart\"."
+        "explain": "\"terug op maandag 10 maart\".",
+        "en": {
+          "text": "I'm away next week. I'll be back on Monday 10 March.",
+          "q": "When is the writer back?"
+        }
       },
       {
         "text": "Uw paspoort is geldig tot 03-02-2029.",
@@ -204,7 +224,11 @@
           "tot 3 december 2029"
         ],
         "answer": 0,
-        "explain": "Day first: 03-02 is 3 February."
+        "explain": "Day first: 03-02 is 3 February.",
+        "en": {
+          "text": "Your passport is valid until 03-02-2029.",
+          "q": "Until when is the passport valid?"
+        }
       },
       {
         "text": "Elke eerste woensdag van de maand: koffieochtend voor de buren.",
@@ -216,7 +240,11 @@
           "één keer per jaar"
         ],
         "answer": 1,
-        "explain": "Only the first Wednesday of each month."
+        "explain": "Only the first Wednesday of each month.",
+        "en": {
+          "text": "Every first Wednesday of the month: coffee morning for the neighbours.",
+          "q": "How often is there a coffee morning?"
+        }
       },
       {
         "text": "Rommelmarkt\nzaterdag 7 september\n10.00 – 15.00 uur",
@@ -228,7 +256,11 @@
           "op 7 december"
         ],
         "answer": 0,
-        "explain": "\"zaterdag 7 september\"."
+        "explain": "\"zaterdag 7 september\".",
+        "en": {
+          "text": "Flea market / Saturday 7 September / 10:00–15:00",
+          "q": "When is the flea market?"
+        }
       },
       {
         "text": "Zomervakantie: 19 juli t/m 31 augustus",
@@ -240,7 +272,11 @@
           "op 31 augustus"
         ],
         "answer": 1,
-        "explain": "It runs from 19 July."
+        "explain": "It runs from 19 July.",
+        "en": {
+          "text": "Summer holiday: 19 July up to and including 31 August",
+          "q": "When does the summer holiday start?"
+        }
       },
       {
         "text": "Let op: van ma 3 t/m vr 7 maart gesloten wegens onderhoud.",
@@ -252,8 +288,150 @@
           "zaterdag 8 maart"
         ],
         "answer": 2,
-        "explain": "It is closed 3 to 7 March, so 8 March is open."
+        "explain": "It is closed 3 to 7 March, so 8 March is open.",
+        "en": {
+          "text": "Note: closed from Mon 3 to Fri 7 March for maintenance.",
+          "q": "On which day is the swimming pool open?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "studiedag",
+      "en": "teachers' day (no school)"
+    },
+    {
+      "nl": "vrij",
+      "en": "free, off (work/school)"
+    },
+    {
+      "nl": "tandarts",
+      "en": "dentist"
+    },
+    {
+      "nl": "december",
+      "en": "December"
+    },
+    {
+      "nl": "zaterdag",
+      "en": "Saturday"
+    },
+    {
+      "nl": "gesloten",
+      "en": "closed"
+    },
+    {
+      "nl": "bibliotheek",
+      "en": "library"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "september",
+      "en": "September"
+    },
+    {
+      "nl": "kerst",
+      "en": "Christmas"
+    },
+    {
+      "nl": "nieuw",
+      "en": "new"
+    },
+    {
+      "nl": "pasen",
+      "en": "Easter"
+    },
+    {
+      "nl": "terug",
+      "en": "back"
+    },
+    {
+      "nl": "schrijver",
+      "en": "writer"
+    },
+    {
+      "nl": "paspoort",
+      "en": "passport"
+    },
+    {
+      "nl": "geldig",
+      "en": "valid"
+    },
+    {
+      "nl": "februari",
+      "en": "February"
+    },
+    {
+      "nl": "eerste",
+      "en": "first"
+    },
+    {
+      "nl": "woensdag",
+      "en": "Wednesday"
+    },
+    {
+      "nl": "maand",
+      "en": "month"
+    },
+    {
+      "nl": "koffieochtend",
+      "en": "coffee morning"
+    },
+    {
+      "nl": "voor",
+      "en": "for, before, in front of"
+    },
+    {
+      "nl": "buren",
+      "en": "neighbours"
+    },
+    {
+      "nl": "één",
+      "en": "one"
+    },
+    {
+      "nl": "keer",
+      "en": "time (één keer = once)"
+    },
+    {
+      "nl": "per",
+      "en": "per, each"
+    },
+    {
+      "nl": "jaar",
+      "en": "year, years old"
+    },
+    {
+      "nl": "rommelmarkt",
+      "en": "flea market"
+    },
+    {
+      "nl": "zomervakantie",
+      "en": "summer holiday"
+    },
+    {
+      "nl": "let",
+      "en": "pay attention (let op = watch out)"
+    },
+    {
+      "nl": "wegens",
+      "en": "because of"
+    },
+    {
+      "nl": "onderhoud",
+      "en": "maintenance"
+    },
+    {
+      "nl": "zwembad",
+      "en": "swimming pool"
+    },
+    {
+      "nl": "donderdag",
+      "en": "Thursday"
+    }
+  ]
 }

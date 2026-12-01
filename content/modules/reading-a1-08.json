@@ -123,7 +123,11 @@
           "€ 8,44"
         ],
         "answer": 1,
-        "explain": "Look for kaas, not the totaal."
+        "explain": "Look for kaas, not the totaal.",
+        "en": {
+          "text": "Bread €2.49 / Milk €1.15 / Cheese €4.80 / Total €8.44",
+          "q": "How much does the cheese cost?"
+        }
       },
       {
         "text": "Enkele reis Den Haag – Leiden\n€ 4,10\nGeldig op: 15-03-2027",
@@ -135,7 +139,11 @@
           "een weekkaart"
         ],
         "answer": 1,
-        "explain": "\"Enkele reis\" is a single ticket."
+        "explain": "\"Enkele reis\" is a single ticket.",
+        "en": {
+          "text": "Single The Hague – Leiden / €4.10 / Valid on: 15-03-2027",
+          "q": "What kind of ticket is this?"
+        }
       },
       {
         "text": "Kerstconcert\nvrijdag 20 december, 19.30 uur\nKaartjes € 12,50 (kinderen € 6,-)",
@@ -147,7 +155,11 @@
           "om twaalf uur"
         ],
         "answer": 0,
-        "explain": "19.30 is half past seven in the evening."
+        "explain": "19.30 is half past seven in the evening.",
+        "en": {
+          "text": "Christmas concert / Friday 20 December, 19:30 / Tickets €12.50 (children €6)",
+          "q": "What time does the concert start?"
+        }
       },
       {
         "text": "Hoi Ana, de les is morgen niet om 10.00 uur maar om 11.00 uur. Groetjes, Mark",
@@ -159,7 +171,11 @@
           "om 12.00 uur"
         ],
         "answer": 1,
-        "explain": "\"niet om 10.00 uur maar om 11.00 uur\"."
+        "explain": "\"niet om 10.00 uur maar om 11.00 uur\".",
+        "en": {
+          "text": "Hi Ana, tomorrow's lesson is not at 10:00 but at 11:00. Regards, Mark",
+          "q": "What time is the lesson tomorrow?"
+        }
       },
       {
         "text": "Parkeren € 2,50 per uur\nMax. € 15,- per dag",
@@ -171,7 +187,11 @@
           "€ 20,-"
         ],
         "answer": 1,
-        "explain": "8 × €2.50 is €20, but the most per day is €15."
+        "explain": "8 × €2.50 is €20, but the most per day is €15.",
+        "en": {
+          "text": "Parking €2.50 per hour / Max. €15 per day",
+          "q": "You park for 8 hours. How much do you pay?"
+        }
       },
       {
         "text": "Sportschool FitNu\nLid worden in januari: eerste maand gratis!\nDaarna € 25,- per maand",
@@ -183,7 +203,11 @@
           "€ 50,-"
         ],
         "answer": 0,
-        "explain": "The first month is gratis."
+        "explain": "The first month is gratis.",
+        "en": {
+          "text": "FitNu gym / Join in January: first month free! / After that €25 per month",
+          "q": "What do you pay for the first month if you join in January?"
+        }
       },
       {
         "text": "Uw volgende controle is op dinsdag 8 april om 14.45 uur.",
@@ -195,7 +219,11 @@
           "4 augustus om kwart voor drie"
         ],
         "answer": 0,
-        "explain": "14.45 is a quarter to three in the afternoon."
+        "explain": "14.45 is a quarter to three in the afternoon.",
+        "en": {
+          "text": "Your next check-up is on Tuesday 8 April at 14:45.",
+          "q": "When is the check-up?"
+        }
       },
       {
         "text": "Toegang\nVolwassenen € 15,-\n65+ € 12,-\nKinderen 4–17 € 7,50\nMuseumkaart gratis",
@@ -207,7 +235,11 @@
           "€ 7,50"
         ],
         "answer": 2,
-        "explain": "Children aged 4 to 17 pay €7.50."
+        "explain": "Children aged 4 to 17 pay €7.50.",
+        "en": {
+          "text": "Entry / Adults €15 / 65+ €12 / Children 4–17 €7.50 / Museum pass free",
+          "q": "How much does a 10-year-old child pay?"
+        }
       },
       {
         "text": "De huur van € 750,- moet uiterlijk op de 1e van de maand betaald zijn.",
@@ -219,7 +251,11 @@
           "elke week"
         ],
         "answer": 0,
-        "explain": "\"uiterlijk op de 1e\" means by the 1st at the latest."
+        "explain": "\"uiterlijk op de 1e\" means by the 1st at the latest.",
+        "en": {
+          "text": "The rent of €750 must be paid by the 1st of the month at the latest.",
+          "q": "When must you pay the rent?"
+        }
       },
       {
         "text": "Lijn 3 naar Centrum\n7.05 – 7.35 – 8.05 – 8.35\nDaarna elk half uur",
@@ -231,8 +267,246 @@
           "om 8.35 uur"
         ],
         "answer": 1,
-        "explain": "After 7.40 the next bus is 8.05."
+        "explain": "After 7.40 the next bus is 8.05.",
+        "en": {
+          "text": "Line 3 to the Centre / 7:05 – 7:35 – 8:05 – 8:35 / Then every half hour",
+          "q": "You are at the stop at 7:40. When does the next bus come?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "brood",
+      "en": "bread, loaf"
+    },
+    {
+      "nl": "melk",
+      "en": "milk"
+    },
+    {
+      "nl": "kaas",
+      "en": "cheese"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "den",
+      "en": "the (in Den Haag)"
+    },
+    {
+      "nl": "haag",
+      "en": "Hague (Den Haag)"
+    },
+    {
+      "nl": "voor",
+      "en": "for, before, in front of"
+    },
+    {
+      "nl": "kaartje",
+      "en": "ticket"
+    },
+    {
+      "nl": "weekkaart",
+      "en": "weekly ticket"
+    },
+    {
+      "nl": "kerstconcert",
+      "en": "Christmas concert"
+    },
+    {
+      "nl": "vrijdag",
+      "en": "Friday"
+    },
+    {
+      "nl": "december",
+      "en": "December"
+    },
+    {
+      "nl": "kaartjes",
+      "en": "tickets"
+    },
+    {
+      "nl": "concert",
+      "en": "concert"
+    },
+    {
+      "nl": "half",
+      "en": "half (half tien = 9:30)"
+    },
+    {
+      "nl": "'s",
+      "en": "the ('s ochtends = in the morning)"
+    },
+    {
+      "nl": "avonds",
+      "en": "in the evening ('s avonds)"
+    },
+    {
+      "nl": "zeven",
+      "en": "seven"
+    },
+    {
+      "nl": "twaalf",
+      "en": "twelve"
+    },
+    {
+      "nl": "hoi",
+      "en": "hi"
+    },
+    {
+      "nl": "maar",
+      "en": "but"
+    },
+    {
+      "nl": "groetjes",
+      "en": "regards, love"
+    },
+    {
+      "nl": "per",
+      "en": "per, each"
+    },
+    {
+      "nl": "max",
+      "en": "max"
+    },
+    {
+      "nl": "parkeert",
+      "en": "parks"
+    },
+    {
+      "nl": "betaalt",
+      "en": "pays"
+    },
+    {
+      "nl": "sportschool",
+      "en": "gym"
+    },
+    {
+      "nl": "lid",
+      "en": "member"
+    },
+    {
+      "nl": "worden",
+      "en": "to become"
+    },
+    {
+      "nl": "januari",
+      "en": "January"
+    },
+    {
+      "nl": "eerste",
+      "en": "first"
+    },
+    {
+      "nl": "maand",
+      "en": "month"
+    },
+    {
+      "nl": "gratis",
+      "en": "free"
+    },
+    {
+      "nl": "daarna",
+      "en": "after that"
+    },
+    {
+      "nl": "als",
+      "en": "if, when, as"
+    },
+    {
+      "nl": "wordt",
+      "en": "is (being), becomes"
+    },
+    {
+      "nl": "niets",
+      "en": "nothing"
+    },
+    {
+      "nl": "volgende",
+      "en": "next"
+    },
+    {
+      "nl": "controle",
+      "en": "check-up"
+    },
+    {
+      "nl": "dinsdag",
+      "en": "Tuesday"
+    },
+    {
+      "nl": "april",
+      "en": "April"
+    },
+    {
+      "nl": "kwart",
+      "en": "quarter"
+    },
+    {
+      "nl": "drie",
+      "en": "three"
+    },
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "augustus",
+      "en": "August"
+    },
+    {
+      "nl": "museumkaart",
+      "en": "museum pass"
+    },
+    {
+      "nl": "jaar",
+      "en": "year, years old"
+    },
+    {
+      "nl": "huur",
+      "en": "rent"
+    },
+    {
+      "nl": "uiterlijk",
+      "en": "at the latest"
+    },
+    {
+      "nl": "betaald",
+      "en": "paid"
+    },
+    {
+      "nl": "aan",
+      "en": "on, at, to"
+    },
+    {
+      "nl": "eind",
+      "en": "end"
+    },
+    {
+      "nl": "week",
+      "en": "week"
+    },
+    {
+      "nl": "lijn",
+      "en": "line, lead (dog)"
+    },
+    {
+      "nl": "centrum",
+      "en": "town centre"
+    },
+    {
+      "nl": "elk",
+      "en": "every"
+    },
+    {
+      "nl": "halte",
+      "en": "stop (bus stop)"
+    }
+  ]
 }

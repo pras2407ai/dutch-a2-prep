@@ -192,7 +192,11 @@
           "€ 13,50"
         ],
         "answer": 0,
-        "explain": "\"drie euro vijftig\" is €3.50."
+        "explain": "\"drie euro vijftig\" is €3.50.",
+        "en": {
+          "text": "That will be three euros fifty, then.",
+          "q": "How much does the customer have to pay?"
+        }
       },
       {
         "scene": "Een kilo appels kost twee euro.",
@@ -205,7 +209,11 @@
           "€ 12,-"
         ],
         "answer": 1,
-        "explain": "\"twee euro\" is €2."
+        "explain": "\"twee euro\" is €2.",
+        "en": {
+          "text": "A kilo of apples costs two euros.",
+          "q": "How much does a kilo of apples cost?"
+        }
       },
       {
         "scene": "U woont op nummer veertien, toch?",
@@ -218,7 +226,11 @@
           "40"
         ],
         "answer": 1,
-        "explain": "\"veertien\" is 14. Forty would be veertig."
+        "explain": "\"veertien\" is 14. Forty would be veertig.",
+        "en": {
+          "text": "You live at number fourteen, right?",
+          "q": "What number does the man live at?"
+        }
       },
       {
         "scene": "Mijn dochter is zes en mijn zoon is negen.",
@@ -231,7 +243,11 @@
           "19"
         ],
         "answer": 1,
-        "explain": "The zoon (son) is negen (9)."
+        "explain": "The zoon (son) is negen (9).",
+        "en": {
+          "text": "My daughter is six and my son is nine.",
+          "q": "How old is the son?"
+        }
       },
       {
         "scene": "Twee koffie en één thee. Dat is zeven euro.",
@@ -244,7 +260,11 @@
           "€ 17,-"
         ],
         "answer": 1,
-        "explain": "\"zeven euro\" is €7."
+        "explain": "\"zeven euro\" is €7.",
+        "en": {
+          "text": "Two coffees and one tea. That's seven euros.",
+          "q": "How much does it cost?"
+        }
       },
       {
         "scene": "Neem bus elf naar het centrum.",
@@ -257,7 +277,11 @@
           "bus 12"
         ],
         "answer": 1,
-        "explain": "\"elf\" is eleven."
+        "explain": "\"elf\" is eleven.",
+        "en": {
+          "text": "Take bus eleven to the centre.",
+          "q": "Which bus goes to the centre?"
+        }
       },
       {
         "scene": "Er komen vijftien mensen op het feest.",
@@ -270,7 +294,11 @@
           "50"
         ],
         "answer": 1,
-        "explain": "\"vijftien\" is 15."
+        "explain": "\"vijftien\" is 15.",
+        "en": {
+          "text": "Fifteen people are coming to the party.",
+          "q": "How many people are coming to the party?"
+        }
       },
       {
         "scene": "Deze schoenen kosten negentien euro.",
@@ -283,7 +311,11 @@
           "€ 90,-"
         ],
         "answer": 1,
-        "explain": "\"negentien\" is 19."
+        "explain": "\"negentien\" is 19.",
+        "en": {
+          "text": "These shoes cost nineteen euros.",
+          "q": "How much do the shoes cost?"
+        }
       },
       {
         "scene": "Er zitten twaalf kinderen in de klas.",
@@ -296,7 +328,11 @@
           "20"
         ],
         "answer": 1,
-        "explain": "\"twaalf\" is 12."
+        "explain": "\"twaalf\" is 12.",
+        "en": {
+          "text": "There are twelve children in the class.",
+          "q": "How many children are in the class?"
+        }
       },
       {
         "scene": "U staat in de rij. U bent nummer acht.",
@@ -309,8 +345,86 @@
           "80"
         ],
         "answer": 0,
-        "explain": "\"acht\" is 8."
+        "explain": "\"acht\" is 8.",
+        "en": {
+          "text": "You are in the queue. You are number eight.",
+          "q": "What number does the customer have?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "dan",
+      "en": "then"
+    },
+    {
+      "nl": "klant",
+      "en": "customer"
+    },
+    {
+      "nl": "kilo",
+      "en": "kilo"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "toch",
+      "en": "right?, anyway"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "koffie",
+      "en": "coffee"
+    },
+    {
+      "nl": "één",
+      "en": "one"
+    },
+    {
+      "nl": "thee",
+      "en": "tea"
+    },
+    {
+      "nl": "neem",
+      "en": "take (neem = take!)"
+    },
+    {
+      "nl": "centrum",
+      "en": "town centre"
+    },
+    {
+      "nl": "mensen",
+      "en": "people"
+    },
+    {
+      "nl": "feest",
+      "en": "party"
+    },
+    {
+      "nl": "kosten",
+      "en": "cost"
+    },
+    {
+      "nl": "zitten",
+      "en": "to sit, be (in)"
+    },
+    {
+      "nl": "klas",
+      "en": "class"
+    },
+    {
+      "nl": "staat",
+      "en": "stands, is"
+    },
+    {
+      "nl": "rij",
+      "en": "queue, row"
+    }
+  ]
 }

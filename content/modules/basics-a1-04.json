@@ -1,0 +1,575 @@
+{
+  "id": "basics-a1-04",
+  "title": "Verbs in the present",
+  "tutorial": [
+    {
+      "title": "The stem rule",
+      "body": "Take the verb, drop **-en**: that is the stem. **ik** + stem. **je, u, hij, ze** + stem + **t**. **we, jullie, ze (they)** + the full verb.",
+      "examples": [
+        {
+          "nl": "werken",
+          "en": "to work"
+        },
+        {
+          "nl": "ik werk",
+          "en": "I work"
+        },
+        {
+          "nl": "hij werkt",
+          "en": "he works"
+        },
+        {
+          "nl": "we werken",
+          "en": "we work"
+        },
+        {
+          "nl": "wonen: ik woon",
+          "en": "to live: I live"
+        },
+        {
+          "nl": "ze woont",
+          "en": "she lives"
+        }
+      ]
+    },
+    {
+      "title": "Memory trick: the t-sandwich",
+      "body": "Picture **je, u, hij, ze** as one sandwich: they all get a **t** on the end. **ik** never gets a t. Groups never do either, they keep **-en**.",
+      "examples": [
+        {
+          "nl": "ik kom",
+          "en": "I come"
+        },
+        {
+          "nl": "u komt",
+          "en": "you come"
+        },
+        {
+          "nl": "ze komt",
+          "en": "she comes"
+        },
+        {
+          "nl": "ze komen",
+          "en": "they come"
+        }
+      ]
+    },
+    {
+      "title": "Everyday verbs",
+      "body": "These verbs come up in almost every exam scene.",
+      "examples": [
+        {
+          "nl": "gaan: ik ga, hij gaat",
+          "en": "to go"
+        },
+        {
+          "nl": "komen: ik kom, hij komt",
+          "en": "to come"
+        },
+        {
+          "nl": "kopen: ik koop, hij koopt",
+          "en": "to buy"
+        },
+        {
+          "nl": "betalen: ik betaal",
+          "en": "to pay"
+        },
+        {
+          "nl": "eten: ik eet",
+          "en": "to eat"
+        },
+        {
+          "nl": "bellen: ik bel",
+          "en": "to call"
+        },
+        {
+          "nl": "wachten: ik wacht",
+          "en": "to wait"
+        }
+      ]
+    },
+    {
+      "title": "Can, must, want, may",
+      "body": "These helper verbs go with a second verb at the **end** of the sentence: *Ik wil koffie drinken.*",
+      "examples": [
+        {
+          "nl": "ik kan / u kunt",
+          "en": "I can / you can"
+        },
+        {
+          "nl": "ik moet / hij moet",
+          "en": "I must / he must"
+        },
+        {
+          "nl": "ik wil / u wilt",
+          "en": "I want / you want"
+        },
+        {
+          "nl": "ik mag / hij mag",
+          "en": "I may / he may"
+        },
+        {
+          "nl": "U moet hier betalen.",
+          "en": "You must pay here."
+        },
+        {
+          "nl": "Mag ik binnenkomen?",
+          "en": "May I come in?"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which form?",
+      "prompt": "Tap the right form.",
+      "items": [
+        {
+          "show": "ik ___ (werken)",
+          "options": [
+            "werk",
+            "werkt"
+          ],
+          "answer": "werk",
+          "explain": ""
+        },
+        {
+          "show": "hij ___ (werken)",
+          "options": [
+            "werkt",
+            "werken"
+          ],
+          "answer": "werkt",
+          "explain": ""
+        },
+        {
+          "show": "wij ___ (wonen)",
+          "options": [
+            "wonen",
+            "woont"
+          ],
+          "answer": "wonen",
+          "explain": ""
+        },
+        {
+          "show": "u ___ (kopen)",
+          "options": [
+            "koopt",
+            "koop"
+          ],
+          "answer": "koopt",
+          "explain": ""
+        },
+        {
+          "show": "ik ___ (gaan)",
+          "options": [
+            "ga",
+            "gaat"
+          ],
+          "answer": "ga",
+          "explain": ""
+        },
+        {
+          "show": "ze ___ (she, komen)",
+          "options": [
+            "komt",
+            "komen"
+          ],
+          "answer": "komt",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "ik werk"
+        },
+        {
+          "word": "hij woont"
+        },
+        {
+          "word": "wij betalen"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "text": "Ik ___ in Rotterdam.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "woon",
+          "woont",
+          "wonen"
+        ],
+        "answer": 0,
+        "explain": "ik + stem: ik woon.",
+        "en": {
+          "text": "I ___ in Rotterdam.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Mijn man ___ in een fabriek.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "werk",
+          "werkt",
+          "werken"
+        ],
+        "answer": 1,
+        "explain": "hij + stem + t: werkt.",
+        "en": {
+          "text": "My husband ___ in a factory.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Wij ___ elke dag Nederlands.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "leer",
+          "leert",
+          "leren"
+        ],
+        "answer": 2,
+        "explain": "wij + full verb: leren.",
+        "en": {
+          "text": "We ___ Dutch every day.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "U ___ hier betalen.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "moet",
+          "moeten",
+          "moest"
+        ],
+        "answer": 0,
+        "explain": "u moet.",
+        "en": {
+          "text": "You ___ pay here.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "___ ik hier parkeren?",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "Mag",
+          "Magt",
+          "Mogen"
+        ],
+        "answer": 0,
+        "explain": "ik mag. Mag ik…? = May I…?",
+        "en": {
+          "text": "___ I park here?",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "De kinderen ___ om acht uur naar school.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "gaat",
+          "gaan",
+          "ga"
+        ],
+        "answer": 1,
+        "explain": "they: gaan.",
+        "en": {
+          "text": "The children ___ to school at eight o'clock.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik wil een kaartje ___.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "kopen",
+          "koop",
+          "koopt"
+        ],
+        "answer": 0,
+        "explain": "With wil, the second verb goes to the end, full form: kopen.",
+        "en": {
+          "text": "I want to ___ a ticket.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "scene": "Ik kan vandaag niet komen. Ik moet werken.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Waarom komt de man niet?",
+        "options": [
+          "Hij moet werken.",
+          "Hij is ziek.",
+          "Hij heeft geen auto."
+        ],
+        "answer": 0,
+        "explain": "\"Ik moet werken\": I have to work.",
+        "en": {
+          "text": "I can't come today. I have to work.",
+          "q": "Why isn't the man coming?"
+        }
+      },
+      {
+        "scene": "Kunt u mij helpen? Ik zoek een jas.",
+        "voice": "f",
+        "who": "A woman in a shop",
+        "question": "Wat wil de vrouw?",
+        "options": [
+          "een jas kopen",
+          "een jas ruilen",
+          "betalen"
+        ],
+        "answer": 0,
+        "explain": "\"Ik zoek een jas\": she is looking for a coat.",
+        "en": {
+          "text": "Can you help me? I'm looking for a coat.",
+          "q": "What does the woman want?"
+        }
+      },
+      {
+        "scene": "Wil je koffie of thee?",
+        "voice": "m",
+        "who": "A colleague",
+        "question": "Wat vraagt de man?",
+        "options": [
+          "wat je wilt drinken",
+          "hoe laat het is",
+          "waar je woont"
+        ],
+        "answer": 0,
+        "explain": "He offers coffee or tea.",
+        "en": {
+          "text": "Would you like coffee or tea?",
+          "q": "What is the man asking?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "in",
+      "en": "in"
+    },
+    {
+      "nl": "welk",
+      "en": "which"
+    },
+    {
+      "nl": "woord",
+      "en": "word"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "mijn",
+      "en": "my"
+    },
+    {
+      "nl": "man",
+      "en": "man"
+    },
+    {
+      "nl": "een",
+      "en": "a, one"
+    },
+    {
+      "nl": "fabriek",
+      "en": "factory"
+    },
+    {
+      "nl": "elke",
+      "en": "every"
+    },
+    {
+      "nl": "dag",
+      "en": "day"
+    },
+    {
+      "nl": "nederlands",
+      "en": "Dutch (language)"
+    },
+    {
+      "nl": "leer",
+      "en": "learn (ik leer)"
+    },
+    {
+      "nl": "leert",
+      "en": "learns"
+    },
+    {
+      "nl": "leren",
+      "en": "to learn"
+    },
+    {
+      "nl": "moeten",
+      "en": "must, have to"
+    },
+    {
+      "nl": "moest",
+      "en": "had to"
+    },
+    {
+      "nl": "parkeren",
+      "en": "to park"
+    },
+    {
+      "nl": "mogen",
+      "en": "may, are allowed"
+    },
+    {
+      "nl": "de",
+      "en": "the"
+    },
+    {
+      "nl": "kinderen",
+      "en": "children"
+    },
+    {
+      "nl": "om",
+      "en": "at (om acht uur = at eight)"
+    },
+    {
+      "nl": "acht",
+      "en": "eight"
+    },
+    {
+      "nl": "uur",
+      "en": "hour, o'clock"
+    },
+    {
+      "nl": "naar",
+      "en": "to"
+    },
+    {
+      "nl": "school",
+      "en": "school"
+    },
+    {
+      "nl": "kaartje",
+      "en": "ticket"
+    },
+    {
+      "nl": "vandaag",
+      "en": "today"
+    },
+    {
+      "nl": "niet",
+      "en": "not"
+    },
+    {
+      "nl": "waarom",
+      "en": "why"
+    },
+    {
+      "nl": "is",
+      "en": "is"
+    },
+    {
+      "nl": "ziek",
+      "en": "ill, sick"
+    },
+    {
+      "nl": "heeft",
+      "en": "has"
+    },
+    {
+      "nl": "geen",
+      "en": "no, not any"
+    },
+    {
+      "nl": "auto",
+      "en": "car"
+    },
+    {
+      "nl": "mij",
+      "en": "me"
+    },
+    {
+      "nl": "helpen",
+      "en": "to help"
+    },
+    {
+      "nl": "zoek",
+      "en": "look for (ik zoek)"
+    },
+    {
+      "nl": "jas",
+      "en": "coat"
+    },
+    {
+      "nl": "wat",
+      "en": "what"
+    },
+    {
+      "nl": "vrouw",
+      "en": "woman, wife"
+    },
+    {
+      "nl": "ruilen",
+      "en": "to exchange"
+    },
+    {
+      "nl": "je",
+      "en": "you, your (informal)"
+    },
+    {
+      "nl": "koffie",
+      "en": "coffee"
+    },
+    {
+      "nl": "of",
+      "en": "or"
+    },
+    {
+      "nl": "thee",
+      "en": "tea"
+    },
+    {
+      "nl": "vraagt",
+      "en": "asks"
+    },
+    {
+      "nl": "drinken",
+      "en": "to drink"
+    },
+    {
+      "nl": "hoe",
+      "en": "how"
+    },
+    {
+      "nl": "laat",
+      "en": "late (hoe laat = what time)"
+    },
+    {
+      "nl": "het",
+      "en": "the, it"
+    },
+    {
+      "nl": "waar",
+      "en": "where; true"
+    }
+  ]
+}

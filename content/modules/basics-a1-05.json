@@ -1,0 +1,438 @@
+{
+  "id": "basics-a1-05",
+  "title": "Word order",
+  "tutorial": [
+    {
+      "title": "The verb is number 2",
+      "body": "In a normal Dutch sentence the verb is always in **second place**. If you start with a time or a place, the person moves behind the verb.",
+      "examples": [
+        {
+          "nl": "Ik werk morgen.",
+          "en": "I work tomorrow."
+        },
+        {
+          "nl": "Morgen werk ik.",
+          "en": "Tomorrow I work."
+        },
+        {
+          "nl": "Op maandag gaan we naar de markt.",
+          "en": "On Monday we go to the market."
+        }
+      ]
+    },
+    {
+      "title": "Questions: verb first",
+      "body": "A yes/no question starts with the verb. A question word goes first, then the verb. With **je** after the verb, drop the t: *Werk je?* not *Werkt je?*",
+      "examples": [
+        {
+          "nl": "Werk je morgen?",
+          "en": "Do you work tomorrow?"
+        },
+        {
+          "nl": "Komt u ook?",
+          "en": "Are you coming too?"
+        },
+        {
+          "nl": "Waar woon je?",
+          "en": "Where do you live?"
+        },
+        {
+          "nl": "Hoe laat begint de les?",
+          "en": "What time does the lesson start?"
+        }
+      ]
+    },
+    {
+      "title": "Second verb at the end",
+      "body": "With *kan, moet, wil, mag, ga*, the second verb goes to the **very end**. Memory trick: the main action waits at the back of the queue.",
+      "examples": [
+        {
+          "nl": "Ik ga morgen boodschappen doen.",
+          "en": "I'm going shopping tomorrow."
+        },
+        {
+          "nl": "U moet dit formulier invullen.",
+          "en": "You must fill in this form."
+        },
+        {
+          "nl": "Ik wil een afspraak maken.",
+          "en": "I want to make an appointment."
+        }
+      ]
+    },
+    {
+      "title": "Time, manner, place",
+      "body": "When you add extra details, the usual order is **when, how, where**: *Ik ga morgen met de bus naar Utrecht.*",
+      "examples": [
+        {
+          "nl": "Ik ga morgen met de bus naar Utrecht.",
+          "en": "I'm going to Utrecht by bus tomorrow."
+        },
+        {
+          "nl": "Hij werkt elke dag thuis.",
+          "en": "He works at home every day."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which is right?",
+      "prompt": "Tap the correct sentence.",
+      "items": [
+        {
+          "show": "Tomorrow I work.",
+          "options": [
+            "Morgen werk ik.",
+            "Morgen ik werk."
+          ],
+          "answer": "Morgen werk ik.",
+          "explain": "Verb second."
+        },
+        {
+          "show": "Do you live here?",
+          "options": [
+            "Woon je hier?",
+            "Je woont hier?"
+          ],
+          "answer": "Woon je hier?",
+          "explain": "Verb first, and drop the t."
+        },
+        {
+          "show": "I want to pay.",
+          "options": [
+            "Ik wil betalen.",
+            "Ik betalen wil."
+          ],
+          "answer": "Ik wil betalen.",
+          "explain": ""
+        },
+        {
+          "show": "Where do you work?",
+          "options": [
+            "Waar werk je?",
+            "Waar je werkt?"
+          ],
+          "answer": "Waar werk je?",
+          "explain": ""
+        },
+        {
+          "show": "On Monday we go swimming.",
+          "options": [
+            "Op maandag gaan we zwemmen.",
+            "Op maandag we gaan zwemmen."
+          ],
+          "answer": "Op maandag gaan we zwemmen.",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "Waar woon je?"
+        },
+        {
+          "word": "Morgen werk ik."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "text": "Morgen ___ ik naar de dokter.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "ga",
+          "gaat",
+          "gaan"
+        ],
+        "answer": 0,
+        "explain": "Verb second, then ik: ga ik.",
+        "en": {
+          "text": "Tomorrow ___ I to the doctor.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Waar ___ je?",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "woon",
+          "woont",
+          "wonen"
+        ],
+        "answer": 0,
+        "explain": "With je after the verb, no t: woon je.",
+        "en": {
+          "text": "Where ___ you?",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik wil een afspraak ___.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "maken",
+          "maak",
+          "maakt"
+        ],
+        "answer": 0,
+        "explain": "Second verb at the end: maken.",
+        "en": {
+          "text": "I want to ___ an appointment.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Kies de goede zin: vandaag + werken + ik + thuis",
+        "who": "Pick the correct sentence",
+        "question": "Welke zin is goed?",
+        "options": [
+          "Vandaag ik werk thuis.",
+          "Vandaag werk ik thuis.",
+          "Vandaag thuis ik werk."
+        ],
+        "answer": 1,
+        "explain": "Verb in second place: Vandaag werk ik.",
+        "en": {
+          "text": "Choose the right sentence: today + work + I + at home",
+          "q": "Which sentence is right?"
+        }
+      },
+      {
+        "text": "Kies de goede vraag: komen + u + morgen",
+        "who": "Pick the correct sentence",
+        "question": "Welke vraag is goed?",
+        "options": [
+          "Komt u morgen?",
+          "U morgen komt?",
+          "Morgen u komt?"
+        ],
+        "answer": 0,
+        "explain": "Yes/no question: verb first.",
+        "en": {
+          "text": "Choose the right question: come + you + tomorrow",
+          "q": "Which question is right?"
+        }
+      },
+      {
+        "text": "Kies de goede zin: u + moeten + hier + wachten",
+        "who": "Pick the correct sentence",
+        "question": "Welke zin is goed?",
+        "options": [
+          "U moet hier wachten.",
+          "U wachten moet hier.",
+          "U moet wachten hier."
+        ],
+        "answer": 0,
+        "explain": "The second verb goes to the end.",
+        "en": {
+          "text": "Choose the right sentence: you + must + here + wait",
+          "q": "Which sentence is right?"
+        }
+      },
+      {
+        "text": "Op zaterdag ___ wij naar de markt.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "gaan",
+          "gaat",
+          "ga"
+        ],
+        "answer": 0,
+        "explain": "Verb second, wij: gaan wij.",
+        "en": {
+          "text": "On Saturday we ___ to the market.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Hoe laat ___ de winkel open?",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "gaat",
+          "gaan",
+          "ga"
+        ],
+        "answer": 0,
+        "explain": "Question word, then verb: gaat de winkel.",
+        "en": {
+          "text": "What time ___ the shop open?",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "scene": "Morgen werk ik thuis.",
+        "voice": "f",
+        "who": "A colleague",
+        "question": "Waar werkt de vrouw morgen?",
+        "options": [
+          "thuis",
+          "op kantoor",
+          "in de winkel"
+        ],
+        "answer": 0,
+        "explain": "\"thuis\" is at home.",
+        "en": {
+          "text": "Tomorrow I'm working at home.",
+          "q": "Where is the woman working tomorrow?"
+        }
+      },
+      {
+        "scene": "U moet dit formulier invullen.",
+        "voice": "m",
+        "who": "A man at the counter",
+        "question": "Wat moet u doen?",
+        "options": [
+          "een formulier invullen",
+          "betalen",
+          "wachten"
+        ],
+        "answer": 0,
+        "explain": "\"formulier invullen\" is fill in a form.",
+        "en": {
+          "text": "You have to fill in this form.",
+          "q": "What do you have to do?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "dokter",
+      "en": "doctor"
+    },
+    {
+      "nl": "welk",
+      "en": "which"
+    },
+    {
+      "nl": "woord",
+      "en": "word"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "gaat",
+      "en": "goes"
+    },
+    {
+      "nl": "woont",
+      "en": "lives"
+    },
+    {
+      "nl": "wonen",
+      "en": "to live"
+    },
+    {
+      "nl": "maak",
+      "en": "make (ik maak)"
+    },
+    {
+      "nl": "maakt",
+      "en": "makes"
+    },
+    {
+      "nl": "kies",
+      "en": "choose"
+    },
+    {
+      "nl": "goede",
+      "en": "right, good"
+    },
+    {
+      "nl": "zin",
+      "en": "sentence"
+    },
+    {
+      "nl": "vandaag",
+      "en": "today"
+    },
+    {
+      "nl": "werken",
+      "en": "to work"
+    },
+    {
+      "nl": "welke",
+      "en": "which"
+    },
+    {
+      "nl": "is",
+      "en": "is"
+    },
+    {
+      "nl": "goed",
+      "en": "good"
+    },
+    {
+      "nl": "vraag",
+      "en": "question; ask (ik vraag)"
+    },
+    {
+      "nl": "komen",
+      "en": "to come"
+    },
+    {
+      "nl": "moeten",
+      "en": "must, have to"
+    },
+    {
+      "nl": "hier",
+      "en": "here"
+    },
+    {
+      "nl": "wachten",
+      "en": "to wait"
+    },
+    {
+      "nl": "zaterdag",
+      "en": "Saturday"
+    },
+    {
+      "nl": "wij",
+      "en": "we"
+    },
+    {
+      "nl": "winkel",
+      "en": "shop"
+    },
+    {
+      "nl": "open",
+      "en": "open"
+    },
+    {
+      "nl": "vrouw",
+      "en": "woman, wife"
+    },
+    {
+      "nl": "kantoor",
+      "en": "office"
+    },
+    {
+      "nl": "in",
+      "en": "in"
+    },
+    {
+      "nl": "wat",
+      "en": "what"
+    },
+    {
+      "nl": "betalen",
+      "en": "to pay"
+    }
+  ]
+}

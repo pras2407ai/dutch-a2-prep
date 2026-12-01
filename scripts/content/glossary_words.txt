@@ -1,0 +1,587 @@
+'s|the ('s ochtends = in the morning)
+aan|on, at, to
+aardappels|potatoes
+acht|eight
+achtenvijftig|58
+achterkant|back (side)
+achttien|eighteen
+afgelopen|over, finished
+afspraak|appointment
+afval|rubbish, waste
+alle|all
+alleen|only, alone
+alles|everything
+als|if, when, as
+alstublieft|please, here you are
+altijd|always
+amsterdam|Amsterdam (city)
+ana|Ana (name)
+andere|other
+apotheek|pharmacy
+appartement|flat, apartment
+appels|apples
+appeltaart|apple pie
+april|April
+augustus|August
+auto|car
+automaat|(ticket) machine
+avonds|in the evening ('s avonds)
+baan|job
+baby|baby
+bakker|baker
+bakkerij|bakery
+bal|ball
+begane|ground (begane grond = ground floor)
+begin|start, I start
+begint|starts
+bel|call, I call
+bellen|to call, phone
+belt|calls
+ben|am (ik ben = I am)
+bent|are (u bent = you are)
+bestellen|to order
+betaald|paid
+betaalt|pays
+betalen|to pay
+betekent|means
+bezig|busy, in progress
+bibliotheek|library
+bij|at, by, near
+binnen|inside
+blijven|to stay
+bloemen|flowers
+boete|fine (penalty)
+bonnetje|receipt
+bord|sign, board
+bos|bunch
+bossen|bunches
+brengen|to bring
+broer|brother
+brood|bread, loaf
+broodjes|bread rolls
+buik|belly, stomach
+buiten|outside
+buren|neighbours
+bus|bus
+buurman|neighbour (man)
+buurtfeest|street party
+cadeaubon|gift voucher
+centrum|town centre
+chauffeur|driver
+concert|concert
+container|wheelie bin
+controle|check-up
+daarna|after that
+dag|day
+dagen|days
+dan|then
+dat|that
+de|the
+december|December
+den|the (in Den Haag)
+dertiende|thirteenth
+deur|door
+deze|this, these
+di|Tue (dinsdag)
+dicht|closed, shut
+dichtdoen|to close
+die|that, who
+dinsdag|Tuesday
+dit|this
+dochter|daughter
+doe|do (doe dicht = close)
+doen|to do
+dokter|doctor
+donderdag|Thursday
+door|through
+doos|box
+drie|three
+drieënzeventig|73
+drukken|to press
+duurt|lasts
+e|(1e = 1st)
+een|a, one
+eerder|earlier
+eerste|first
+eind|end
+elf|eleven
+elk|every
+elke|every
+en|and
+entree|entrance fee
+er|there
+eten|to eat, food
+euro|euro
+even|just, for a moment
+examen|exam
+februari|February
+feest|party
+fiets|bike
+fietsen|bikes, to cycle
+fietsenkelder|bike cellar
+fietsenstalling|bike park
+film|film
+films|films
+fitnu|FitNu (a gym name)
+foto|photo
+ga|go (ik ga = I go)
+gaan|to go
+gaat|goes
+gang|corridor, hall
+garage|garage
+gebeurd|happened
+gebeurt|happens
+gebouw|building
+gebruik|use
+gebruiken|to use
+geen|no, not any
+geld|money
+geldig|valid
+gemeentehuis|town hall
+gesloten|closed
+gevallen|fallen
+gevonden|found
+glasbak|bottle bank
+goedenavond|good evening
+goedkoop|cheap
+goedkoopst|cheapest
+goedkoper|cheaper
+gooien|to throw
+graag|please, gladly
+gram|grams
+gras|grass
+gratis|free
+groene|green
+groente|vegetables
+groep|group, school year
+groetjes|regards, love
+groningen|Groningen (city)
+grond|ground
+groot|big
+grote|big
+haag|Hague (Den Haag)
+haar|her
+half|half (half tien = 9:30)
+hallo|hello
+halte|stop (bus stop)
+heb|have (ik heb = I have)
+hebben|to have
+heeft|has
+heel|very
+hele|whole
+helpen|to help
+het|the, it
+hier|here
+hij|he
+hoe|how
+hoeveel|how much, how many
+hoi|hi
+hond|dog
+hoofd|head
+houden|to keep, hold
+huis|house
+huisartsenpraktijk|GP practice
+huisnummer|house number
+huizen|houses
+huren|to rent
+huur|rent
+iedereen|everyone
+iets|something
+ik|I
+in|in
+india|India
+ingang|entrance
+intercity|intercity train
+is|is
+jaar|year, years old
+jansen|Jansen (surname)
+januari|January
+jas|coat
+jassen|coats
+je|you, your (informal)
+juf|teacher (primary school)
+juli|July
+juni|June
+kaartje|ticket
+kaartjes|tickets
+kaas|cheese
+kamer|room
+kan|can
+kapot|broken
+kassabon|receipt
+keer|time (één keer = once)
+kerkstraat|Church Street
+kerst|Christmas
+kerstconcert|Christmas concert
+keuken|kitchen
+kilo|kilo
+kind|child
+kinderen|children
+kip|chicken
+klaar|ready
+klant|customer
+klanten|customers
+klas|class
+klein|small
+kleine|small
+knop|button
+koffie|coffee
+koffieochtend|coffee morning
+kom|come (ik kom = I come)
+komen|to come
+komt|comes
+koopt|buys
+kost|costs
+kosten|cost
+koud|cold
+krijgt|gets
+kunt|can (u kunt = you can)
+kwart|quarter
+laat|late (hoe laat = what time)
+laatste|last
+lang|long
+laten|to let, leave
+later|later
+leiden|Leiden (city)
+les|lesson
+let|pay attention (let op = watch out)
+lezen|to read
+lid|member
+lift|lift
+ligt|lies, is (lying)
+lijn|line, lead (dog)
+linde|De Linde (a name)
+links|left
+lopen|to walk
+los|loose
+lunchen|to have lunch
+m|(m = metres)
+ma|Mon (maandag)
+maand|month
+maandag|Monday
+maar|but
+maart|March
+mag|may, is allowed
+maken|to make
+man|man
+mark|Mark (name)
+markt|market
+max|max
+mee|along, with you
+mei|May
+melk|milk
+mensen|people
+met|with
+middag|afternoon
+middags|in the afternoon ('s middags)
+mij|me
+mijn|my
+minuten|minutes
+mobiele|mobile
+moet|must, has to
+mogen|may, are allowed
+mooi|nice, beautiful
+morgen|tomorrow, morning
+museumkaart|museum pass
+na|after
+naam|name
+naar|to
+naartoe|to (waar naartoe = where to)
+naast|next to
+nacht|night
+nachts|at night ('s nachts)
+nat|wet
+nederland|the Netherlands
+neem|take (neem = take!)
+neemt|takes
+neerzet|put down
+neerzetten|to put down
+negen|nine
+negenendertig|39
+negentig|ninety
+nemen|to take
+niet|not
+niets|nothing
+nieuw|new
+nieuwe|new
+nodig|needed
+nog|still, yet
+november|November
+nu|now
+nummer|number
+ochtend|morning
+ochtends|in the morning ('s ochtends)
+of|or
+om|at (om acht uur = at eight)
+onbevoegden|unauthorised people
+onder|under
+onderhoud|maintenance
+ook|also, too
+op|on, at; finished
+opa|grandpa
+open|open
+openingstijden|opening hours
+openmaken|to open
+opgehaald|collected
+oud|old
+over|past, about, over
+overstappen|to change (trains)
+pakken|packs
+pakket|parcel
+parkeert|parks
+parkeren|to park
+pasen|Easter
+paspoort|passport
+pauze|break
+pennen|pens
+per|per, each
+persoon|person
+pijn|pain
+pinpas|bank card
+plein|square
+polen|Poland
+postkantoor|post office
+raam|window
+reis|trip, travel
+reist|travels
+rekening|bill
+reparatie|repair
+restaurant|restaurant
+retour|return (ticket)
+rij|queue, row
+rijd|ride, drive (ik rijd)
+rijst|rice
+rode|red
+rommelmarkt|flea market
+rotterdam|Rotterdam (city)
+ruilen|to exchange
+ruit|window pane
+samen|together
+sara|Sara (name)
+schilder|painter
+schoenen|shoes
+school|school
+schoolreisje|school trip
+schrijver|writer
+september|September
+shirt|shirt
+shirts|shirts
+slaapt|sleeps
+slager|butcher
+slot|lock (op slot = locked)
+spanje|Spain
+sportschool|gym
+spreekuur|surgery hours
+sprinter|Sprinter (local train)
+staan|to stand
+staat|stands, is
+stad|city
+station|station
+stil|quiet
+stilte|silence
+straat|street
+studiedag|teachers' day (no school)
+stukken|pieces
+supermarkt|supermarket
+t|(t/m = up to and including)
+tachtig|eighty
+tafel|table
+tandarts|dentist
+taxi|taxi
+te|to, too
+tegen|against
+tegenover|opposite
+telefoon|phone
+telefoonnummer|phone number
+terug|back
+thee|tea
+thuis|at home
+tien|ten
+tijd|time
+toch|right?, anyway
+toegang|entry, access
+toestemming|permission
+toiletten|toilets
+tomaten|tomatoes
+tot|until, to
+trap|stairs
+trein|train
+treinkaartje|train ticket
+tuin|garden
+twaalf|twelve
+twee|two
+tweede|second
+tweeëntwintig|22
+u|you (polite)
+uit|out, off
+uiterlijk|at the latest
+uitrit|driveway exit
+uitzetten|to switch off
+utrecht|Utrecht (city)
+uur|hour, o'clock
+uw|your (polite)
+vaak|often
+vader|father
+vakantie|holiday
+van|of, from
+vanaf|from (onwards)
+vanavond|this evening
+vandaag|today
+vandaan|from (waar vandaan = where from)
+veertien|fourteen
+verdieping|floor
+vergadering|meeting
+verjaardag|birthday
+vertrekt|leaves, departs
+vier|four
+vies|dirty
+vijf|five
+vijfde|fifth
+vijfenveertig|45
+vijfenzestig|65
+vijftig|fifty
+vis|fish
+vlak|right (vlak bij = close to)
+vlees|meat
+vliegtuig|plane
+vloer|floor
+vol|full
+volgende|next
+volwassene|adult
+volwassenen|adults
+voor|for, before, in front of
+voorkant|front
+vrij|free, off (work/school)
+vrijdag|Friday
+vroeg|early
+vrouw|woman, wife
+waar|where; true
+waarom|why
+wachten|to wait
+wachtkamer|waiting room
+wandelen|to walk
+wanneer|when
+warm|warm
+wat|what
+water|water
+we|we
+week|week
+weekkaart|weekly ticket
+weer|weather; again
+wegens|because of
+weggooien|to throw away
+welk|which
+welke|which
+welkom|welcome
+werk|work
+werken|to work
+werkt|works
+werkzaamheden|works
+wie|who
+wij|we
+wil|want (ik wil)
+wilt|want (u wilt)
+winkel|shop
+witte|white
+woensdag|Wednesday
+woensdagavond|Wednesday evening
+woensdagmiddag|Wednesday afternoon
+woensdagochtend|Wednesday morning
+woon|live (ik woon)
+woont|lives
+worden|to become
+wordt|is (being), becomes
+za|Sat (zaterdag)
+zaterdag|Saturday
+ze|she, they
+zee|sea
+zeggen|to say
+zegt|says
+zes|six
+zesendertig|36
+zesenvijftig|56
+zet|put
+zetten|to put
+zeven|seven
+zevenhonderd|700
+zeventig|seventy
+zie|see (ik zie)
+ziek|ill, sick
+ziekenhuis|hospital
+zijn|are, to be; his
+zit|sits, is (in)
+zitten|to sit, be (in)
+zo|so; soon; like this
+zoek|look for (ik zoek)
+zoekt|looks for
+zomervakantie|summer holiday
+zondag|Sunday
+zonder|without
+zoon|son
+zullen|shall (zullen we = shall we)
+zus|sister
+zwembad|swimming pool
+zwemles|swimming lesson
+zwemmen|to swim
+zwolle|Zwolle (city)
+één|one
+ahmed|Ahmed (name)
+alcohol|alcohol
+anna|Anna (name)
+antwoord|answer
+blij|happy
+broers|brothers
+broodjen|(not a Dutch word)
+collega|colleague
+delft|Delft (city)
+drink|drink (ik drink)
+drinken|to drink
+drinkt|drinks
+fabriek|factory
+heet|is called; hot
+hongerig|hungry
+hoofdpijn|headache
+huizes|(not a Dutch word)
+kantoor|office
+kinds|(not a Dutch word)
+koop|buy (ik koop)
+leer|learn (ik leer)
+leert|learns
+leren|to learn
+lisa|Lisa (name)
+maak|make (ik maak)
+maakt|makes
+maat|size
+magt|(not a Dutch word)
+maria|Maria (name)
+meer|more (geen … meer = no more …)
+mevrouw|madam, Mrs
+moest|had to
+moeten|must, have to
+nederlands|Dutch (language)
+ouders|parents
+past|fits
+peter|Peter (name)
+plaats|place
+praat|talks
+prijs|price
+probleem|problem
+reden|reason
+rook|smoke (ik rook)
+rookt|smokes
+soep|soup
+sorry|sorry
+spelen|to play
+syrië|Syria
+veel|a lot, many
+vraag|question; ask (ik vraag)
+vraagt|asks
+was|was
+weg|way, road; gone
+weten|to know
+wonen|to live
+woord|word
+zin|sentence
+zwart|black
+kies|choose
+goede|right, good

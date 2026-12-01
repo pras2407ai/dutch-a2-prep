@@ -1,0 +1,566 @@
+{
+  "id": "basics-a1-02",
+  "title": "Me, you and the family",
+  "tutorial": [
+    {
+      "title": "People words",
+      "body": "These little words say who does something. Use **u** with people you do not know, at the doctor or the gemeente. Use **je** or **jij** with friends.",
+      "examples": [
+        {
+          "nl": "ik",
+          "en": "I"
+        },
+        {
+          "nl": "je / jij",
+          "en": "you (friend)"
+        },
+        {
+          "nl": "u",
+          "en": "you (polite)"
+        },
+        {
+          "nl": "hij",
+          "en": "he"
+        },
+        {
+          "nl": "ze / zij",
+          "en": "she"
+        },
+        {
+          "nl": "we / wij",
+          "en": "we"
+        },
+        {
+          "nl": "jullie",
+          "en": "you (group)"
+        },
+        {
+          "nl": "ze / zij",
+          "en": "they"
+        }
+      ]
+    },
+    {
+      "title": "Whose is it?",
+      "body": "These words say who something belongs to. Exam questions often use **zijn** (his) and **haar** (her).",
+      "examples": [
+        {
+          "nl": "mijn",
+          "en": "my"
+        },
+        {
+          "nl": "je / jouw",
+          "en": "your (friend)"
+        },
+        {
+          "nl": "uw",
+          "en": "your (polite)"
+        },
+        {
+          "nl": "zijn",
+          "en": "his"
+        },
+        {
+          "nl": "haar",
+          "en": "her"
+        },
+        {
+          "nl": "ons / onze",
+          "en": "our"
+        },
+        {
+          "nl": "hun",
+          "en": "their"
+        }
+      ]
+    },
+    {
+      "title": "The family",
+      "body": "Listening scenes often talk about family. Memory trick: **zus** and **zoon** both start with z, like *sister* and *son* both start with s.",
+      "examples": [
+        {
+          "nl": "de man",
+          "en": "the man, husband"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "the woman, wife"
+        },
+        {
+          "nl": "de vader",
+          "en": "the father"
+        },
+        {
+          "nl": "de moeder",
+          "en": "the mother"
+        },
+        {
+          "nl": "de zoon",
+          "en": "the son"
+        },
+        {
+          "nl": "de dochter",
+          "en": "the daughter"
+        },
+        {
+          "nl": "de broer",
+          "en": "the brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "the sister"
+        },
+        {
+          "nl": "de kinderen",
+          "en": "the children"
+        }
+      ]
+    },
+    {
+      "title": "Exam tip",
+      "body": "Questions say **de man** or **de vrouw** for the speaker. *Waar werkt de vrouw van de man?* means where does the man's wife work.",
+      "examples": [
+        {
+          "nl": "de vrouw van de man",
+          "en": "the man's wife"
+        },
+        {
+          "nl": "zijn dochter",
+          "en": "his daughter"
+        },
+        {
+          "nl": "haar broer",
+          "en": "her brother"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Who is it?",
+      "prompt": "Tap the English.",
+      "items": [
+        {
+          "show": "hij",
+          "options": [
+            "he",
+            "she"
+          ],
+          "answer": "he",
+          "explain": ""
+        },
+        {
+          "show": "ze",
+          "options": [
+            "she / they",
+            "we"
+          ],
+          "answer": "she / they",
+          "explain": ""
+        },
+        {
+          "show": "u",
+          "options": [
+            "you (polite)",
+            "I"
+          ],
+          "answer": "you (polite)",
+          "explain": ""
+        },
+        {
+          "show": "haar",
+          "options": [
+            "her",
+            "his"
+          ],
+          "answer": "her",
+          "explain": ""
+        },
+        {
+          "show": "zijn",
+          "options": [
+            "his",
+            "her"
+          ],
+          "answer": "his",
+          "explain": ""
+        },
+        {
+          "show": "de zus",
+          "options": [
+            "sister",
+            "son"
+          ],
+          "answer": "sister",
+          "explain": ""
+        },
+        {
+          "show": "de broer",
+          "options": [
+            "brother",
+            "father"
+          ],
+          "answer": "brother",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "dochter"
+        },
+        {
+          "word": "broer"
+        },
+        {
+          "word": "jullie"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "scene": "Mijn zus woont in Utrecht.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wie woont in Utrecht?",
+        "options": [
+          "haar zus",
+          "haar zoon",
+          "haar broer"
+        ],
+        "answer": 0,
+        "explain": "\"zus\" is sister.",
+        "en": {
+          "text": "My sister lives in Utrecht.",
+          "q": "Who lives in Utrecht?"
+        }
+      },
+      {
+        "scene": "Mijn zoon is zeven jaar.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Over wie praat de man?",
+        "options": [
+          "zijn vader",
+          "zijn zoon",
+          "zijn vrouw"
+        ],
+        "answer": 1,
+        "explain": "\"zoon\" is son.",
+        "en": {
+          "text": "My son is seven years old.",
+          "q": "Who is the man talking about?"
+        }
+      },
+      {
+        "scene": "Mijn man werkt in een ziekenhuis.",
+        "voice": "f",
+        "who": "A woman",
+        "question": "Wie werkt in een ziekenhuis?",
+        "options": [
+          "haar man",
+          "haar vader",
+          "haar dochter"
+        ],
+        "answer": 0,
+        "explain": "\"mijn man\" is my husband.",
+        "en": {
+          "text": "My husband works in a hospital.",
+          "q": "Who works in a hospital?"
+        }
+      },
+      {
+        "scene": "Mijn dochter en mijn zoon gaan naar school.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Wie gaan naar school?",
+        "options": [
+          "zijn kinderen",
+          "zijn ouders",
+          "zijn broers"
+        ],
+        "answer": 0,
+        "explain": "Daughter and son: his children.",
+        "en": {
+          "text": "My daughter and my son go to school.",
+          "q": "Who go to school?"
+        }
+      },
+      {
+        "text": "Goedemorgen, mevrouw. Wat is ___ naam?",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "uw",
+          "jullie",
+          "hij"
+        ],
+        "answer": 0,
+        "explain": "Polite: \"uw naam\", your name.",
+        "en": {
+          "text": "Good morning, madam. What is ___ name?",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Dit is Ahmed. ___ komt uit Syrië.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "Hij",
+          "Zij",
+          "Wij"
+        ],
+        "answer": 0,
+        "explain": "Ahmed is a man: hij.",
+        "en": {
+          "text": "This is Ahmed. ___ is from Syria.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Dit is Maria. ___ werkt in een winkel.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "Hij",
+          "Ze",
+          "Ik"
+        ],
+        "answer": 1,
+        "explain": "Maria is a woman: ze (she).",
+        "en": {
+          "text": "This is Maria. ___ works in a shop.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Peter woont in Delft. ___ huis is klein.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "Zijn",
+          "Haar",
+          "Mijn"
+        ],
+        "answer": 0,
+        "explain": "Peter's house: zijn huis (his).",
+        "en": {
+          "text": "Peter lives in Delft. ___ house is small.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Anna heeft een kat. ___ kat is zwart.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "Zijn",
+          "Haar",
+          "Hun"
+        ],
+        "answer": 1,
+        "explain": "Anna's cat: haar kat (her).",
+        "en": {
+          "text": "Anna has a cat. ___ cat is black.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "scene": "Jullie zijn morgen vrij.",
+        "voice": "f",
+        "who": "A teacher",
+        "question": "Tegen wie praat de juf?",
+        "options": [
+          "tegen één kind",
+          "tegen een groep",
+          "tegen een collega"
+        ],
+        "answer": 1,
+        "explain": "\"jullie\" is you, more than one person.",
+        "en": {
+          "text": "You (all) are off tomorrow.",
+          "q": "Who is the teacher talking to?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "woont",
+      "en": "lives"
+    },
+    {
+      "nl": "in",
+      "en": "in"
+    },
+    {
+      "nl": "wie",
+      "en": "who"
+    },
+    {
+      "nl": "is",
+      "en": "is"
+    },
+    {
+      "nl": "zeven",
+      "en": "seven"
+    },
+    {
+      "nl": "jaar",
+      "en": "year, years old"
+    },
+    {
+      "nl": "over",
+      "en": "past, about, over"
+    },
+    {
+      "nl": "praat",
+      "en": "talks"
+    },
+    {
+      "nl": "werkt",
+      "en": "works"
+    },
+    {
+      "nl": "een",
+      "en": "a, one"
+    },
+    {
+      "nl": "ziekenhuis",
+      "en": "hospital"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "gaan",
+      "en": "to go"
+    },
+    {
+      "nl": "naar",
+      "en": "to"
+    },
+    {
+      "nl": "school",
+      "en": "school"
+    },
+    {
+      "nl": "ouders",
+      "en": "parents"
+    },
+    {
+      "nl": "broers",
+      "en": "brothers"
+    },
+    {
+      "nl": "goedemorgen",
+      "en": "Good morning!"
+    },
+    {
+      "nl": "mevrouw",
+      "en": "madam, Mrs"
+    },
+    {
+      "nl": "wat",
+      "en": "what"
+    },
+    {
+      "nl": "naam",
+      "en": "name"
+    },
+    {
+      "nl": "welk",
+      "en": "which"
+    },
+    {
+      "nl": "woord",
+      "en": "word"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "dit",
+      "en": "this"
+    },
+    {
+      "nl": "komt",
+      "en": "comes"
+    },
+    {
+      "nl": "uit",
+      "en": "out, off"
+    },
+    {
+      "nl": "syrië",
+      "en": "Syria"
+    },
+    {
+      "nl": "winkel",
+      "en": "shop"
+    },
+    {
+      "nl": "huis",
+      "en": "house"
+    },
+    {
+      "nl": "klein",
+      "en": "small"
+    },
+    {
+      "nl": "heeft",
+      "en": "has"
+    },
+    {
+      "nl": "kat",
+      "en": "cat"
+    },
+    {
+      "nl": "zwart",
+      "en": "black"
+    },
+    {
+      "nl": "morgen",
+      "en": "tomorrow, morning"
+    },
+    {
+      "nl": "vrij",
+      "en": "free, off (work/school)"
+    },
+    {
+      "nl": "tegen",
+      "en": "against"
+    },
+    {
+      "nl": "juf",
+      "en": "teacher (primary school)"
+    },
+    {
+      "nl": "één",
+      "en": "one"
+    },
+    {
+      "nl": "kind",
+      "en": "child"
+    },
+    {
+      "nl": "groep",
+      "en": "group, school year"
+    },
+    {
+      "nl": "collega",
+      "en": "colleague"
+    }
+  ]
+}

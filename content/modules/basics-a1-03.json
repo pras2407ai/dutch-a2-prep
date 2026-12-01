@@ -1,0 +1,442 @@
+{
+  "id": "basics-a1-03",
+  "title": "zijn and hebben",
+  "tutorial": [
+    {
+      "title": "zijn: to be",
+      "body": "**zijn** is the most used verb. It changes with the person. Learn it as a little song.",
+      "examples": [
+        {
+          "nl": "ik ben",
+          "en": "I am"
+        },
+        {
+          "nl": "je bent / u bent",
+          "en": "you are"
+        },
+        {
+          "nl": "hij is / ze is",
+          "en": "he is / she is"
+        },
+        {
+          "nl": "we zijn",
+          "en": "we are"
+        },
+        {
+          "nl": "jullie zijn",
+          "en": "you (group) are"
+        },
+        {
+          "nl": "ze zijn",
+          "en": "they are"
+        }
+      ]
+    },
+    {
+      "title": "hebben: to have",
+      "body": "**hebben** is the second most used verb. *Heb je?* and *Heeft u?* start many questions in shops.",
+      "examples": [
+        {
+          "nl": "ik heb",
+          "en": "I have"
+        },
+        {
+          "nl": "je hebt / u hebt",
+          "en": "you have"
+        },
+        {
+          "nl": "hij heeft / ze heeft",
+          "en": "he has / she has"
+        },
+        {
+          "nl": "we hebben",
+          "en": "we have"
+        },
+        {
+          "nl": "ze hebben",
+          "en": "they have"
+        },
+        {
+          "nl": "Heeft u een afspraak?",
+          "en": "Do you have an appointment?"
+        }
+      ]
+    },
+    {
+      "title": "Memory tricks",
+      "body": "**ben, bent, is**: just like English *am, are, is*. **heeft** is the odd one: think *he has* = *hij heeft*, both start with h.",
+      "examples": [
+        {
+          "nl": "Ik ben moe.",
+          "en": "I'm tired."
+        },
+        {
+          "nl": "Ik heb pijn.",
+          "en": "I'm in pain."
+        },
+        {
+          "nl": "Ik heb honger.",
+          "en": "I'm hungry."
+        },
+        {
+          "nl": "Hoe oud ben je?",
+          "en": "How old are you?"
+        }
+      ]
+    },
+    {
+      "title": "Watch out",
+      "body": "Some things are *have* in Dutch but *be* in English: **honger hebben** (to be hungry), **dorst hebben** (to be thirsty), **tijd hebben** (to have time).",
+      "examples": [
+        {
+          "nl": "Ik heb dorst.",
+          "en": "I'm thirsty."
+        },
+        {
+          "nl": "Ik heb geen tijd.",
+          "en": "I don't have time."
+        },
+        {
+          "nl": "Ze is ziek.",
+          "en": "She is ill."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "Which form?",
+      "prompt": "Tap the right form.",
+      "items": [
+        {
+          "show": "ik ___ (zijn)",
+          "options": [
+            "ben",
+            "is"
+          ],
+          "answer": "ben",
+          "explain": ""
+        },
+        {
+          "show": "hij ___ (zijn)",
+          "options": [
+            "is",
+            "bent"
+          ],
+          "answer": "is",
+          "explain": ""
+        },
+        {
+          "show": "u ___ (zijn)",
+          "options": [
+            "bent",
+            "ben"
+          ],
+          "answer": "bent",
+          "explain": ""
+        },
+        {
+          "show": "ik ___ (hebben)",
+          "options": [
+            "heb",
+            "heeft"
+          ],
+          "answer": "heb",
+          "explain": ""
+        },
+        {
+          "show": "ze ___ (hebben, she)",
+          "options": [
+            "heeft",
+            "hebben"
+          ],
+          "answer": "heeft",
+          "explain": ""
+        },
+        {
+          "show": "wij ___ (hebben)",
+          "options": [
+            "hebben",
+            "heeft"
+          ],
+          "answer": "hebben",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "ik ben"
+        },
+        {
+          "word": "hij heeft"
+        },
+        {
+          "word": "wij hebben"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "text": "Ik ___ uit India.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "ben",
+          "bent",
+          "is"
+        ],
+        "answer": 0,
+        "explain": "ik ben.",
+        "en": {
+          "text": "I ___ from India.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "___ u een afspraak?",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "Heb",
+          "Heeft",
+          "Hebben"
+        ],
+        "answer": 1,
+        "explain": "u heeft (or u hebt). Heeft u…?",
+        "en": {
+          "text": "___ you have an appointment?",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Mijn vrouw ___ ziek.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "ben",
+          "is",
+          "zijn"
+        ],
+        "answer": 1,
+        "explain": "she: is.",
+        "en": {
+          "text": "My wife ___ ill.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Wij ___ twee kinderen.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "heeft",
+          "heb",
+          "hebben"
+        ],
+        "answer": 2,
+        "explain": "wij hebben.",
+        "en": {
+          "text": "We ___ two children.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "De kinderen ___ morgen vrij.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "zijn",
+          "is",
+          "ben"
+        ],
+        "answer": 0,
+        "explain": "they: zijn.",
+        "en": {
+          "text": "The children ___ off tomorrow.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Hij ___ geen tijd.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "heb",
+          "heeft",
+          "hebben"
+        ],
+        "answer": 1,
+        "explain": "hij heeft.",
+        "en": {
+          "text": "He ___ no time.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Hoe oud ___ je?",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "ben",
+          "bent",
+          "zijn"
+        ],
+        "answer": 0,
+        "explain": "When je comes after the verb, drop the t: ben je? (but: je bent).",
+        "en": {
+          "text": "How old ___ you?",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "scene": "Ik heb pijn aan mijn hoofd.",
+        "voice": "f",
+        "who": "A woman at the doctor",
+        "question": "Wat heeft de vrouw?",
+        "options": [
+          "hoofdpijn",
+          "honger",
+          "dorst"
+        ],
+        "answer": 0,
+        "explain": "\"pijn aan mijn hoofd\" is a headache.",
+        "en": {
+          "text": "I have a pain in my head.",
+          "q": "What does the woman have?"
+        }
+      },
+      {
+        "scene": "Ik ben moe en ik heb honger.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Hoe is de man?",
+        "options": [
+          "moe en hongerig",
+          "ziek",
+          "blij"
+        ],
+        "answer": 0,
+        "explain": "\"moe\" is tired, \"honger\" is hunger.",
+        "en": {
+          "text": "I'm tired and I'm hungry.",
+          "q": "How is the man?"
+        }
+      },
+      {
+        "text": "Jullie ___ een mooi huis.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "hebben",
+          "heeft",
+          "heb"
+        ],
+        "answer": 0,
+        "explain": "jullie hebben.",
+        "en": {
+          "text": "You (all) ___ a nice house.",
+          "q": "Which word fits?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "uit",
+      "en": "out, off"
+    },
+    {
+      "nl": "india",
+      "en": "India"
+    },
+    {
+      "nl": "welk",
+      "en": "which"
+    },
+    {
+      "nl": "woord",
+      "en": "word"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "mijn",
+      "en": "my"
+    },
+    {
+      "nl": "vrouw",
+      "en": "woman, wife"
+    },
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "kinderen",
+      "en": "children"
+    },
+    {
+      "nl": "de",
+      "en": "the"
+    },
+    {
+      "nl": "morgen",
+      "en": "tomorrow, morning"
+    },
+    {
+      "nl": "vrij",
+      "en": "free, off (work/school)"
+    },
+    {
+      "nl": "aan",
+      "en": "on, at, to"
+    },
+    {
+      "nl": "hoofd",
+      "en": "head"
+    },
+    {
+      "nl": "wat",
+      "en": "what"
+    },
+    {
+      "nl": "hoofdpijn",
+      "en": "headache"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "man",
+      "en": "man"
+    },
+    {
+      "nl": "hongerig",
+      "en": "hungry"
+    },
+    {
+      "nl": "blij",
+      "en": "happy"
+    },
+    {
+      "nl": "mooi",
+      "en": "nice, beautiful"
+    },
+    {
+      "nl": "huis",
+      "en": "house"
+    }
+  ]
+}

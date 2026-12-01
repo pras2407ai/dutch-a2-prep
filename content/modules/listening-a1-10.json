@@ -152,7 +152,11 @@
           "donderdag om twee uur"
         ],
         "answer": 1,
-        "explain": "\"donderdag\" is Thursday."
+        "explain": "\"donderdag\" is Thursday.",
+        "en": {
+          "text": "Your appointment is on Thursday at ten o'clock.",
+          "q": "When is the appointment?"
+        }
       },
       {
         "scene": "Ik werk niet op woensdag.",
@@ -165,7 +169,11 @@
           "op vrijdag"
         ],
         "answer": 1,
-        "explain": "\"woensdag\" is Wednesday."
+        "explain": "\"woensdag\" is Wednesday.",
+        "en": {
+          "text": "I don't work on Wednesdays.",
+          "q": "When does the man not work?"
+        }
       },
       {
         "scene": "Mijn verjaardag is op de vijfde mei.",
@@ -178,7 +186,11 @@
           "op 15 mei"
         ],
         "answer": 1,
-        "explain": "\"de vijfde mei\" is 5 May."
+        "explain": "\"de vijfde mei\" is 5 May.",
+        "en": {
+          "text": "My birthday is on the fifth of May.",
+          "q": "When is the birthday?"
+        }
       },
       {
         "scene": "We gaan op de twintigste juli op vakantie.",
@@ -191,7 +203,11 @@
           "op 12 juli"
         ],
         "answer": 1,
-        "explain": "\"de twintigste juli\" is 20 July."
+        "explain": "\"de twintigste juli\" is 20 July.",
+        "en": {
+          "text": "We're going on holiday on the twentieth of July.",
+          "q": "When are they going on holiday?"
+        }
       },
       {
         "scene": "Het schoolreisje is op vrijdag de achtste juni.",
@@ -204,7 +220,11 @@
           "donderdag 8 juni"
         ],
         "answer": 0,
-        "explain": "\"vrijdag de achtste juni\" is Friday 8 June."
+        "explain": "\"vrijdag de achtste juni\" is Friday 8 June.",
+        "en": {
+          "text": "The school trip is on Friday the eighth of June.",
+          "q": "When is the school trip?"
+        }
       },
       {
         "scene": "De markt is elke zaterdag op het plein.",
@@ -217,7 +237,11 @@
           "elke vrijdag"
         ],
         "answer": 1,
-        "explain": "\"elke zaterdag\" is every Saturday."
+        "explain": "\"elke zaterdag\" is every Saturday.",
+        "en": {
+          "text": "The market is on the square every Saturday.",
+          "q": "When is the market?"
+        }
       },
       {
         "scene": "De schilder komt op dinsdag de derde.",
@@ -230,7 +254,11 @@
           "dinsdag de dertiende"
         ],
         "answer": 0,
-        "explain": "\"dinsdag de derde\" is Tuesday the 3rd."
+        "explain": "\"dinsdag de derde\" is Tuesday the 3rd.",
+        "en": {
+          "text": "The painter is coming on Tuesday the third.",
+          "q": "When is the painter coming?"
+        }
       },
       {
         "scene": "Op zondag zijn wij gesloten.",
@@ -243,7 +271,11 @@
           "op maandag"
         ],
         "answer": 1,
-        "explain": "\"zondag\" is Sunday."
+        "explain": "\"zondag\" is Sunday.",
+        "en": {
+          "text": "We are closed on Sundays.",
+          "q": "When is the shop closed?"
+        }
       },
       {
         "scene": "Ik begin op de eerste september met mijn nieuwe baan.",
@@ -256,7 +288,11 @@
           "op 3 september"
         ],
         "answer": 0,
-        "explain": "\"de eerste september\" is 1 September."
+        "explain": "\"de eerste september\" is 1 September.",
+        "en": {
+          "text": "I start my new job on the first of September.",
+          "q": "When does the woman start her new job?"
+        }
       },
       {
         "scene": "We hebben les op maandag en op donderdag.",
@@ -269,8 +305,86 @@
           "woensdag en donderdag"
         ],
         "answer": 1,
-        "explain": "\"maandag en donderdag\"."
+        "explain": "\"maandag en donderdag\".",
+        "en": {
+          "text": "We have lessons on Monday and Thursday.",
+          "q": "On which days do they have lessons?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "twee",
+      "en": "two"
+    },
+    {
+      "nl": "verjaardag",
+      "en": "birthday"
+    },
+    {
+      "nl": "vijfde",
+      "en": "fifth"
+    },
+    {
+      "nl": "juli",
+      "en": "July"
+    },
+    {
+      "nl": "vakantie",
+      "en": "holiday"
+    },
+    {
+      "nl": "schoolreisje",
+      "en": "school trip"
+    },
+    {
+      "nl": "plein",
+      "en": "square"
+    },
+    {
+      "nl": "schilder",
+      "en": "painter"
+    },
+    {
+      "nl": "dertiende",
+      "en": "thirteenth"
+    },
+    {
+      "nl": "gesloten",
+      "en": "closed"
+    },
+    {
+      "nl": "dicht",
+      "en": "closed, shut"
+    },
+    {
+      "nl": "begin",
+      "en": "start, I start"
+    },
+    {
+      "nl": "september",
+      "en": "September"
+    },
+    {
+      "nl": "nieuwe",
+      "en": "new"
+    },
+    {
+      "nl": "baan",
+      "en": "job"
+    },
+    {
+      "nl": "november",
+      "en": "November"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "dagen",
+      "en": "days"
+    }
+  ]
 }

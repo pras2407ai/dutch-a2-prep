@@ -172,7 +172,11 @@
           "26"
         ],
         "answer": 0,
-        "explain": "\"zes-en-dertig\" is six-and-thirty: 36."
+        "explain": "\"zes-en-dertig\" is six-and-thirty: 36.",
+        "en": {
+          "text": "You live at number thirty-six?",
+          "q": "What is the house number?"
+        }
       },
       {
         "scene": "Mijn vader is drieënzeventig jaar.",
@@ -185,7 +189,11 @@
           "83"
         ],
         "answer": 1,
-        "explain": "\"drie-en-zeventig\" is 73."
+        "explain": "\"drie-en-zeventig\" is 73.",
+        "en": {
+          "text": "My father is seventy-three.",
+          "q": "How old is the father?"
+        }
       },
       {
         "scene": "Deze jas kost vijfenveertig euro.",
@@ -198,7 +206,11 @@
           "€ 40,-"
         ],
         "answer": 0,
-        "explain": "\"vijf-en-veertig\" is 45."
+        "explain": "\"vijf-en-veertig\" is 45.",
+        "en": {
+          "text": "This coat costs forty-five euros.",
+          "q": "How much does the coat cost?"
+        }
       },
       {
         "scene": "Mijn nummer is nul zes, twaalf, vierendertig, zesenvijftig.",
@@ -211,7 +223,11 @@
           "06 12 43 56"
         ],
         "answer": 0,
-        "explain": "12, then vier-en-dertig (34), then zes-en-vijftig (56)."
+        "explain": "12, then vier-en-dertig (34), then zes-en-vijftig (56).",
+        "en": {
+          "text": "My number is zero six, twelve, thirty-four, fifty-six.",
+          "q": "What is the phone number?"
+        }
       },
       {
         "scene": "Het huis kost tachtig euro per nacht.",
@@ -224,7 +240,11 @@
           "€ 88,-"
         ],
         "answer": 1,
-        "explain": "\"tachtig\" is 80."
+        "explain": "\"tachtig\" is 80.",
+        "en": {
+          "text": "The house costs eighty euros a night.",
+          "q": "How much does the house cost per night?"
+        }
       },
       {
         "scene": "Het examen duurt vijfenzestig minuten.",
@@ -237,7 +257,11 @@
           "60 minuten"
         ],
         "answer": 1,
-        "explain": "\"vijf-en-zestig\" is 65. That is the length of the real Reading exam."
+        "explain": "\"vijf-en-zestig\" is 65. That is the length of the real Reading exam.",
+        "en": {
+          "text": "The exam lasts sixty-five minutes.",
+          "q": "How long does the exam last?"
+        }
       },
       {
         "scene": "De huur is zevenhonderd euro per maand.",
@@ -250,7 +274,11 @@
           "€ 7000,-"
         ],
         "answer": 1,
-        "explain": "\"zevenhonderd\" is 700."
+        "explain": "\"zevenhonderd\" is 700.",
+        "en": {
+          "text": "The rent is seven hundred euros a month.",
+          "q": "How much is the rent?"
+        }
       },
       {
         "scene": "De reparatie kost tweeëntwintig euro.",
@@ -263,7 +291,11 @@
           "€ 32,-"
         ],
         "answer": 1,
-        "explain": "\"twee-en-twintig\" is 22."
+        "explain": "\"twee-en-twintig\" is 22.",
+        "en": {
+          "text": "The repair costs twenty-two euros.",
+          "q": "How much does the repair cost?"
+        }
       },
       {
         "scene": "In mijn straat staan negenendertig huizen.",
@@ -276,7 +308,11 @@
           "29"
         ],
         "answer": 0,
-        "explain": "\"negen-en-dertig\" is 39."
+        "explain": "\"negen-en-dertig\" is 39.",
+        "en": {
+          "text": "There are thirty-nine houses in my street.",
+          "q": "How many houses are in the street?"
+        }
       },
       {
         "scene": "U moet bus achtenvijftig nemen.",
@@ -289,8 +325,110 @@
           "bus 48"
         ],
         "answer": 0,
-        "explain": "\"acht-en-vijftig\" is 58."
+        "explain": "\"acht-en-vijftig\" is 58.",
+        "en": {
+          "text": "You need to take bus fifty-eight.",
+          "q": "Which bus do you need to take?"
+        }
       }
     ]
-  }
+  },
+  "words": [
+    {
+      "nl": "zesendertig",
+      "en": "36"
+    },
+    {
+      "nl": "huisnummer",
+      "en": "house number"
+    },
+    {
+      "nl": "drieënzeventig",
+      "en": "73"
+    },
+    {
+      "nl": "jaar",
+      "en": "year, years old"
+    },
+    {
+      "nl": "kost",
+      "en": "costs"
+    },
+    {
+      "nl": "vijfenveertig",
+      "en": "45"
+    },
+    {
+      "nl": "euro",
+      "en": "euro"
+    },
+    {
+      "nl": "zesenvijftig",
+      "en": "56"
+    },
+    {
+      "nl": "telefoonnummer",
+      "en": "phone number"
+    },
+    {
+      "nl": "per",
+      "en": "per, each"
+    },
+    {
+      "nl": "nacht",
+      "en": "night"
+    },
+    {
+      "nl": "examen",
+      "en": "exam"
+    },
+    {
+      "nl": "duurt",
+      "en": "lasts"
+    },
+    {
+      "nl": "vijfenzestig",
+      "en": "65"
+    },
+    {
+      "nl": "minuten",
+      "en": "minutes"
+    },
+    {
+      "nl": "huur",
+      "en": "rent"
+    },
+    {
+      "nl": "zevenhonderd",
+      "en": "700"
+    },
+    {
+      "nl": "maand",
+      "en": "month"
+    },
+    {
+      "nl": "reparatie",
+      "en": "repair"
+    },
+    {
+      "nl": "tweeëntwintig",
+      "en": "22"
+    },
+    {
+      "nl": "staan",
+      "en": "to stand"
+    },
+    {
+      "nl": "negenendertig",
+      "en": "39"
+    },
+    {
+      "nl": "achtenvijftig",
+      "en": "58"
+    },
+    {
+      "nl": "nemen",
+      "en": "to take"
+    }
+  ]
 }

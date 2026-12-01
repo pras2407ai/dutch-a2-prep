@@ -16,6 +16,7 @@ export function lines(mod) {
   const add = (text, voice = 'f', slow = false) => { if (text) out.push({ text, voice, slow }); };
   for (const t of mod.tutorial || []) for (const e of t.examples || []) add(e.nl, 'f', true);
   for (const p of mod.practice || []) for (const it of p.items || []) { add(it.say, it.voice, true); add(it.word, 'f', true); }
+  for (const w of mod.words || []) add(w.nl, 'f', true);
   for (const q of mod.quiz?.pool || []) add(q.scene, q.voice);
   return out;
 }

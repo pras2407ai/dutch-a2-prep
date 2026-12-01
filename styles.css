@@ -90,3 +90,10 @@ h3.gap { margin-top: 14px; }
 .bad { color: var(--bad); font-weight: 600; }
 .plancheck { padding-left: 18px; margin: 6px 0; }
 .todo { margin: 6px 0 12px; padding-left: 22px; }
+
+/* word list before the quiz */
+.wordlist { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+.wl { display: flex; justify-content: space-between; gap: 12px; width: 100%; font: inherit; text-align: left; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--soft); color: var(--ink); cursor: pointer; }
+.wl .nl { font-weight: 600; white-space: nowrap; }
+.wl .muted { text-align: right; }
+.ans.wrong { border-color: var(--bad); color: var(--bad); }

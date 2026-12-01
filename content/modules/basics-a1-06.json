@@ -1,0 +1,496 @@
+{
+  "id": "basics-a1-06",
+  "title": "niet and geen",
+  "tutorial": [
+    {
+      "title": "Two ways to say no",
+      "body": "**geen** goes in front of a thing (a noun) that would have *een* or no article. **niet** is for everything else: verbs, adjectives, names, times.",
+      "examples": [
+        {
+          "nl": "Ik heb geen auto.",
+          "en": "I don't have a car."
+        },
+        {
+          "nl": "Er is geen water.",
+          "en": "There is no water."
+        },
+        {
+          "nl": "Ik werk niet.",
+          "en": "I don't work."
+        },
+        {
+          "nl": "Het is niet duur.",
+          "en": "It is not expensive."
+        }
+      ]
+    },
+    {
+      "title": "Memory trick",
+      "body": "**geen = niet + een**. If you could say *een* (a), say **geen** instead. *Ik heb een fiets* becomes *Ik heb geen fiets*.",
+      "examples": [
+        {
+          "nl": "een kind → geen kind",
+          "en": "a child → no child"
+        },
+        {
+          "nl": "een afspraak → geen afspraak",
+          "en": "an appointment → no appointment"
+        },
+        {
+          "nl": "Ik ben niet ziek.",
+          "en": "I'm not ill."
+        }
+      ]
+    },
+    {
+      "title": "Why it matters in the exam",
+      "body": "One small *niet* or *geen* flips the answer. Signs love them: *geen toegang*, *niet roken*. Always look for them before you answer.",
+      "examples": [
+        {
+          "nl": "Geen toegang",
+          "en": "No entry"
+        },
+        {
+          "nl": "Niet parkeren",
+          "en": "No parking"
+        },
+        {
+          "nl": "Vandaag niet open",
+          "en": "Not open today"
+        },
+        {
+          "nl": "Ja",
+          "en": "Yes"
+        },
+        {
+          "nl": "Nee",
+          "en": "No"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "listen-choose",
+      "title": "niet or geen?",
+      "prompt": "Tap the word that fits.",
+      "items": [
+        {
+          "show": "Ik heb ___ tijd.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "answer": "geen",
+          "explain": "A thing: tijd."
+        },
+        {
+          "show": "Ik kom ___.",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "answer": "niet",
+          "explain": "A verb: komen."
+        },
+        {
+          "show": "Er is ___ bus.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "answer": "geen",
+          "explain": ""
+        },
+        {
+          "show": "De winkel is ___ open.",
+          "options": [
+            "niet",
+            "geen"
+          ],
+          "answer": "niet",
+          "explain": ""
+        },
+        {
+          "show": "Hij heeft ___ kinderen.",
+          "options": [
+            "geen",
+            "niet"
+          ],
+          "answer": "geen",
+          "explain": ""
+        }
+      ]
+    },
+    {
+      "type": "speak",
+      "title": "Say it",
+      "prompt": "Tap the microphone and say the word.",
+      "items": [
+        {
+          "word": "geen"
+        },
+        {
+          "word": "niet"
+        },
+        {
+          "word": "nee"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "intro": "Pick the word that fits, or answer the short question. These are the building blocks you will meet in every exam.",
+    "pool": [
+      {
+        "text": "Ik heb ___ auto.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "geen",
+          "niet",
+          "nee"
+        ],
+        "answer": 0,
+        "explain": "A thing with een → geen.",
+        "en": {
+          "text": "I have ___ car.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Ik kan morgen ___ komen.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "geen",
+          "niet",
+          "nee"
+        ],
+        "answer": 1,
+        "explain": "With a verb: niet.",
+        "en": {
+          "text": "I can ___ come tomorrow.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Er is vandaag ___ les.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "geen",
+          "niet",
+          "nee"
+        ],
+        "answer": 0,
+        "explain": "les is a thing: geen les.",
+        "en": {
+          "text": "There is ___ lesson today.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "De soep is ___ warm.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "geen",
+          "niet",
+          "nee"
+        ],
+        "answer": 1,
+        "explain": "warm is an adjective: niet.",
+        "en": {
+          "text": "The soup is ___ hot.",
+          "q": "Which word fits?"
+        }
+      },
+      {
+        "text": "Vandaag niet open.",
+        "who": "A sign at a shop",
+        "question": "Is de winkel vandaag open?",
+        "options": [
+          "ja",
+          "nee",
+          "alleen 's middags"
+        ],
+        "answer": 1,
+        "explain": "\"niet open\" means closed.",
+        "en": {
+          "text": "Not open today.",
+          "q": "Is the shop open today?"
+        }
+      },
+      {
+        "text": "Geen toegang",
+        "who": "A sign on a gate",
+        "question": "Mag u hier naar binnen?",
+        "options": [
+          "ja",
+          "nee",
+          "alleen met een kaartje"
+        ],
+        "answer": 1,
+        "explain": "\"Geen toegang\" means no entry.",
+        "en": {
+          "text": "No entry",
+          "q": "May you go in here?"
+        }
+      },
+      {
+        "scene": "Ik heb morgen geen tijd. Kan het op vrijdag?",
+        "voice": "f",
+        "who": "A woman on the phone",
+        "question": "Wat is het probleem?",
+        "options": [
+          "Ze heeft morgen geen tijd.",
+          "Ze is ziek.",
+          "Ze heeft geen auto."
+        ],
+        "answer": 0,
+        "explain": "\"geen tijd\" is no time.",
+        "en": {
+          "text": "I don't have time tomorrow. Could it be on Friday?",
+          "q": "What is the problem?"
+        }
+      },
+      {
+        "scene": "Ik rook niet en ik drink geen alcohol.",
+        "voice": "m",
+        "who": "A man",
+        "question": "Wat is waar?",
+        "options": [
+          "De man rookt niet.",
+          "De man drinkt veel.",
+          "De man rookt elke dag."
+        ],
+        "answer": 0,
+        "explain": "\"Ik rook niet\": he does not smoke.",
+        "en": {
+          "text": "I don't smoke and I don't drink alcohol.",
+          "q": "What is true?"
+        }
+      },
+      {
+        "scene": "Nee, sorry, we hebben geen brood meer.",
+        "voice": "f",
+        "who": "A shop assistant",
+        "question": "Wat is er niet meer?",
+        "options": [
+          "brood",
+          "melk",
+          "kaas"
+        ],
+        "answer": 0,
+        "explain": "\"geen brood meer\" is no more bread.",
+        "en": {
+          "text": "No, sorry, we have no bread left.",
+          "q": "What is there no more of?"
+        }
+      },
+      {
+        "text": "Mijn zoon is ___ ziek. Hij gaat naar school.",
+        "who": "Pick the word that fits",
+        "question": "Welk woord past?",
+        "options": [
+          "geen",
+          "niet",
+          "nee"
+        ],
+        "answer": 1,
+        "explain": "ziek is an adjective: niet ziek.",
+        "en": {
+          "text": "My son is ___ ill. He is going to school.",
+          "q": "Which word fits?"
+        }
+      }
+    ]
+  },
+  "words": [
+    {
+      "nl": "welk",
+      "en": "which"
+    },
+    {
+      "nl": "woord",
+      "en": "word"
+    },
+    {
+      "nl": "past",
+      "en": "fits"
+    },
+    {
+      "nl": "kan",
+      "en": "can"
+    },
+    {
+      "nl": "morgen",
+      "en": "tomorrow, morning"
+    },
+    {
+      "nl": "komen",
+      "en": "to come"
+    },
+    {
+      "nl": "les",
+      "en": "lesson"
+    },
+    {
+      "nl": "soep",
+      "en": "soup"
+    },
+    {
+      "nl": "warm",
+      "en": "warm"
+    },
+    {
+      "nl": "alleen",
+      "en": "only, alone"
+    },
+    {
+      "nl": "'s",
+      "en": "the ('s ochtends = in the morning)"
+    },
+    {
+      "nl": "middags",
+      "en": "in the afternoon ('s middags)"
+    },
+    {
+      "nl": "mag",
+      "en": "may, is allowed"
+    },
+    {
+      "nl": "u",
+      "en": "you (polite)"
+    },
+    {
+      "nl": "hier",
+      "en": "here"
+    },
+    {
+      "nl": "naar",
+      "en": "to"
+    },
+    {
+      "nl": "binnen",
+      "en": "inside"
+    },
+    {
+      "nl": "met",
+      "en": "with"
+    },
+    {
+      "nl": "kaartje",
+      "en": "ticket"
+    },
+    {
+      "nl": "op",
+      "en": "on, at; finished"
+    },
+    {
+      "nl": "vrijdag",
+      "en": "Friday"
+    },
+    {
+      "nl": "wat",
+      "en": "what"
+    },
+    {
+      "nl": "probleem",
+      "en": "problem"
+    },
+    {
+      "nl": "ze",
+      "en": "she, they"
+    },
+    {
+      "nl": "rook",
+      "en": "smoke (ik rook)"
+    },
+    {
+      "nl": "en",
+      "en": "and"
+    },
+    {
+      "nl": "drink",
+      "en": "drink (ik drink)"
+    },
+    {
+      "nl": "alcohol",
+      "en": "alcohol"
+    },
+    {
+      "nl": "waar",
+      "en": "where; true"
+    },
+    {
+      "nl": "man",
+      "en": "man"
+    },
+    {
+      "nl": "rookt",
+      "en": "smokes"
+    },
+    {
+      "nl": "drinkt",
+      "en": "drinks"
+    },
+    {
+      "nl": "veel",
+      "en": "a lot, many"
+    },
+    {
+      "nl": "elke",
+      "en": "every"
+    },
+    {
+      "nl": "dag",
+      "en": "day"
+    },
+    {
+      "nl": "sorry",
+      "en": "sorry"
+    },
+    {
+      "nl": "we",
+      "en": "we"
+    },
+    {
+      "nl": "hebben",
+      "en": "to have"
+    },
+    {
+      "nl": "brood",
+      "en": "bread, loaf"
+    },
+    {
+      "nl": "meer",
+      "en": "more (geen … meer = no more …)"
+    },
+    {
+      "nl": "melk",
+      "en": "milk"
+    },
+    {
+      "nl": "kaas",
+      "en": "cheese"
+    },
+    {
+      "nl": "mijn",
+      "en": "my"
+    },
+    {
+      "nl": "zoon",
+      "en": "son"
+    },
+    {
+      "nl": "gaat",
+      "en": "goes"
+    },
+    {
+      "nl": "school",
+      "en": "school"
+    }
+  ]
+}

@@ -236,6 +236,10 @@ async function viewModule(id) {
     </div>`;
 
   const next = () => { i += 1; show(); };
+  const prev = () => { if (i > 0) { i -= 1; show(); } };
+  // A "Back" button next to Next on every step before the quiz.
+  const backBtn = () => (i > 0 ? '<button class="btn" id="prev">‹ Back</button>' : '');
+  const wireBack = () => on('#prev', 'click', prev);
 
   function show() {
     const step = steps[i];
@@ -253,9 +257,10 @@ async function viewModule(id) {
         <p class="muted">The quiz uses these words too. Read them through and tap any word to hear it. You don't need to learn them all today: they come back again and again.</p>
         <ul class="wordlist">${mod.words.map((w, k) => `<li><button class="wl" data-k="${k}"><span class="nl">🔊 ${esc(w.nl)}</span><span class="muted">${esc(w.en)}</span></button></li>`).join('')}</ul>
       </section>
-      <button class="btn primary" id="next">I'm ready for the quiz</button>`);
+      <div class="actions">${backBtn()}<button class="btn primary" id="next">I'm ready for the quiz</button></div>`);
     on('.wl', 'click', (e) => audio.play({ text: mod.words[+e.currentTarget.dataset.k].nl }));
     on('#next', 'click', next);
+    wireBack();
   }
 
   function showTutorial(t) {
@@ -265,17 +270,21 @@ async function viewModule(id) {
         <p>${md(t.body)}</p>
         <div class="examples">${(t.examples || []).map((e, k) => `<button class="say" data-k="${k}"><span class="nl">🔊 ${esc(e.nl)}</span><span class="muted small">${esc(e.en)}</span></button>`).join('')}</div>
       </section>
-      <button class="btn primary" id="next">Next</button>`);
+      <div class="actions">${backBtn()}<button class="btn primary" id="next">Next</button></div>`);
     on('.say', 'click', (e) => { const ex = t.examples[+e.currentTarget.dataset.k]; audio.play({ text: ex.nl, audio: ex.audio }); });
     on('#next', 'click', next);
+    wireBack();
   }
 
   function showChoose(p) {
-    let k = 0, right = 0;
+    let k = 0;
+    const got = [];
+    const orders = p.items.map((it) => shuffle(it.options)); // so the right answer isn't always first
     const one = () => {
       if (k >= p.items.length) {
-        render(`${header('Practice')}<section class="card"><h2>${esc(p.title)}</h2><p>${right} of ${p.items.length} right. ${right === p.items.length ? 'Perfect!' : 'Good practice. The quiz is next.'}</p></section><button class="btn primary" id="next">Next</button>`);
+        render(`${header('Practice')}<section class="card"><h2>${esc(p.title)}</h2><p>${got.filter(Boolean).length} of ${p.items.length} right. ${got.filter(Boolean).length === p.items.length ? 'Perfect!' : 'Good practice. The quiz is next.'}</p></section><div class="actions"><button class="btn" id="back1">‹ Back</button><button class="btn primary" id="next">Next</button></div>`);
         on('#next', 'click', next);
+        on('#back1', 'click', () => { k -= 1; one(); });
         return;
       }
       const it = p.items[k];
@@ -284,9 +293,11 @@ async function viewModule(id) {
           <h2>${esc(p.title)}</h2><p class="muted">${esc(p.prompt)} (${k + 1}/${p.items.length})</p>
           ${it.show ? `<blockquote>${md(it.show)}</blockquote>` : ''}
           ${it.say ? '<button class="btn" id="play">🔊 Play</button>' : ''}
-          <div class="${it.options.some((o) => o.length > 14) ? 'answers' : 'choices'}">${it.options.map((o) => `<button class="big opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+          <div class="${it.options.some((o) => o.length > 14) ? 'answers' : 'choices'}">${orders[k].map((o) => `<button class="big opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>
           <p id="fb" class="fb"></p>
-        </section>`);
+        </section>
+        <div class="actions">${k > 0 || i > 0 ? '<button class="btn" id="back1">‹ Back</button>' : ''}</div>`);
+      on('#back1', 'click', () => { if (k > 0) { k -= 1; one(); } else prev(); });
       if (it.say) {
         const playIt = () => audio.play({ text: it.say, voice: it.voice, audio: it.audio });
         on('#play', 'click', playIt);
@@ -294,7 +305,7 @@ async function viewModule(id) {
       }
       on('.opt', 'click', (e) => {
         const ok = e.currentTarget.dataset.o === it.answer;
-        if (ok) right += 1;
+        got[k] = ok;
         app.querySelectorAll('.opt').forEach((b) => { b.disabled = true; if (b.dataset.o === it.answer) b.classList.add('right'); });
         if (!ok) e.currentTarget.classList.add('wrong');
         document.getElementById('fb').innerHTML = `${ok ? 'Goed!' : 'Not quite.'} ${it.say ? `It was <strong>${esc(it.say)}</strong>.` : `The answer is <strong>${esc(it.answer)}</strong>.`} ${it.explain ? esc(it.explain) : ''} <button class="btn" id="go">Next</button>`;
@@ -317,7 +328,9 @@ async function viewModule(id) {
           <button class="btn primary mic" id="mic">🎤 Speak</button>
           <p id="fb" class="fb"></p>
           <button class="btn link" id="skip">Skip</button>
-        </section>`);
+        </section>
+        <div class="actions">${k > 0 || i > 0 ? '<button class="btn" id="back1">‹ Back</button>' : ''}</div>`);
+      on('#back1', 'click', () => { if (k > 0) { k -= 1; one(); } else prev(); });
       on('#hear', 'click', () => audio.play({ text: it.word, audio: it.audio }));
       on('#skip', 'click', () => { k += 1; one(); });
       on('#mic', 'click', async (e) => {
@@ -341,8 +354,9 @@ async function viewModule(id) {
     let k = 0;
     render(`${header('Quiz')}
       <section class="card"><h2>Quiz: ${QUIZ_SIZE} questions</h2><p>${esc(mod.quiz.intro)}</p><p class="muted">You need ${PASS_MARK} of ${QUIZ_SIZE} right to unlock the next module.</p></section>
-      <button class="btn primary" id="start">Start the quiz</button>`);
+      <div class="actions">${backBtn()}<button class="btn primary" id="start">Start the quiz</button></div>`);
     on('#start', 'click', () => one());
+    wireBack();
 
     function one() {
       if (k >= qs.length) return finish();

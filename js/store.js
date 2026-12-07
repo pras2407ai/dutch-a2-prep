@@ -5,7 +5,7 @@ import { SECTIONS, MODULES, PASS_MARK } from './course.js';
 const KEY = 'a2prep.v1';
 
 function blank() {
-  return { learner: null, code: '', results: {}, days: [], queue: [], plan: null, done: {} };
+  return { learner: null, code: '', results: {}, days: [], queue: [], plan: null, done: {}, reviewed: {}, missed: [] };
 }
 
 let state = load();
@@ -75,6 +75,29 @@ export function recordQuiz(moduleId, score) {
   save();
   return state.results[moduleId];
 }
+
+// Daily review: questions are named "<module id>#<pool index>".
+// Questions answered wrong are kept in `missed` so the review brings them back.
+export function noteAnswers(right = [], wrong = []) {
+  const set = new Set(state.missed);
+  right.forEach((k) => set.delete(k));
+  wrong.forEach((k) => set.add(k));
+  state.missed = [...set].slice(-200);
+  save();
+}
+
+// Modules passed before today: what the review can ask about.
+export function reviewable() {
+  const t = today();
+  return Object.entries(state.results)
+    .filter(([id, r]) => r.passed && MODULES[id] && (r.at || '').slice(0, 10) < t)
+    .map(([id, r]) => ({ id, at: r.at || '' }))
+    .sort((a, b) => b.at.localeCompare(a.at));
+}
+
+// Review is due at the start of each study day, once there is something learnt before today.
+export const reviewDue = () => !(today() in state.reviewed) && reviewable().length > 0;
+export function recordReview(score, total) { state.reviewed[today()] = { score, total }; save(); }
 
 export function takeQueue() { return [...state.queue]; }
 export function dropFromQueue(n) { state.queue.splice(0, n); save(); }

@@ -147,6 +147,7 @@ function viewHome() {
     return { sec, m };
   });
   const first = rows[0]?.m;
+  const review = store.reviewDue();
   const weekDays = s.days.filter((d) => d >= plan.weekStart()).length;
   const streak = store.streak();
   const next = [...EXAM_SECTIONS].sort((a, b) => examDate(a.id).localeCompare(examDate(b.id)))[0];
@@ -156,8 +157,8 @@ function viewHome() {
       <h1>Hoi ${esc(s.learner)}${done >= goal ? ' · done for today ✓' : ''}</h1>
       ${rows.length ? `
         <p>Today: <strong>${Math.min(done, goal)} of ${goal}</strong> module${goal > 1 ? 's' : ''} done.</p>
-        <ol class="todo">${rows.map((r) => `<li>${esc(sectionById(r.sec).name)} · ${esc(r.m.title)}</li>`).join('')}</ol>
-        <a class="btn primary" href="#/module/${first.id}">${done >= goal ? 'Do an extra one' : done ? 'Continue' : 'Start'}</a>`
+        <ol class="todo">${review ? '<li>Daily review · 5 questions from earlier lessons</li>' : ''}${rows.map((r) => `<li>${esc(sectionById(r.sec).name)} · ${esc(r.m.title)}</li>`).join('')}</ol>
+        <a class="btn primary" href="${review ? '#/review' : `#/module/${first.id}`}">${review ? 'Start with the review' : done >= goal ? 'Do an extra one' : done ? 'Continue' : 'Start'}</a>`
         : `<p>New modules are on their way. Check back soon.</p>`}
       ${mocks.length ? `<p class="muted">Mock-exam week for ${esc(mocks.join(' and '))}: try DUO's official practice exams at <a href="https://www.inburgeren.nl/examen-doen/oefenen.jsp" target="_blank" rel="noopener">inburgeren.nl</a> (on a computer, not Safari for Speaking).</p>` : ''}
       <p class="muted small">This week: ${weekDays} of ${p.days} days · Streak: ${streak} day${streak === 1 ? '' : 's'} · Next exam: ${esc(next.name)} in ${daysLeft(examDate(next.id))} days</p>
@@ -333,7 +334,7 @@ async function viewModule(id) {
   }
 
   function showQuiz() {
-    const qs = shuffle(mod.quiz.pool).slice(0, QUIZ_SIZE).map((q) => {
+    const qs = shuffle(mod.quiz.pool.map((q, idx) => ({ ...q, key: `${id}#${idx}` }))).slice(0, QUIZ_SIZE).map((q) => {
       const order = shuffle(q.options.map((_, n) => n));
       return { ...q, order, picked: null };
     });
@@ -374,6 +375,7 @@ async function viewModule(id) {
       const score = qs.filter((q) => q.picked === q.answer).length;
       const passed = score >= PASS_MARK;
       store.recordQuiz(id, score);
+      store.noteAnswers(qs.filter((q) => q.picked === q.answer).map((q) => q.key), qs.filter((q) => q.picked !== q.answer).map((q) => q.key));
       sync.flush().catch(() => {});
       const sec = sectionById(meta.section);
       const nextMod = sec.modules[meta.index + 1];
@@ -400,6 +402,87 @@ async function viewModule(id) {
   }
 
   show();
+}
+
+// ---------- daily review ----------
+// Five questions from lessons passed before today: first the ones you got wrong before,
+// then the most recent study day, then a spread of older lessons.
+const REVIEW_SIZE = 5;
+async function viewReview() {
+  const s = store.get();
+  const mods = store.reviewable();
+  if (!mods.length) { location.hash = '#/'; return; }
+  render('<p class="muted">Getting your review ready…</p>');
+  const loaded = {};
+  await Promise.all(mods.map(async (m) => { try { loaded[m.id] = await loadModule(m.id); } catch { /* offline and not cached */ } }));
+  const all = Object.entries(loaded).flatMap(([id, mod]) => mod.quiz.pool.map((q, idx) => ({ ...q, key: `${id}#${idx}`, mid: id })));
+  if (!all.length) { store.recordReview(0, 0); location.hash = '#/'; return; }
+  const byKey = Object.fromEntries(all.map((q) => [q.key, q]));
+  const lastDay = mods[0].at.slice(0, 10);
+  const recent = new Set(mods.filter((m) => m.at.slice(0, 10) === lastDay).map((m) => m.id));
+  const picked = new Set();
+  const take = (list, n) => { for (const q of shuffle(list)) { if (picked.size >= REVIEW_SIZE || n <= 0) break; if (!picked.has(q.key)) { picked.add(q.key); n -= 1; } } };
+  take(s.missed.map((k) => byKey[k]).filter(Boolean), 2);
+  take(all.filter((q) => recent.has(q.mid)), 2);
+  take(all.filter((q) => !recent.has(q.mid)), REVIEW_SIZE);
+  take(all, REVIEW_SIZE);
+  const qs = shuffle([...picked].map((k) => byKey[k])).map((q) => ({ ...q, order: shuffle(q.options.map((_, n) => n)), picked: null }));
+  audio.prefetch(qs.filter((q) => q.scene).map((q) => ({ text: q.scene, voice: q.voice }))).catch(() => {});
+  let k = 0;
+  const head = (label) => `<div class="flowhead"><a href="#/" class="back">✕</a>${bar(k, qs.length)}<span class="muted small">${esc(label)}</span></div>`;
+  render(`${head('Daily review')}
+    <section class="card"><p class="eyebrow">Daily review</p><h2>Warm up with ${qs.length} questions</h2>
+      <p>Before today's new lesson, a quick check on what you learnt before. ${s.missed.length ? 'Questions you got wrong earlier come back here until you get them right.' : ''}</p>
+      <p class="muted">This doesn't lock anything. It just helps the words stick.</p></section>
+    <button class="btn primary" id="start">Start the review</button>`);
+  on('#start', 'click', () => one());
+
+  function one() {
+    if (k >= qs.length) return finish();
+    const q = qs[k];
+    render(`${head(`Review ${k + 1} of ${qs.length}`)}
+      <section class="card">
+        <p class="muted small">From: ${esc(MODULES[q.mid].title)}${q.who ? ` · ${esc(q.who)}` : ''}</p>
+        ${q.scene ? '<button class="btn" id="play">🔊 Play again</button>' : ''}
+        ${q.text ? `<blockquote>${md(q.text)}</blockquote>` : ''}
+        <h2 class="q">${esc(q.question)}</h2>
+        <div class="answers">${q.order.map((n, pos) => `<button class="ans" data-n="${n}"><b>${'ABC'[pos] || pos + 1}</b> ${esc(q.options[n])}</button>`).join('')}</div>
+      </section>`);
+    if (q.scene) { const p = () => audio.play({ text: q.scene, voice: q.voice, audio: q.audio }); on('#play', 'click', p); p(); }
+    on('.ans', 'click', (e) => {
+      q.picked = +e.currentTarget.dataset.n;
+      const ok = q.picked === q.answer;
+      app.querySelectorAll('.ans').forEach((b) => { b.disabled = true; if (+b.dataset.n === q.answer) b.classList.add('right'); });
+      if (!ok) e.currentTarget.classList.add('wrong');
+      const fb = document.createElement('section');
+      fb.className = 'card review';
+      fb.innerHTML = `<p><strong>${ok ? 'Goed!' : 'Not quite.'}</strong> ${esc(q.explain || '')}</p>
+        ${q.en ? `<p class="small"><span class="muted">In English:</span> “${esc(q.en.text)}”<br><em>${esc(q.en.q)}</em></p>` : ''}
+        <button class="btn primary" id="go">${k + 1 < qs.length ? 'Next question' : 'See my score'}</button>`;
+      app.appendChild(fb);
+      fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      on('#go', 'click', () => { k += 1; one(); });
+    });
+  }
+
+  function finish() {
+    const right = qs.filter((q) => q.picked === q.answer);
+    const wrong = qs.filter((q) => q.picked !== q.answer);
+    store.noteAnswers(right.map((q) => q.key), wrong.map((q) => q.key));
+    store.recordReview(right.length, qs.length);
+    const st = store.get();
+    const next = plan.todaysSlots(st.plan, st.results)[0];
+    const nextMod = next && sectionById(next).modules.find((m) => !st.results[m.id]?.passed);
+    render(`
+      <section class="card center ${right.length >= PASS_MARK ? 'pass' : 'fail'}">
+        <p class="score">${right.length} / ${qs.length}</p>
+        <h2>${right.length === qs.length ? 'Perfect review!' : right.length >= PASS_MARK ? 'Good memory!' : 'Worth another look.'}</h2>
+        ${wrong.length ? `<p class="muted">The ${wrong.length === 1 ? 'one you missed comes' : `${wrong.length} you missed come`} back in a later review.</p>` : ''}
+      </section>
+      <div class="actions">
+        ${nextMod ? `<a class="btn primary" href="#/module/${nextMod.id}">Start today's lesson: ${esc(nextMod.title)}</a>` : '<a class="btn primary" href="#/">Home</a>'}
+      </div>`);
+  }
 }
 
 // ---------- board ----------
@@ -458,6 +541,7 @@ function route() {
   if (!s.plan) { location.hash = '#/setup/exams'; return; }
   if (view === 'section') return viewSection(arg);
   if (view === 'module') return viewModule(arg);
+  if (view === 'review') return viewReview();
   if (view === 'board') return viewBoard();
   if (view === 'settings') return viewSettings();
   return viewHome();

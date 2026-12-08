@@ -26,6 +26,26 @@
           "nl": "rijdt niet",
           "en": "is not running"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: spoor 5a and 5b",
+          "body": "Long platforms are split into **a** and **b** parts. *Spoor 5b* is the same platform as 5a, but the other end. Check the letter, or you may wait at the wrong end of the train.",
+          "examples": [
+            {
+              "nl": "spoor 5a",
+              "en": "platform 5, part a"
+            },
+            {
+              "nl": "spoor 5b",
+              "en": "platform 5, part b"
+            },
+            {
+              "nl": "ander spoor",
+              "en": "different platform"
+            }
+          ]
+        }
       ]
     },
     {
@@ -318,20 +338,12 @@
       "en": "full"
     },
     {
-      "nl": "minuten",
-      "en": "minutes"
-    },
-    {
       "nl": "later",
       "en": "later"
     },
     {
       "nl": "eerder",
       "en": "earlier"
-    },
-    {
-      "nl": "over",
-      "en": "past, about, over"
     },
     {
       "nl": "gesloten",
@@ -412,10 +424,6 @@
     {
       "nl": "brengen",
       "en": "to bring"
-    },
-    {
-      "nl": "paspoort",
-      "en": "passport"
     },
     {
       "nl": "doos",

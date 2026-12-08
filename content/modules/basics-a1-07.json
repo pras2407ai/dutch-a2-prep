@@ -30,6 +30,34 @@
           "nl": "het eten",
           "en": "the food"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: de/het has no full rule",
+          "body": "Most words are **de**, but many everyday words are **het** and there is no sure way to tell. Always learn the article with the word. Safe rules: words ending in **-je** are het, plurals are de, people are usually de.",
+          "examples": [
+            {
+              "nl": "het huis",
+              "en": "the house"
+            },
+            {
+              "nl": "het boek",
+              "en": "the book"
+            },
+            {
+              "nl": "het water",
+              "en": "the water"
+            },
+            {
+              "nl": "het meisje",
+              "en": "the girl"
+            },
+            {
+              "nl": "de meisjes",
+              "en": "the girls"
+            }
+          ]
+        }
       ]
     },
     {
@@ -74,6 +102,30 @@
           "nl": "de auto → auto's",
           "en": "car → cars"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: irregular plurals",
+          "body": "A few common words change more than the ending. Learn these as pairs.",
+          "examples": [
+            {
+              "nl": "het kind → de kinderen",
+              "en": "child → children"
+            },
+            {
+              "nl": "de stad → de steden",
+              "en": "city → cities"
+            },
+            {
+              "nl": "het schip → de schepen",
+              "en": "ship → ships"
+            },
+            {
+              "nl": "de dag → de dagen",
+              "en": "day → days (the a stays long)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -95,54 +147,6 @@
         {
           "nl": "dat boek",
           "en": "that book"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: de/het has no full rule",
-      "body": "Most words are **de**, but many everyday words are **het** and there is no sure way to tell. Always learn the article with the word. Safe rules: words ending in **-je** are het, plurals are de, people are usually de.",
-      "examples": [
-        {
-          "nl": "het huis",
-          "en": "the house"
-        },
-        {
-          "nl": "het boek",
-          "en": "the book"
-        },
-        {
-          "nl": "het water",
-          "en": "the water"
-        },
-        {
-          "nl": "het meisje",
-          "en": "the girl"
-        },
-        {
-          "nl": "de meisjes",
-          "en": "the girls"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: irregular plurals",
-      "body": "A few common words change more than the ending. Learn these as pairs.",
-      "examples": [
-        {
-          "nl": "het kind → de kinderen",
-          "en": "child → children"
-        },
-        {
-          "nl": "de stad → de steden",
-          "en": "city → cities"
-        },
-        {
-          "nl": "het schip → de schepen",
-          "en": "ship → ships"
-        },
-        {
-          "nl": "de dag → de dagen",
-          "en": "day → days (the a stays long)"
         }
       ]
     }

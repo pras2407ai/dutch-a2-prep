@@ -42,6 +42,30 @@
           "nl": "honderd",
           "en": "100"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: hundreds and thousands",
+          "body": "Above 100, the order is normal again: hundreds first. *honderdvijfentwintig* is 125. Written prices use a dot for thousands: *€ 1.250* is one thousand two hundred and fifty.",
+          "examples": [
+            {
+              "nl": "honderdvijfentwintig",
+              "en": "125"
+            },
+            {
+              "nl": "tweehonderd",
+              "en": "200"
+            },
+            {
+              "nl": "duizend",
+              "en": "1,000"
+            },
+            {
+              "nl": "€ 1.250",
+              "en": "€1,250"
+            }
+          ]
+        }
       ]
     },
     {
@@ -64,6 +88,26 @@
           "nl": "zesenzeventig",
           "en": "76"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: the dots on ë",
+          "body": "When two vowels would run together, Dutch puts dots on the second: *tweeëntwintig*, *drieënzeventig*. The dots mean: start a new sound here. *twee-en-twintig*.",
+          "examples": [
+            {
+              "nl": "tweeëntwintig",
+              "en": "22"
+            },
+            {
+              "nl": "drieëndertig",
+              "en": "33"
+            },
+            {
+              "nl": "tweeënnegentig",
+              "en": "92"
+            }
+          ]
+        }
       ]
     },
     {
@@ -81,46 +125,6 @@
         {
           "nl": "vierendertig",
           "en": "34"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: the dots on ë",
-      "body": "When two vowels would run together, Dutch puts dots on the second: *tweeëntwintig*, *drieënzeventig*. The dots mean: start a new sound here. *twee-en-twintig*.",
-      "examples": [
-        {
-          "nl": "tweeëntwintig",
-          "en": "22"
-        },
-        {
-          "nl": "drieëndertig",
-          "en": "33"
-        },
-        {
-          "nl": "tweeënnegentig",
-          "en": "92"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: hundreds and thousands",
-      "body": "Above 100, the order is normal again: hundreds first. *honderdvijfentwintig* is 125. Written prices use a dot for thousands: *€ 1.250* is one thousand two hundred and fifty.",
-      "examples": [
-        {
-          "nl": "honderdvijfentwintig",
-          "en": "125"
-        },
-        {
-          "nl": "tweehonderd",
-          "en": "200"
-        },
-        {
-          "nl": "duizend",
-          "en": "1,000"
-        },
-        {
-          "nl": "€ 1.250",
-          "en": "€1,250"
         }
       ]
     }
@@ -429,10 +433,6 @@
     {
       "nl": "vijfenzestig",
       "en": "65"
-    },
-    {
-      "nl": "minuten",
-      "en": "minutes"
     },
     {
       "nl": "huur",

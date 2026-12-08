@@ -70,31 +70,33 @@
           "nl": "de achtste april",
           "en": "8 April"
         }
-      ]
-    },
-    {
-      "title": "Watch out: eerste, derde, achtste",
-      "body": "Most ordinals add **-de** (tweede, vierde) and from 20 add **-ste** (twintigste). But these change shape: **eerste** (1st), **derde** (3rd), **achtste** (8th). And *de 1e* is the written short form of *de eerste*.",
-      "examples": [
+      ],
+      "watch": [
         {
-          "nl": "de eerste",
-          "en": "the first"
-        },
-        {
-          "nl": "de derde",
-          "en": "the third"
-        },
-        {
-          "nl": "de achtste",
-          "en": "the eighth"
-        },
-        {
-          "nl": "de twintigste",
-          "en": "the twentieth"
-        },
-        {
-          "nl": "de 1e",
-          "en": "the 1st"
+          "title": "Watch out: eerste, derde, achtste",
+          "body": "Most ordinals add **-de** (tweede, vierde) and from 20 add **-ste** (twintigste). But these change shape: **eerste** (1st), **derde** (3rd), **achtste** (8th). And *de 1e* is the written short form of *de eerste*.",
+          "examples": [
+            {
+              "nl": "de eerste",
+              "en": "the first"
+            },
+            {
+              "nl": "de derde",
+              "en": "the third"
+            },
+            {
+              "nl": "de achtste",
+              "en": "the eighth"
+            },
+            {
+              "nl": "de twintigste",
+              "en": "the twentieth"
+            },
+            {
+              "nl": "de 1e",
+              "en": "the 1st"
+            }
+          ]
         }
       ]
     }

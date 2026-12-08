@@ -54,6 +54,22 @@
           "nl": "twaalf",
           "en": "twelve"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: een or één",
+          "body": "**een** (said \"un\") means *a*. **één** (said \"ayn\") means *one*. On paper the accents show the number; in speech, listen for the long sound.",
+          "examples": [
+            {
+              "nl": "een kopje koffie",
+              "en": "a cup of coffee"
+            },
+            {
+              "nl": "één kopje koffie",
+              "en": "one cup of coffee"
+            }
+          ]
+        }
       ]
     },
     {
@@ -84,6 +100,34 @@
           "nl": "negentien",
           "en": "19"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: -tien or -tig",
+          "body": "Listen to the **end** of the number. *-tien* has a long ie and stress at the end: veer**tien** (14). *-tig* is short and the stress is at the start: **veer**tig (40). Also: **acht** (8), **tachtig** (80) starts with a t.",
+          "examples": [
+            {
+              "nl": "veertien",
+              "en": "14"
+            },
+            {
+              "nl": "veertig",
+              "en": "40"
+            },
+            {
+              "nl": "vijftien",
+              "en": "15"
+            },
+            {
+              "nl": "vijftig",
+              "en": "50"
+            },
+            {
+              "nl": "tachtig",
+              "en": "80"
+            }
+          ]
+        }
       ]
     },
     {
@@ -102,45 +146,25 @@
           "nl": "negen euro negentig",
           "en": "€9.90"
         }
-      ]
-    },
-    {
-      "title": "Watch out: -tien or -tig",
-      "body": "Listen to the **end** of the number. *-tien* has a long ie and stress at the end: veer**tien** (14). *-tig* is short and the stress is at the start: **veer**tig (40). Also: **acht** (8), **tachtig** (80) starts with a t.",
-      "examples": [
+      ],
+      "watch": [
         {
-          "nl": "veertien",
-          "en": "14"
-        },
-        {
-          "nl": "veertig",
-          "en": "40"
-        },
-        {
-          "nl": "vijftien",
-          "en": "15"
-        },
-        {
-          "nl": "vijftig",
-          "en": "50"
-        },
-        {
-          "nl": "tachtig",
-          "en": "80"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: een or één",
-      "body": "**een** (said \"un\") means *a*. **één** (said \"ayn\") means *one*. On paper the accents show the number; in speech, listen for the long sound.",
-      "examples": [
-        {
-          "nl": "een kopje koffie",
-          "en": "a cup of coffee"
-        },
-        {
-          "nl": "één kopje koffie",
-          "en": "one cup of coffee"
+          "title": "Watch out: euro then cents",
+          "body": "The number after **euro** is the cents: *een euro vijftig* is €1.50. Cents on their own get **cent**: *vijftig cent* is €0.50. At the market: *Twee vijftig* (without euro) also means €2.50.",
+          "examples": [
+            {
+              "nl": "een euro vijftig",
+              "en": "€1.50"
+            },
+            {
+              "nl": "vijftig cent",
+              "en": "€0.50"
+            },
+            {
+              "nl": "twee vijftig",
+              "en": "€2.50"
+            }
+          ]
         }
       ]
     }

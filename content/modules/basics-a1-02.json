@@ -38,6 +38,30 @@
           "nl": "ze / zij",
           "en": "they"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: ze can be \"she\" or \"they\"",
+          "body": "The little word **ze** means *she* and also *they*. The **verb** tells you which. At the doctor: *Ze is ziek* (she is ill). About your neighbours: *Ze zijn op vakantie* (they are on holiday). One person: is, heeft, werkt. More people: zijn, hebben, werken.",
+          "examples": [
+            {
+              "nl": "Ze werkt in een winkel.",
+              "en": "She works in a shop."
+            },
+            {
+              "nl": "Ze werken in een winkel.",
+              "en": "They work in a shop."
+            },
+            {
+              "nl": "Ze heeft een kind.",
+              "en": "She has a child."
+            },
+            {
+              "nl": "Ze hebben een kind.",
+              "en": "They have a child."
+            }
+          ]
+        }
       ]
     },
     {
@@ -71,6 +95,26 @@
         {
           "nl": "hun",
           "en": "their"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: zijn means \"his\" and \"are\"",
+          "body": "**zijn** is two different words. Before a thing it means *his*: a man at the counter says *Dit is zijn paspoort* (this is his passport). After ze, we or jullie it means *are*: *Ze zijn thuis* (they are at home). The same with **je**: *Je bent laat* (you are late) but *Is dit je jas?* (is this your coat?).",
+          "examples": [
+            {
+              "nl": "Dit is zijn paspoort.",
+              "en": "This is his passport."
+            },
+            {
+              "nl": "Ze zijn thuis.",
+              "en": "They are at home."
+            },
+            {
+              "nl": "Is dit je jas?",
+              "en": "Is this your coat?"
+            }
+          ]
         }
       ]
     },
@@ -114,6 +158,26 @@
           "nl": "de kinderen",
           "en": "the children"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: man and vrouw",
+          "body": "**man** and **vrouw** also mean *husband* and *wife*. At the GP, *Mijn man is ziek* means *My husband is ill*, not just \"a man\". With **mijn, zijn, haar** before it, think husband or wife.",
+          "examples": [
+            {
+              "nl": "mijn man",
+              "en": "my husband"
+            },
+            {
+              "nl": "zijn vrouw",
+              "en": "his wife"
+            },
+            {
+              "nl": "een man",
+              "en": "a man"
+            }
+          ]
+        }
       ]
     },
     {
@@ -131,28 +195,6 @@
         {
           "nl": "haar broer",
           "en": "her brother"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: ze can be \"she\" or \"they\"",
-      "body": "The little word **ze** means *she* and also *they*. The **verb** tells you which. At the doctor: *Ze is ziek* (she is ill). About your neighbours: *Ze zijn op vakantie* (they are on holiday). One person: is, heeft, werkt. More people: zijn, hebben, werken.",
-      "examples": [
-        {
-          "nl": "Ze werkt in een winkel.",
-          "en": "She works in a shop."
-        },
-        {
-          "nl": "Ze werken in een winkel.",
-          "en": "They work in a shop."
-        },
-        {
-          "nl": "Ze heeft een kind.",
-          "en": "She has a child."
-        },
-        {
-          "nl": "Ze hebben een kind.",
-          "en": "They have a child."
         }
       ]
     }
@@ -425,10 +467,6 @@
       "en": "who"
     },
     {
-      "nl": "is",
-      "en": "is"
-    },
-    {
       "nl": "zeven",
       "en": "seven"
     },
@@ -499,10 +537,6 @@
     {
       "nl": "past",
       "en": "fits"
-    },
-    {
-      "nl": "dit",
-      "en": "this"
     },
     {
       "nl": "komt",

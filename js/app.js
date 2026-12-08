@@ -214,7 +214,7 @@ async function viewModule(id) {
 
   // Fetch all of this module's audio now, so it is on the phone for offline use.
   audio.prefetch([
-    ...mod.tutorial.flatMap((t) => (t.examples || []).map((e) => ({ text: e.nl }))),
+    ...mod.tutorial.flatMap((t) => [...(t.examples || []), ...(t.watch || []).flatMap((w) => w.examples)].map((e) => ({ text: e.nl }))),
     ...mod.practice.flatMap((p) => p.items.map((it) => ({ text: it.say || it.word, voice: it.voice }))).filter((x) => x.text),
     ...(mod.words || []).map((w) => ({ text: w.nl })),
     ...mod.quiz.pool.filter((q) => q.scene).map((q) => ({ text: q.scene, voice: q.voice })),
@@ -270,9 +270,14 @@ async function viewModule(id) {
         <h2>${esc(t.title)}</h2>
         <p>${md(t.body)}</p>
         <div class="examples">${(t.examples || []).map((e, k) => `<button class="say" data-k="${k}"><span class="nl">🔊 ${esc(e.nl)}</span><span class="muted small">${esc(e.en)}</span></button>`).join('')}</div>
+        ${(t.watch || []).map((w, wi) => `<div class="watch">
+          <p class="watch-h">⚠️ ${esc(w.title)}</p>
+          <p>${md(w.body)}</p>
+          <div class="examples">${w.examples.map((e, k) => `<button class="say" data-w="${wi}" data-k="${k}"><span class="nl">🔊 ${esc(e.nl)}</span><span class="muted small">${esc(e.en)}</span></button>`).join('')}</div>
+        </div>`).join('')}
       </section>
       <div class="actions">${backBtn()}<button class="btn primary" id="next">Next</button></div>`);
-    on('.say', 'click', (e) => { const ex = t.examples[+e.currentTarget.dataset.k]; audio.play({ text: ex.nl, audio: ex.audio }); });
+    on('.say', 'click', (e) => { const d = e.currentTarget.dataset; const ex = (d.w != null ? t.watch[+d.w].examples : t.examples)[+d.k]; audio.play({ text: ex.nl, audio: ex.audio }); });
     on('#next', 'click', next);
     wireBack();
   }
@@ -427,7 +432,7 @@ const REVIEW_SIZE = 5;
 
 // Turn a module's tutorial examples and practice items into review questions.
 function reviewItems(id, mod) {
-  const ex = mod.tutorial.flatMap((t) => t.examples || [])
+  const ex = mod.tutorial.flatMap((t) => [...(t.examples || []), ...(t.watch || []).flatMap((w) => w.examples)])
     .filter((e) => e.nl.length <= 32 && e.en.length <= 40 && e.nl.toLowerCase() !== e.en.toLowerCase() && !e.nl.includes('→') && !e.nl.includes(':'));
   const uniq = (arr, f) => { const seen = new Set(); return arr.filter((x) => { const k = f(x); if (seen.has(k)) return false; seen.add(k); return true; }); };
   const pool = uniq(ex, (e) => e.en);

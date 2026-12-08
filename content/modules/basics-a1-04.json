@@ -30,6 +30,30 @@
           "nl": "ze woont",
           "en": "she lives"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: spelling the stem",
+          "body": "The stem keeps the **sound** of the verb, so the spelling can change. A long vowel gets doubled: *maken* → *ik maak*. A **v** becomes **f** and a **z** becomes **s**: *leven* → *ik leef*, *lezen* → *ik lees*. A double consonant drops one: *bellen* → *ik bel*.",
+          "examples": [
+            {
+              "nl": "maken: ik maak",
+              "en": "to make: I make"
+            },
+            {
+              "nl": "lezen: ik lees",
+              "en": "to read: I read"
+            },
+            {
+              "nl": "leven: ik leef",
+              "en": "to live: I live"
+            },
+            {
+              "nl": "bellen: ik bel",
+              "en": "to call: I call"
+            }
+          ]
+        }
       ]
     },
     {
@@ -51,6 +75,34 @@
         {
           "nl": "ze komen",
           "en": "they come"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: stems ending in t or d",
+          "body": "If the stem already ends in **t**, do not add another: *zitten* → *hij zit*. If it ends in **d**, you still add t: *vinden* → *hij vindt*. It sounds the same; only the spelling changes. And a few common verbs are simply irregular: *gaan, staan, doen, zien, slaan*.",
+          "examples": [
+            {
+              "nl": "zitten: hij zit",
+              "en": "to sit: he sits"
+            },
+            {
+              "nl": "vinden: hij vindt",
+              "en": "to find: he finds"
+            },
+            {
+              "nl": "doen: ik doe, hij doet",
+              "en": "to do"
+            },
+            {
+              "nl": "zien: ik zie, hij ziet",
+              "en": "to see"
+            },
+            {
+              "nl": "kunnen: ik kan, u kunt",
+              "en": "can (irregular)"
+            }
+          ]
         }
       ]
     },
@@ -116,71 +168,25 @@
           "nl": "Mag ik binnenkomen?",
           "en": "May I come in?"
         }
-      ]
-    },
-    {
-      "title": "Watch out: u kunt or u kan",
-      "body": "With **u**, some verbs have two correct forms, like *heeft/hebt*. At the station you hear *U kunt hier een kaartje kopen*; a friendly shop assistant may say *U kan ook pinnen*. Both mean the same. In your own writing, use **u kunt** and **u heeft**: they are the safe, polite forms.",
-      "examples": [
+      ],
+      "watch": [
         {
-          "nl": "U kunt hier betalen.",
-          "en": "You can pay here."
-        },
-        {
-          "nl": "U kan ook pinnen.",
-          "en": "You can also pay by card."
-        },
-        {
-          "nl": "Wilt u een tas?",
-          "en": "Would you like a bag?"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: spelling the stem",
-      "body": "The stem keeps the **sound** of the verb, so the spelling can change. A long vowel gets doubled: *maken* → *ik maak*. A **v** becomes **f** and a **z** becomes **s**: *leven* → *ik leef*, *lezen* → *ik lees*. A double consonant drops one: *bellen* → *ik bel*.",
-      "examples": [
-        {
-          "nl": "maken: ik maak",
-          "en": "to make: I make"
-        },
-        {
-          "nl": "lezen: ik lees",
-          "en": "to read: I read"
-        },
-        {
-          "nl": "leven: ik leef",
-          "en": "to live: I live"
-        },
-        {
-          "nl": "bellen: ik bel",
-          "en": "to call: I call"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: stems ending in t or d",
-      "body": "If the stem already ends in **t**, do not add another: *zitten* → *hij zit*. If it ends in **d**, you still add t: *vinden* → *hij vindt*. It sounds the same; only the spelling changes. And a few common verbs are simply irregular: *gaan, staan, doen, zien, slaan*.",
-      "examples": [
-        {
-          "nl": "zitten: hij zit",
-          "en": "to sit: he sits"
-        },
-        {
-          "nl": "vinden: hij vindt",
-          "en": "to find: he finds"
-        },
-        {
-          "nl": "doen: ik doe, hij doet",
-          "en": "to do"
-        },
-        {
-          "nl": "zien: ik zie, hij ziet",
-          "en": "to see"
-        },
-        {
-          "nl": "kunnen: ik kan, u kunt",
-          "en": "can (irregular)"
+          "title": "Watch out: u kunt or u kan",
+          "body": "With **u**, some verbs have two correct forms, like *heeft/hebt*. At the station you hear *U kunt hier een kaartje kopen*; a friendly shop assistant may say *U kan ook pinnen*. Both mean the same. In your own writing, use **u kunt** and **u heeft**: they are the safe, polite forms.",
+          "examples": [
+            {
+              "nl": "U kunt hier betalen.",
+              "en": "You can pay here."
+            },
+            {
+              "nl": "U kan ook pinnen.",
+              "en": "You can also pay by card."
+            },
+            {
+              "nl": "Wilt u een tas?",
+              "en": "Would you like a bag?"
+            }
+          ]
         }
       ]
     }

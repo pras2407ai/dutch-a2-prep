@@ -33,7 +33,7 @@ def load_pairs(path):
 def taught(mod):
     words = set()
     for t in mod['tutorial']:
-        for e in t.get('examples', []):
+        for e in t.get('examples', []) + [x for w in t.get('watch', []) for x in w['examples']]:
             words.update(toks(e['nl']))
     for p in mod.get('practice', []):
         for it in p['items']:
@@ -62,14 +62,17 @@ def main():
                     gloss[w] = e['en']
 
     from exceptions import WATCH
-    for mid, cards in WATCH.items():
-        m = mods.get(mid)
-        if not m:
-            continue
-        have = {t['title'] for t in m['tutorial']}
-        for title, body, ex in cards:
-            if title not in have:
-                m['tutorial'].append({'title': title, 'body': body, 'examples': [{'nl': n, 'en': e} for n, e in ex]})
+    titles = {c[1] for cards in WATCH.values() for c in cards}
+    for mid, m in mods.items():
+        # Old versions added these as separate pages at the end: take those out.
+        m['tutorial'] = [t for t in m['tutorial'] if t['title'] not in titles]
+        for t in m['tutorial']:
+            t.pop('watch', None)
+        for page, title, body, ex in WATCH.get(mid, []):
+            t = next((t for t in m['tutorial'] if t['title'] == page), None)
+            if t is None:
+                sys.exit(f'{mid}: no tutorial page called {page!r}')
+            t.setdefault('watch', []).append({'title': title, 'body': body, 'examples': [{'nl': n, 'en': e} for n, e in ex]})
 
     core = set()
     for mid, m in mods.items():

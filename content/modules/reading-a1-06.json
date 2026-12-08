@@ -62,23 +62,25 @@
           "nl": "uiterlijk",
           "en": "at the latest"
         }
-      ]
-    },
-    {
-      "title": "Watch out: tot or t/m",
-      "body": "**tot** means *until* (not including). **t/m** (tot en met) means *up to and including*. With days, *t/m* makes it clear the last day counts. With times, *9.00 tot 17.00* means closed from 17.00.",
-      "examples": [
+      ],
+      "watch": [
         {
-          "nl": "tot 17.00 uur",
-          "en": "until 17:00"
-        },
-        {
-          "nl": "ma t/m vr",
-          "en": "Mon to Fri, Friday included"
-        },
-        {
-          "nl": "vanaf 1 mei",
-          "en": "from 1 May"
+          "title": "Watch out: tot or t/m",
+          "body": "**tot** means *until* (not including). **t/m** (tot en met) means *up to and including*. With days, *t/m* makes it clear the last day counts. With times, *9.00 tot 17.00* means closed from 17.00.",
+          "examples": [
+            {
+              "nl": "tot 17.00 uur",
+              "en": "until 17:00"
+            },
+            {
+              "nl": "ma t/m vr",
+              "en": "Mon to Fri, Friday included"
+            },
+            {
+              "nl": "vanaf 1 mei",
+              "en": "from 1 May"
+            }
+          ]
         }
       ]
     }
@@ -322,14 +324,6 @@
     {
       "nl": "vrij",
       "en": "free, off (work/school)"
-    },
-    {
-      "nl": "kwart",
-      "en": "quarter"
-    },
-    {
-      "nl": "over",
-      "en": "past, about, over"
     },
     {
       "nl": "twaalf",

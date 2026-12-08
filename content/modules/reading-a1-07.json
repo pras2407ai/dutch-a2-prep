@@ -18,6 +18,30 @@
           "nl": "dinsdag 3 maart",
           "en": "Tuesday 3 March"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: short dates and day names",
+          "body": "Short dates are **day-month**: *1-2* is 1 February. Days and months have **no capital letter** in Dutch, unless they start a sentence. Abbreviations: *jan, feb, mrt, apr, mei, jun, jul, aug, sep, okt, nov, dec*.",
+          "examples": [
+            {
+              "nl": "1-2-2027",
+              "en": "1 February 2027"
+            },
+            {
+              "nl": "mrt",
+              "en": "March"
+            },
+            {
+              "nl": "okt",
+              "en": "October"
+            },
+            {
+              "nl": "maandag 3 maart",
+              "en": "Monday 3 March"
+            }
+          ]
+        }
       ]
     },
     {
@@ -73,28 +97,6 @@
         {
           "nl": "tot en met (t/m)",
           "en": "up to and including"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: short dates and day names",
-      "body": "Short dates are **day-month**: *1-2* is 1 February. Days and months have **no capital letter** in Dutch, unless they start a sentence. Abbreviations: *jan, feb, mrt, apr, mei, jun, jul, aug, sep, okt, nov, dec*.",
-      "examples": [
-        {
-          "nl": "1-2-2027",
-          "en": "1 February 2027"
-        },
-        {
-          "nl": "mrt",
-          "en": "March"
-        },
-        {
-          "nl": "okt",
-          "en": "October"
-        },
-        {
-          "nl": "maandag 3 maart",
-          "en": "Monday 3 March"
         }
       ]
     }
@@ -374,10 +376,6 @@
     {
       "nl": "schrijver",
       "en": "writer"
-    },
-    {
-      "nl": "paspoort",
-      "en": "passport"
     },
     {
       "nl": "geldig",

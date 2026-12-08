@@ -48,6 +48,22 @@
           "nl": "retour",
           "en": "return ticket"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: two kinds of retour",
+          "body": "On a train ticket **retour** means a *return ticket* (there and back). In a shop, *ruilen of retour* means *exchange or bring back*. Look at where you read it.",
+          "examples": [
+            {
+              "nl": "een retourtje Utrecht",
+              "en": "a return ticket to Utrecht"
+            },
+            {
+              "nl": "ruilen of retour",
+              "en": "exchange or return (an item)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -433,18 +449,6 @@
       "en": "April"
     },
     {
-      "nl": "kwart",
-      "en": "quarter"
-    },
-    {
-      "nl": "drie",
-      "en": "three"
-    },
-    {
-      "nl": "over",
-      "en": "past, about, over"
-    },
-    {
       "nl": "twee",
       "en": "two"
     },
@@ -479,10 +483,6 @@
     {
       "nl": "eind",
       "en": "end"
-    },
-    {
-      "nl": "week",
-      "en": "week"
     },
     {
       "nl": "lijn",

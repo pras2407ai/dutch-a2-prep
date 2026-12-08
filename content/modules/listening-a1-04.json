@@ -30,6 +30,30 @@
           "nl": "lachen",
           "en": "to laugh"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: g in loanwords",
+          "body": "In French and English loanwords, **g** keeps its foreign sound: *garage* and *bagage* have a soft *zh*, *goal* has a hard *g*. **ch** in French words sounds like *sh*: *chef*, *douche*.",
+          "examples": [
+            {
+              "nl": "garage",
+              "en": "garage"
+            },
+            {
+              "nl": "bagage",
+              "en": "luggage"
+            },
+            {
+              "nl": "chef",
+              "en": "boss"
+            },
+            {
+              "nl": "douche",
+              "en": "shower"
+            }
+          ]
+        }
       ]
     },
     {
@@ -69,28 +93,6 @@
         {
           "nl": "graag",
           "en": "please, gladly"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: g in loanwords",
-      "body": "In French and English loanwords, **g** keeps its foreign sound: *garage* and *bagage* have a soft *zh*, *goal* has a hard *g*. **ch** in French words sounds like *sh*: *chef*, *douche*.",
-      "examples": [
-        {
-          "nl": "garage",
-          "en": "garage"
-        },
-        {
-          "nl": "bagage",
-          "en": "luggage"
-        },
-        {
-          "nl": "chef",
-          "en": "boss"
-        },
-        {
-          "nl": "douche",
-          "en": "shower"
         }
       ]
     }
@@ -383,10 +385,6 @@
     {
       "nl": "twee",
       "en": "two"
-    },
-    {
-      "nl": "drie",
-      "en": "three"
     },
     {
       "nl": "rekening",

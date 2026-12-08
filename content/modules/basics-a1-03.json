@@ -30,6 +30,44 @@
           "nl": "ze zijn",
           "en": "they are"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: questions with je",
+          "body": "When **je** or **jij** comes *after* the verb, the verb loses its **t**: *je bent* but *ben je?*, *je hebt* but *heb je?* This only happens with je/jij, never with u or hij.",
+          "examples": [
+            {
+              "nl": "Je bent moe.",
+              "en": "You are tired."
+            },
+            {
+              "nl": "Ben je moe?",
+              "en": "Are you tired?"
+            },
+            {
+              "nl": "Heb je tijd?",
+              "en": "Do you have time?"
+            },
+            {
+              "nl": "Heeft u tijd?",
+              "en": "Do you have time? (polite)"
+            }
+          ]
+        },
+        {
+          "title": "Watch out: u is or u bent",
+          "body": "With **u**, always use **bent**: *Bent u mevrouw Jansen?* You may read *u is* in old letters, but say and write **u bent**.",
+          "examples": [
+            {
+              "nl": "U bent welkom.",
+              "en": "You are welcome."
+            },
+            {
+              "nl": "Bent u klaar?",
+              "en": "Are you ready?"
+            }
+          ]
+        }
       ]
     },
     {
@@ -64,6 +102,48 @@
           "nl": "Heeft u een afspraak?",
           "en": "Do you have an appointment?"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: two uses of heeft",
+          "body": "**heeft** shows up in two situations. 1) Talking **about** someone: *Mijn vrouw heeft een afspraak* (my wife has an appointment), *Hij heeft geen tijd*. 2) Talking politely **to** someone with **u**: the doctor's assistant asks *Heeft u een afspraak?* (Do you have an appointment?). With u, both *u heeft* and *u hebt* are right; you will hear *heeft* most, especially at counters and on forms.",
+          "examples": [
+            {
+              "nl": "Mijn vrouw heeft een afspraak.",
+              "en": "My wife has an appointment."
+            },
+            {
+              "nl": "Heeft u een afspraak?",
+              "en": "Do you have an appointment?"
+            },
+            {
+              "nl": "Ja, ik heb een afspraak.",
+              "en": "Yes, I have an appointment."
+            },
+            {
+              "nl": "Heb je tijd?",
+              "en": "Do you have time? (friend)"
+            }
+          ]
+        },
+        {
+          "title": "Watch out: have, not be",
+          "body": "Some things are *have* in Dutch but *be* in English: **honger hebben** (to be hungry), **dorst hebben** (to be thirsty), **tijd hebben** (to have time).",
+          "examples": [
+            {
+              "nl": "Ik heb dorst.",
+              "en": "I'm thirsty."
+            },
+            {
+              "nl": "Ik heb honger.",
+              "en": "I'm hungry."
+            },
+            {
+              "nl": "Ik heb geen tijd.",
+              "en": "I don't have time."
+            }
+          ]
+        }
       ]
     },
     {
@@ -86,89 +166,29 @@
           "nl": "Hoe oud ben je?",
           "en": "How old are you?"
         }
-      ]
-    },
-    {
-      "title": "Watch out: have, not be",
-      "body": "Some things are *have* in Dutch but *be* in English: **honger hebben** (to be hungry), **dorst hebben** (to be thirsty), **tijd hebben** (to have time).",
-      "examples": [
+      ],
+      "watch": [
         {
-          "nl": "Ik heb dorst.",
-          "en": "I'm thirsty."
-        },
-        {
-          "nl": "Ik heb geen tijd.",
-          "en": "I don't have time."
-        },
-        {
-          "nl": "Ze is ziek.",
-          "en": "She is ill."
-        }
-      ]
-    },
-    {
-      "title": "Watch out: two uses of heeft",
-      "body": "**heeft** shows up in two situations. 1) Talking **about** someone: *Mijn vrouw heeft een afspraak* (my wife has an appointment), *Hij heeft geen tijd*. 2) Talking politely **to** someone with **u**: the doctor's assistant asks *Heeft u een afspraak?* (Do you have an appointment?). With u, both *u heeft* and *u hebt* are right; you will hear *heeft* most, especially at counters and on forms.",
-      "examples": [
-        {
-          "nl": "Mijn vrouw heeft een afspraak.",
-          "en": "My wife has an appointment."
-        },
-        {
-          "nl": "Heeft u een afspraak?",
-          "en": "Do you have an appointment?"
-        },
-        {
-          "nl": "Ja, ik heb een afspraak.",
-          "en": "Yes, I have an appointment."
-        },
-        {
-          "nl": "Heb je tijd?",
-          "en": "Do you have time? (friend)"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: how to answer",
-      "body": "The question uses **u** or **je**, but your answer uses **ik**. So the verb changes: *Heeft u een afspraak?* → *Ja, ik heb een afspraak.* *Bent u mevrouw Jansen?* → *Ja, ik ben mevrouw Jansen.* Never answer with *ik heeft* or *ik bent*.",
-      "examples": [
-        {
-          "nl": "Bent u mevrouw Jansen?",
-          "en": "Are you Mrs Jansen?"
-        },
-        {
-          "nl": "Ja, dat ben ik.",
-          "en": "Yes, that's me."
-        },
-        {
-          "nl": "Heeft u een pinpas?",
-          "en": "Do you have a bank card?"
-        },
-        {
-          "nl": "Nee, ik heb geen pinpas.",
-          "en": "No, I don't have a bank card."
-        }
-      ]
-    },
-    {
-      "title": "Watch out: questions with je",
-      "body": "When **je** or **jij** comes *after* the verb, the verb loses its **t**: *je bent* but *ben je?*, *je hebt* but *heb je?* This only happens with je/jij, never with u or hij.",
-      "examples": [
-        {
-          "nl": "Je bent moe.",
-          "en": "You are tired."
-        },
-        {
-          "nl": "Ben je moe?",
-          "en": "Are you tired?"
-        },
-        {
-          "nl": "Heb je tijd?",
-          "en": "Do you have time?"
-        },
-        {
-          "nl": "Heeft u tijd?",
-          "en": "Do you have time? (polite)"
+          "title": "Watch out: how to answer",
+          "body": "The question uses **u** or **je**, but your answer uses **ik**. So the verb changes: *Heeft u een afspraak?* → *Ja, ik heb een afspraak.* *Bent u mevrouw Jansen?* → *Ja, ik ben mevrouw Jansen.* Never answer with *ik heeft* or *ik bent*.",
+          "examples": [
+            {
+              "nl": "Bent u mevrouw Jansen?",
+              "en": "Are you Mrs Jansen?"
+            },
+            {
+              "nl": "Ja, dat ben ik.",
+              "en": "Yes, that's me."
+            },
+            {
+              "nl": "Heeft u een pinpas?",
+              "en": "Do you have a bank card?"
+            },
+            {
+              "nl": "Nee, ik heb geen pinpas.",
+              "en": "No, I don't have a bank card."
+            }
+          ]
         }
       ]
     }
@@ -439,6 +459,10 @@
     {
       "nl": "past",
       "en": "fits"
+    },
+    {
+      "nl": "ziek",
+      "en": "ill, sick"
     },
     {
       "nl": "twee",

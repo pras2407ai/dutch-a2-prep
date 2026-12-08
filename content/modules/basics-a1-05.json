@@ -18,6 +18,40 @@
           "nl": "Op maandag gaan we naar de markt.",
           "en": "On Monday we go to the market."
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: omdat, dat, als",
+          "body": "After **omdat** (because), **dat** (that), **als** (if, when) and **wanneer** inside a sentence, the verb jumps to the **end**. This is common in letters and in the exam texts.",
+          "examples": [
+            {
+              "nl": "Ik kom niet, omdat ik ziek ben.",
+              "en": "I'm not coming because I am ill."
+            },
+            {
+              "nl": "Ik denk dat hij morgen komt.",
+              "en": "I think that he's coming tomorrow."
+            },
+            {
+              "nl": "Als het regent, blijf ik thuis.",
+              "en": "If it rains, I stay at home."
+            }
+          ]
+        },
+        {
+          "title": "Watch out: en, maar, of",
+          "body": "After **en** (and), **maar** (but), **of** (or) and **want** (because), nothing changes: the normal order stays.",
+          "examples": [
+            {
+              "nl": "Ik ben moe, maar ik ga werken.",
+              "en": "I'm tired, but I'm going to work."
+            },
+            {
+              "nl": "Ik blijf thuis, want ik ben ziek.",
+              "en": "I'm staying home, because I'm ill."
+            }
+          ]
+        }
       ]
     },
     {
@@ -71,38 +105,6 @@
         {
           "nl": "Hij werkt elke dag thuis.",
           "en": "He works at home every day."
-        }
-      ]
-    },
-    {
-      "title": "Watch out: omdat, dat, als",
-      "body": "After **omdat** (because), **dat** (that), **als** (if, when) and **wanneer** inside a sentence, the verb jumps to the **end**. This is common in letters and in the exam texts.",
-      "examples": [
-        {
-          "nl": "Ik kom niet, omdat ik ziek ben.",
-          "en": "I'm not coming because I am ill."
-        },
-        {
-          "nl": "Ik denk dat hij morgen komt.",
-          "en": "I think that he's coming tomorrow."
-        },
-        {
-          "nl": "Als het regent, blijf ik thuis.",
-          "en": "If it rains, I stay at home."
-        }
-      ]
-    },
-    {
-      "title": "Watch out: en, maar, of",
-      "body": "After **en** (and), **maar** (but), **of** (or) and **want** (because), nothing changes: the normal order stays.",
-      "examples": [
-        {
-          "nl": "Ik ben moe, maar ik ga werken.",
-          "en": "I'm tired, but I'm going to work."
-        },
-        {
-          "nl": "Ik blijf thuis, want ik ben ziek.",
-          "en": "I'm staying home, because I'm ill."
         }
       ]
     }

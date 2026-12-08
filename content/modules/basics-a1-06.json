@@ -22,6 +22,30 @@
           "nl": "Het is niet duur.",
           "en": "It is not expensive."
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: geen or niet with \"the\"",
+          "body": "With **de**, **het**, **mijn**, **deze** and names, use **niet**, not geen: *Ik heb de sleutel niet.* **geen** only replaces *een* or no article at all. Also: *geen* with uncountable things like *water*, *tijd*, *geld*.",
+          "examples": [
+            {
+              "nl": "Ik heb geen sleutel.",
+              "en": "I have no key."
+            },
+            {
+              "nl": "Ik heb de sleutel niet.",
+              "en": "I don't have the key."
+            },
+            {
+              "nl": "Ik heb geen geld.",
+              "en": "I have no money."
+            },
+            {
+              "nl": "Dat is niet mijn fiets.",
+              "en": "That isn't my bike."
+            }
+          ]
+        }
       ]
     },
     {
@@ -39,6 +63,30 @@
         {
           "nl": "Ik ben niet ziek.",
           "en": "I'm not ill."
+        }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: where niet goes",
+          "body": "**niet** usually goes at the end, but **before** a place, an adjective or the second verb.",
+          "examples": [
+            {
+              "nl": "Ik werk niet.",
+              "en": "I don't work."
+            },
+            {
+              "nl": "Ik werk vandaag niet.",
+              "en": "I'm not working today."
+            },
+            {
+              "nl": "Ik ga niet naar school.",
+              "en": "I'm not going to school."
+            },
+            {
+              "nl": "Ik kan niet komen.",
+              "en": "I can't come."
+            }
+          ]
         }
       ]
     },
@@ -65,50 +113,6 @@
         {
           "nl": "Nee",
           "en": "No"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: geen or niet with \"the\"",
-      "body": "With **de**, **het**, **mijn**, **deze** and names, use **niet**, not geen: *Ik heb de sleutel niet.* **geen** only replaces *een* or no article at all. Also: *geen* with uncountable things like *water*, *tijd*, *geld*.",
-      "examples": [
-        {
-          "nl": "Ik heb geen sleutel.",
-          "en": "I have no key."
-        },
-        {
-          "nl": "Ik heb de sleutel niet.",
-          "en": "I don't have the key."
-        },
-        {
-          "nl": "Ik heb geen geld.",
-          "en": "I have no money."
-        },
-        {
-          "nl": "Dat is niet mijn fiets.",
-          "en": "That isn't my bike."
-        }
-      ]
-    },
-    {
-      "title": "Watch out: where niet goes",
-      "body": "**niet** usually goes at the end, but **before** a place, an adjective or the second verb.",
-      "examples": [
-        {
-          "nl": "Ik werk niet.",
-          "en": "I don't work."
-        },
-        {
-          "nl": "Ik werk vandaag niet.",
-          "en": "I'm not working today."
-        },
-        {
-          "nl": "Ik ga niet naar school.",
-          "en": "I'm not going to school."
-        },
-        {
-          "nl": "Ik kan niet komen.",
-          "en": "I can't come."
         }
       ]
     }

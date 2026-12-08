@@ -18,6 +18,26 @@
           "nl": "€ 0,99",
           "en": "ninety-nine cents"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: dot for thousands",
+          "body": "In Dutch the **comma** is for cents and the **dot** is for thousands, the other way round from English. *€ 1.500* is fifteen hundred euros, not one and a half.",
+          "examples": [
+            {
+              "nl": "€ 1.500",
+              "en": "€1,500"
+            },
+            {
+              "nl": "€ 1,50",
+              "en": "€1.50"
+            },
+            {
+              "nl": "€ 12.000,-",
+              "en": "€12,000"
+            }
+          ]
+        }
       ]
     },
     {
@@ -57,24 +77,6 @@
         {
           "nl": "aanbieding",
           "en": "special offer"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: dot for thousands",
-      "body": "In Dutch the **comma** is for cents and the **dot** is for thousands, the other way round from English. *€ 1.500* is fifteen hundred euros, not one and a half.",
-      "examples": [
-        {
-          "nl": "€ 1.500",
-          "en": "€1,500"
-        },
-        {
-          "nl": "€ 1,50",
-          "en": "€1.50"
-        },
-        {
-          "nl": "€ 12.000,-",
-          "en": "€12,000"
         }
       ]
     }
@@ -378,10 +380,6 @@
     {
       "nl": "huren",
       "en": "to rent"
-    },
-    {
-      "nl": "week",
-      "en": "week"
     },
     {
       "nl": "dinsdag",

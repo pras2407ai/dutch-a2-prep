@@ -78,6 +78,26 @@
           "nl": "van 9.00 tot 17.00",
           "en": "from 9:00 to 17:00"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: za and zo",
+          "body": "**za** is Saturday (*zaterdag*) and **zo** is Sunday (*zondag*). They look alike: on a bakery sign *zo gesloten* means closed on **Sunday**. Memory trick: z**a** comes first, like the a in the alphabet.",
+          "examples": [
+            {
+              "nl": "za",
+              "en": "Saturday"
+            },
+            {
+              "nl": "zo",
+              "en": "Sunday"
+            },
+            {
+              "nl": "zo gesloten",
+              "en": "closed on Sunday"
+            }
+          ]
+        }
       ]
     },
     {

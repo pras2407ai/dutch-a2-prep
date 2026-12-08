@@ -30,6 +30,34 @@
           "nl": "achter het huis",
           "en": "behind the house"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: in or op",
+          "body": "Cities and countries take **in**: *in Utrecht*. Streets, floors and some places take **op**: *op de Kerkstraat*, *op de eerste verdieping*, *op school*, *op het werk*, *op het station*.",
+          "examples": [
+            {
+              "nl": "in Utrecht",
+              "en": "in Utrecht"
+            },
+            {
+              "nl": "op de Kerkstraat",
+              "en": "on Kerkstraat"
+            },
+            {
+              "nl": "op school",
+              "en": "at school"
+            },
+            {
+              "nl": "op het werk",
+              "en": "at work"
+            },
+            {
+              "nl": "op het station",
+              "en": "at the station"
+            }
+          ]
+        }
       ]
     },
     {
@@ -60,6 +88,22 @@
           "nl": "Ik kom uit India.",
           "en": "I'm from India."
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: thuis or naar huis",
+          "body": "**thuis** means *at home*. **naar huis** means *(going) home*. You never say *naar thuis*.",
+          "examples": [
+            {
+              "nl": "Ik ben thuis.",
+              "en": "I'm at home."
+            },
+            {
+              "nl": "Ik ga naar huis.",
+              "en": "I'm going home."
+            }
+          ]
+        }
       ]
     },
     {
@@ -89,6 +133,30 @@
         {
           "nl": "na de les",
           "en": "after the lesson"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: over means \"in\" for time",
+          "body": "With time, **over** means *in* (from now), not *over*. The doctor's assistant says *De dokter komt over tien minuten*: the doctor comes in ten minutes. And **op tijd** means *on time*.",
+          "examples": [
+            {
+              "nl": "over tien minuten",
+              "en": "in ten minutes"
+            },
+            {
+              "nl": "over een week",
+              "en": "in a week"
+            },
+            {
+              "nl": "op tijd",
+              "en": "on time"
+            },
+            {
+              "nl": "kwart over drie",
+              "en": "quarter past three"
+            }
+          ]
         }
       ]
     },
@@ -128,45 +196,29 @@
           "nl": "nooit",
           "en": "never"
         }
-      ]
-    },
-    {
-      "title": "Watch out: thuis or naar huis",
-      "body": "**thuis** means *at home*. **naar huis** means *(going) home*. You never say *naar thuis*.",
-      "examples": [
+      ],
+      "watch": [
         {
-          "nl": "Ik ben thuis.",
-          "en": "I'm at home."
-        },
-        {
-          "nl": "Ik ga naar huis.",
-          "en": "I'm going home."
-        }
-      ]
-    },
-    {
-      "title": "Watch out: in or op",
-      "body": "Cities and countries take **in**: *in Utrecht*. Streets, floors and some places take **op**: *op de Kerkstraat*, *op de eerste verdieping*, *op school*, *op het werk*, *op het station*.",
-      "examples": [
-        {
-          "nl": "in Utrecht",
-          "en": "in Utrecht"
-        },
-        {
-          "nl": "op de Kerkstraat",
-          "en": "on Kerkstraat"
-        },
-        {
-          "nl": "op school",
-          "en": "at school"
-        },
-        {
-          "nl": "op het werk",
-          "en": "at work"
-        },
-        {
-          "nl": "op het station",
-          "en": "at the station"
+          "title": "Watch out: morgen is tomorrow and morning",
+          "body": "**morgen** on its own is *tomorrow*. Inside other words it is *morning*: *Goedemorgen* (good morning), *morgenochtend* (tomorrow morning). A colleague saying *Tot morgen!* means see you tomorrow.",
+          "examples": [
+            {
+              "nl": "Tot morgen!",
+              "en": "See you tomorrow!"
+            },
+            {
+              "nl": "Goedemorgen!",
+              "en": "Good morning!"
+            },
+            {
+              "nl": "morgenochtend",
+              "en": "tomorrow morning"
+            },
+            {
+              "nl": "vanochtend",
+              "en": "this morning"
+            }
+          ]
         }
       ]
     }
@@ -447,10 +499,6 @@
     {
       "nl": "dinsdag",
       "en": "Tuesday"
-    },
-    {
-      "nl": "een",
-      "en": "a, one"
     },
     {
       "nl": "afspraak",

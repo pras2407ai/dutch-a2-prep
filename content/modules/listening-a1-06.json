@@ -60,6 +60,26 @@
           "nl": "Tot morgen!",
           "en": "See you tomorrow!"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: het sounds like 't",
+          "body": "In speech **het** shrinks to *'t* or *ut*, and joins the word before it: *Hoe gaat het?* sounds like *hoe gaat ut*. *Is het open?* sounds like *iset open*. Don't wait to hear a clear \"het\".",
+          "examples": [
+            {
+              "nl": "Hoe gaat het?",
+              "en": "How are you?"
+            },
+            {
+              "nl": "Is het open?",
+              "en": "Is it open?"
+            },
+            {
+              "nl": "Het is koud.",
+              "en": "It is cold."
+            }
+          ]
+        }
       ]
     },
     {
@@ -357,18 +377,6 @@
     {
       "nl": "ziekenhuis",
       "en": "hospital"
-    },
-    {
-      "nl": "kwart",
-      "en": "quarter"
-    },
-    {
-      "nl": "over",
-      "en": "past, about, over"
-    },
-    {
-      "nl": "drie",
-      "en": "three"
     },
     {
       "nl": "tweede",

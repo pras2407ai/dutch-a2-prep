@@ -22,6 +22,30 @@
           "nl": "boom",
           "en": "tree"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: the lazy e",
+          "body": "An **e** in an unstressed syllable, especially in **-en** and **de**, is a short \"uh\" sound. At the end of many words the **n** of -en is barely said: *lopen* sounds like *lope*.",
+          "examples": [
+            {
+              "nl": "de",
+              "en": "the"
+            },
+            {
+              "nl": "lopen",
+              "en": "to walk"
+            },
+            {
+              "nl": "maken",
+              "en": "to make"
+            },
+            {
+              "nl": "een",
+              "en": "a (\"un\")"
+            }
+          ]
+        }
       ]
     },
     {
@@ -43,6 +67,34 @@
         {
           "nl": "uur",
           "en": "hour"
+        }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: one vowel can still be long",
+          "body": "A single vowel at the **end of a word** is long too: *ja*, *nu*, *zo*. So is one at the end of a syllable: *ma-ken*, *le-zen*. That's why *maan* loses an a in the plural: *ma-nen*.",
+          "examples": [
+            {
+              "nl": "ja",
+              "en": "yes"
+            },
+            {
+              "nl": "zo",
+              "en": "so"
+            },
+            {
+              "nl": "nu",
+              "en": "now"
+            },
+            {
+              "nl": "maken",
+              "en": "to make"
+            },
+            {
+              "nl": "lezen",
+              "en": "to read"
+            }
+          ]
         }
       ]
     },
@@ -105,54 +157,6 @@
         {
           "nl": "de school",
           "en": "the school"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: one vowel can still be long",
-      "body": "A single vowel at the **end of a word** is long too: *ja*, *nu*, *zo*. So is one at the end of a syllable: *ma-ken*, *le-zen*. That's why *maan* loses an a in the plural: *ma-nen*.",
-      "examples": [
-        {
-          "nl": "ja",
-          "en": "yes"
-        },
-        {
-          "nl": "zo",
-          "en": "so"
-        },
-        {
-          "nl": "nu",
-          "en": "now"
-        },
-        {
-          "nl": "maken",
-          "en": "to make"
-        },
-        {
-          "nl": "lezen",
-          "en": "to read"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: the lazy e",
-      "body": "An **e** in an unstressed syllable, especially in **-en** and **de**, is a short \"uh\" sound. At the end of many words the **n** of -en is barely said: *lopen* sounds like *lope*.",
-      "examples": [
-        {
-          "nl": "de",
-          "en": "the"
-        },
-        {
-          "nl": "lopen",
-          "en": "to walk"
-        },
-        {
-          "nl": "maken",
-          "en": "to make"
-        },
-        {
-          "nl": "een",
-          "en": "a (\"un\")"
         }
       ]
     }
@@ -462,10 +466,6 @@
   },
   "words": [
     {
-      "nl": "over",
-      "en": "past, about, over"
-    },
-    {
       "nl": "negen",
       "en": "nine"
     },
@@ -552,10 +552,6 @@
     {
       "nl": "half",
       "en": "half (half tien = 9:30)"
-    },
-    {
-      "nl": "minuten",
-      "en": "minutes"
     },
     {
       "nl": "kost",

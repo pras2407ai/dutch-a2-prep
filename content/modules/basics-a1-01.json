@@ -60,6 +60,26 @@
           "nl": "Hoe vaak?",
           "en": "How often?"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: welke or welk",
+          "body": "Use **welke** with de-words and plurals: *welke bus*, *welke dagen*. Use **welk** with het-words: *welk nummer*, *welk huis*. In the exam you only need to understand both; they mean the same: *which*.",
+          "examples": [
+            {
+              "nl": "Welke bus?",
+              "en": "Which bus?"
+            },
+            {
+              "nl": "Welke dagen?",
+              "en": "Which days?"
+            },
+            {
+              "nl": "Welk nummer?",
+              "en": "Which number?"
+            }
+          ]
+        }
       ]
     },
     {

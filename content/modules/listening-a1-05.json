@@ -48,6 +48,26 @@
           "nl": "Scheveningen",
           "en": "Scheveningen"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: schr and -sch",
+          "body": "**schr** at the start is *s + ch + r*: *schrijven*. At the **end** of a word, **sch** is just *s*: *praktisch*, *logisch* and the town *Den Bosch* end in a plain *s* sound.",
+          "examples": [
+            {
+              "nl": "schrijven",
+              "en": "to write"
+            },
+            {
+              "nl": "logisch",
+              "en": "logical"
+            },
+            {
+              "nl": "Den Bosch",
+              "en": "Den Bosch"
+            }
+          ]
+        }
       ]
     },
     {
@@ -61,24 +81,6 @@
         {
           "nl": "logisch",
           "en": "logical"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: schr and -sch",
-      "body": "**schr** at the start is *s + ch + r*: *schrijven*. At the **end** of a word, **sch** is just *s*: *praktisch*, *logisch* and the town *Den Bosch* end in a plain *s* sound.",
-      "examples": [
-        {
-          "nl": "schrijven",
-          "en": "to write"
-        },
-        {
-          "nl": "logisch",
-          "en": "logical"
-        },
-        {
-          "nl": "Den Bosch",
-          "en": "Den Bosch"
         }
       ]
     }

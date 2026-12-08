@@ -81,8 +81,6 @@ write('basics-a1-03', 'zijn and hebben', [
         [('ik heb', 'I have'), ('je hebt', 'you have (friend)'), ('u heeft / u hebt', 'you have (polite, both are right)'), ('hij heeft / ze heeft', 'he has / she has'), ('we hebben', 'we have'), ('ze hebben', 'they have'), ('Heeft u een afspraak?', 'Do you have an appointment?')]),
     tut('Memory tricks', '**ben, bent, is**: just like English *am, are, is*. **heeft** is the odd one: think *he has* = *hij heeft*, both start with h.',
         [('Ik ben moe.', 'I\'m tired.'), ('Ik heb pijn.', 'I\'m in pain.'), ('Ik heb honger.', 'I\'m hungry.'), ('Hoe oud ben je?', 'How old are you?')]),
-    tut('Watch out: have, not be', 'Some things are *have* in Dutch but *be* in English: **honger hebben** (to be hungry), **dorst hebben** (to be thirsty), **tijd hebben** (to have time).',
-        [('Ik heb dorst.', 'I\'m thirsty.'), ('Ik heb geen tijd.', 'I don\'t have time.'), ('Ze is ziek.', 'She is ill.')]),
 ], [
     choose('Which form?', 'Tap the right form.', [
         ('ik ___ (zijn)', ['ben', 'is'], 'ben', ''), ('hij ___ (zijn)', ['is', 'bent'], 'is', ''), ('u ___ (zijn)', ['bent', 'ben'], 'bent', ''),

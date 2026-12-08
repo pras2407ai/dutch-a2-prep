@@ -18,6 +18,26 @@
           "nl": "kwart voor drie",
           "en": "quarter to three"
         }
+      ],
+      "watch": [
+        {
+          "title": "Watch out: 24-hour times in announcements",
+          "body": "Announcements at stations, and many official calls, use the **24-hour** clock and say \"uur\" plus minutes: *veertien uur twaalf* is 14:12. People talking to each other use the 12-hour clock with *half* and *kwart*.",
+          "examples": [
+            {
+              "nl": "veertien uur twaalf",
+              "en": "14:12"
+            },
+            {
+              "nl": "negen uur vijftien",
+              "en": "9:15"
+            },
+            {
+              "nl": "kwart over negen",
+              "en": "9:15 (in conversation)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -58,41 +78,25 @@
           "nl": "tien voor vier",
           "en": "3:50"
         }
-      ]
-    },
-    {
-      "title": "Watch out: 24-hour times in announcements",
-      "body": "Announcements at stations, and many official calls, use the **24-hour** clock and say \"uur\" plus minutes: *veertien uur twaalf* is 14:12. People talking to each other use the 12-hour clock with *half* and *kwart*.",
-      "examples": [
+      ],
+      "watch": [
         {
-          "nl": "veertien uur twaalf",
-          "en": "14:12"
-        },
-        {
-          "nl": "negen uur vijftien",
-          "en": "9:15"
-        },
-        {
-          "nl": "kwart over negen",
-          "en": "9:15 (in conversation)"
-        }
-      ]
-    },
-    {
-      "title": "Watch out: no \"kwart over half\"",
-      "body": "Between quarter past and quarter to, Dutch counts from **half**: 20 past is *tien voor half*, 35 past is *vijf over half*. You will not hear *twintig over*.",
-      "examples": [
-        {
-          "nl": "tien voor half vier",
-          "en": "3:20"
-        },
-        {
-          "nl": "vijf over half vier",
-          "en": "3:35"
-        },
-        {
-          "nl": "tien over half vier",
-          "en": "3:40"
+          "title": "Watch out: no \"kwart over half\"",
+          "body": "Between quarter past and quarter to, Dutch counts from **half**: 20 past is *tien voor half*, 35 past is *vijf over half*. You will not hear *twintig over*.",
+          "examples": [
+            {
+              "nl": "tien voor half vier",
+              "en": "3:20"
+            },
+            {
+              "nl": "vijf over half vier",
+              "en": "3:35"
+            },
+            {
+              "nl": "tien over half vier",
+              "en": "3:40"
+            }
+          ]
         }
       ]
     }
@@ -365,10 +369,6 @@
     {
       "nl": "zeven",
       "en": "seven"
-    },
-    {
-      "nl": "klaar",
-      "en": "ready"
     }
   ]
 }

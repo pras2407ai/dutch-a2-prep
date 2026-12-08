@@ -233,6 +233,7 @@ async function viewModule(id) {
       <a href="#/section/${meta.section}" class="back">✕</a>
       ${bar(i, steps.length)}
       <span class="muted small">${esc(label)}</span>
+      <button class="notebtn" data-notes="${id}" aria-label="Notes">📝</button>
     </div>`;
 
   const next = () => { i += 1; show(); };
@@ -419,9 +420,41 @@ async function viewModule(id) {
 }
 
 // ---------- daily review ----------
-// Five questions from lessons passed before today: first the ones you got wrong before,
-// then the most recent study day, then a spread of older lessons.
+// Five questions from lessons passed before today. They are made from what the lessons
+// teach (tutorial words, practice items), not the lesson quizzes, so they differ from
+// what you already answered. Wrong answers come back first; recently asked ones wait.
 const REVIEW_SIZE = 5;
+
+// Turn a module's tutorial examples and practice items into review questions.
+function reviewItems(id, mod) {
+  const ex = mod.tutorial.flatMap((t) => t.examples || [])
+    .filter((e) => e.nl.length <= 32 && e.en.length <= 40 && e.nl.toLowerCase() !== e.en.toLowerCase() && !e.nl.includes('→') && !e.nl.includes(':'));
+  const uniq = (arr, f) => { const seen = new Set(); return arr.filter((x) => { const k = f(x); if (seen.has(k)) return false; seen.add(k); return true; }); };
+  const pool = uniq(ex, (e) => e.en);
+  const out = [];
+  const pick3 = (right, all, f) => {
+    const wrong = shuffle(all.filter((x) => f(x) !== f(right))).slice(0, 2).map(f);
+    return wrong.length < 2 ? null : [f(right), ...wrong];
+  };
+  for (const e of pool) {
+    const enOpts = pick3(e, pool, (x) => x.en);
+    const nlOpts = pick3(e, pool, (x) => x.nl);
+    if (!enOpts || !nlOpts) continue;
+    const base = { mid: id, explain: `${e.nl} = ${e.en}.` };
+    out.push({ ...base, key: `${id}~m~${e.nl}`, text: `**${e.nl}**`, question: 'What does this mean?', options: enOpts, answer: 0 });
+    out.push({ ...base, key: `${id}~r~${e.nl}`, text: e.en, question: 'How do you say this in Dutch?', options: nlOpts, answer: 0 });
+    out.push({ ...base, key: `${id}~l~${e.nl}`, scene: e.nl, voice: 'f', who: 'Listen', question: 'What did you hear? Pick the meaning.', options: enOpts, answer: 0 });
+  }
+  for (const p of mod.practice || []) {
+    if (p.type !== 'listen-choose') continue;
+    p.items.forEach((it, n) => out.push({
+      mid: id, key: `${id}~p~${p.title}~${n}`, text: it.show, scene: it.say, voice: it.voice || 'f', who: it.say ? 'Listen' : '',
+      question: p.prompt, options: it.options, answer: it.options.indexOf(it.answer), explain: it.explain || `The answer is ${it.answer}.`,
+    }));
+  }
+  return out.filter((q) => q.answer >= 0);
+}
+
 async function viewReview() {
   const s = store.get();
   const mods = store.reviewable();
@@ -429,21 +462,34 @@ async function viewReview() {
   render('<p class="muted">Getting your review ready…</p>');
   const loaded = {};
   await Promise.all(mods.map(async (m) => { try { loaded[m.id] = await loadModule(m.id); } catch { /* offline and not cached */ } }));
-  const all = Object.entries(loaded).flatMap(([id, mod]) => mod.quiz.pool.map((q, idx) => ({ ...q, key: `${id}#${idx}`, mid: id })));
-  if (!all.length) { store.recordReview(0, 0); location.hash = '#/'; return; }
-  const byKey = Object.fromEntries(all.map((q) => [q.key, q]));
+  const made = Object.entries(loaded).flatMap(([id, mod]) => reviewItems(id, mod));
+  const quizQs = Object.entries(loaded).flatMap(([id, mod]) => mod.quiz.pool.map((q, idx) => ({ ...q, key: `${id}#${idx}`, mid: id })));
+  if (!made.length && !quizQs.length) { store.recordReview(0, 0); location.hash = '#/'; return; }
+  const byKey = Object.fromEntries([...made, ...quizQs].map((q) => [q.key, q]));
+  const seen = new Set(s.reviewSeen || []);
+  const fresh = (list) => { const f = list.filter((q) => !seen.has(q.key)); return f.length ? f : list; };
   const lastDay = mods[0].at.slice(0, 10);
   const recent = new Set(mods.filter((m) => m.at.slice(0, 10) === lastDay).map((m) => m.id));
   const picked = new Set();
-  const take = (list, n) => { for (const q of shuffle(list)) { if (picked.size >= REVIEW_SIZE || n <= 0) break; if (!picked.has(q.key)) { picked.add(q.key); n -= 1; } } };
+  const usedWord = new Set(); // don't ask the same word twice in one review
+  const take = (list, n) => {
+    for (const q of shuffle(list)) {
+      if (picked.size >= REVIEW_SIZE || n <= 0) break;
+      const w = q.key.split('~')[2] ? `${q.mid}~${q.key.split('~')[2]}` : q.key;
+      if (picked.has(q.key) || usedWord.has(w)) continue;
+      picked.add(q.key); usedWord.add(w); n -= 1;
+    }
+  };
   take(s.missed.map((k) => byKey[k]).filter(Boolean), 2);
-  take(all.filter((q) => recent.has(q.mid)), 2);
-  take(all.filter((q) => !recent.has(q.mid)), REVIEW_SIZE);
-  take(all, REVIEW_SIZE);
+  take(fresh(made.filter((q) => recent.has(q.mid))), 2);
+  take(fresh(made.filter((q) => !recent.has(q.mid))), REVIEW_SIZE);
+  take(fresh(made), REVIEW_SIZE);
+  take(quizQs, REVIEW_SIZE);
+  store.markReviewSeen([...picked]);
   const qs = shuffle([...picked].map((k) => byKey[k])).map((q) => ({ ...q, order: shuffle(q.options.map((_, n) => n)), picked: null }));
   audio.prefetch(qs.filter((q) => q.scene).map((q) => ({ text: q.scene, voice: q.voice }))).catch(() => {});
   let k = 0;
-  const head = (label) => `<div class="flowhead"><a href="#/" class="back">✕</a>${bar(k, qs.length)}<span class="muted small">${esc(label)}</span></div>`;
+  const head = (label) => `<div class="flowhead"><a href="#/" class="back">✕</a>${bar(k, qs.length)}<span class="muted small">${esc(label)}</span><button class="notebtn" data-notes="" aria-label="Notes">📝</button></div>`;
   render(`${head('Daily review')}
     <section class="card"><p class="eyebrow">Daily review</p><h2>Warm up with ${qs.length} questions</h2>
       <p>Before today's new lesson, a quick check on what you learnt before. ${s.missed.length ? 'Questions you got wrong earlier come back here until you get them right.' : ''}</p>
@@ -499,6 +545,81 @@ async function viewReview() {
   }
 }
 
+// ---------- notes ----------
+// A pop-up note pad on every lesson screen, and an "Add to notes" button that appears
+// when you select text in a lesson. All notes are listed on the Notes page.
+const noteSource = (mid) => (mid && MODULES[mid] ? `${sectionById(MODULES[mid].section).name} · ${MODULES[mid].title}` : 'General');
+const currentModule = () => { const [, v, a] = (location.hash || '').split('/'); return v === 'module' ? a : null; };
+
+function toast(msg) {
+  const t = document.createElement('div');
+  t.className = 'toast'; t.textContent = msg;
+  document.body.appendChild(t);
+  setTimeout(() => t.remove(), 1800);
+}
+
+function openNotes(mid) {
+  document.querySelector('.sheet-wrap')?.remove();
+  const wrap = document.createElement('div');
+  wrap.className = 'sheet-wrap';
+  const draw = () => {
+    const mine = (store.get().notes || []).filter((n) => n.mid === (mid || null));
+    wrap.innerHTML = `<div class="sheet" role="dialog" aria-label="Notes">
+      <div class="row"><h2>Notes</h2><button class="btn link" id="nclose">Close</button></div>
+      <p class="muted small">${esc(noteSource(mid))}</p>
+      <textarea id="ntext" rows="4" placeholder="Write a note: a rule, a word, a memory trick…"></textarea>
+      <div class="row"><a class="btn link" href="#/notes" id="nall">All my notes</a><button class="btn primary" id="nsave">Save note</button></div>
+      ${mine.length ? `<h3 class="gap">Saved from this lesson</h3><ul class="notes">${mine.map((n) => `<li><p>${esc(n.text)}</p><button class="btn link small" data-del="${n.id}">Delete</button></li>`).join('')}</ul>` : ''}
+    </div>`;
+    wrap.querySelector('#nclose').onclick = () => wrap.remove();
+    wrap.querySelector('#nall').onclick = () => wrap.remove();
+    wrap.querySelector('#nsave').onclick = () => { if (store.addNote(wrap.querySelector('#ntext').value, mid || null)) { toast('Saved to notes'); draw(); } };
+    wrap.querySelectorAll('[data-del]').forEach((b) => { b.onclick = () => { store.deleteNote(b.dataset.del); draw(); }; });
+  };
+  wrap.addEventListener('click', (e) => { if (e.target === wrap) wrap.remove(); });
+  draw();
+  document.body.appendChild(wrap);
+  wrap.querySelector('#ntext').focus();
+}
+
+app.addEventListener('click', (e) => { const b = e.target.closest('[data-notes]'); if (b) openNotes(b.dataset.notes || currentModule()); });
+
+// "Add to notes" for selected text.
+const addSel = document.createElement('button');
+addSel.className = 'addsel'; addSel.textContent = '＋ Add to notes'; addSel.hidden = true;
+document.body.appendChild(addSel);
+let selText = '';
+document.addEventListener('selectionchange', () => {
+  const sel = document.getSelection();
+  const t = sel && !sel.isCollapsed ? sel.toString().trim() : '';
+  const inside = t && sel.anchorNode && app.contains(sel.anchorNode);
+  selText = inside ? t : '';
+  addSel.hidden = !selText || !store.get().learner;
+});
+addSel.addEventListener('pointerdown', (e) => e.preventDefault()); // keep the selection
+addSel.addEventListener('click', () => {
+  if (!selText) return;
+  store.addNote(selText, currentModule());
+  document.getSelection()?.removeAllRanges();
+  addSel.hidden = true;
+  toast('Added to notes');
+});
+
+function viewNotes() {
+  const notes = store.get().notes || [];
+  const groups = {};
+  for (const n of notes) (groups[n.mid || ''] ??= []).push(n);
+  render(`
+    <a href="#/" class="back">‹ Home</a>
+    <div class="row"><h1>My notes</h1><button class="btn" data-notes="">＋ New note</button></div>
+    <p class="muted small">Tip: in a lesson, select any text and tap “Add to notes”, or tap 📝 at the top. Notes stay on this phone.</p>
+    ${notes.length ? Object.entries(groups).map(([mid, list]) => `<section class="card"><h3>${mid ? `<a href="#/module/${mid}">${esc(noteSource(mid))}</a>` : 'General'}</h3>
+      <ul class="notes">${list.map((n) => `<li><p contenteditable="true" data-edit="${n.id}">${esc(n.text)}</p><span class="muted small">${esc(new Date(n.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }))}</span> <button class="btn link small" data-del="${n.id}">Delete</button></li>`).join('')}</ul></section>`).join('')
+      : '<section class="card"><p>No notes yet.</p></section>'}`);
+  on('[data-del]', 'click', (e) => { if (confirm('Delete this note?')) { store.deleteNote(e.currentTarget.dataset.del); viewNotes(); } });
+  on('[data-edit]', 'blur', (e) => store.updateNote(e.currentTarget.dataset.edit, e.currentTarget.innerText));
+}
+
 // ---------- board ----------
 async function viewBoard() {
   render(`<h1>PD vs CM</h1><p class="muted" id="status">Loading…</p><div id="board"></div>`);
@@ -536,6 +657,7 @@ function viewSettings() {
       <p class="muted small">Shared board: ${sync.enabled() ? (s.code ? 'connected' : 'no household code') : 'not set up yet'}. ${s.queue.length ? `${s.queue.length} result(s) waiting to sync.` : ''}</p>
       <p class="muted small">Pronunciation check: ${speech.available ? 'available' : 'not available on this browser'}.</p>
       <a class="btn" href="#/setup/exams">Change exam dates or study time</a>
+      <a class="btn" href="#/notes">My notes (${(s.notes || []).length})</a>
       <button class="btn" id="switch">Switch learner</button>
     </section>
     <section class="card">
@@ -556,6 +678,7 @@ function route() {
   if (view === 'section') return viewSection(arg);
   if (view === 'module') return viewModule(arg);
   if (view === 'review') return viewReview();
+  if (view === 'notes') return viewNotes();
   if (view === 'board') return viewBoard();
   if (view === 'settings') return viewSettings();
   return viewHome();

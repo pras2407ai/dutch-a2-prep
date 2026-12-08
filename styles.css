@@ -97,3 +97,17 @@ h3.gap { margin-top: 14px; }
 .wl .nl { font-weight: 600; white-space: nowrap; }
 .wl .muted { text-align: right; }
 .ans.wrong { border-color: var(--bad); color: var(--bad); }
+
+/* notes */
+.flowhead .notebtn { border: 0; background: none; font-size: 1.2rem; padding: 4px; cursor: pointer; }
+.sheet-wrap { position: fixed; inset: 0; z-index: 10; background: rgba(0,0,0,.35); display: flex; align-items: flex-end; justify-content: center; }
+.sheet { width: 100%; max-width: 640px; max-height: 85vh; overflow-y: auto; background: var(--card); color: var(--ink); border-radius: 16px 16px 0 0; padding: 16px 16px calc(env(safe-area-inset-bottom) + 16px); }
+.sheet h2 { margin: 0; }
+.sheet textarea { width: 100%; font: inherit; padding: 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); margin: 8px 0; }
+.notes { list-style: none; padding: 0; margin: 6px 0 0; }
+.notes li { border-top: 1px solid var(--line); padding: 8px 0; }
+.notes p { margin: 0 0 4px; white-space: pre-wrap; }
+.addsel { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(env(safe-area-inset-bottom) + 20px); z-index: 9; font: inherit; font-weight: 700; padding: 12px 20px; border-radius: 99px; border: 0; background: var(--orange); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.25); cursor: pointer; }
+.addsel[hidden] { display: none; }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(env(safe-area-inset-bottom) + 80px); z-index: 11; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: .9rem; }
+.topbar nav a { margin-left: 12px; }

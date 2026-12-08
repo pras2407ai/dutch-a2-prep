@@ -101,6 +101,28 @@
           "en": "She is ill."
         }
       ]
+    },
+    {
+      "title": "Watch out: questions with je",
+      "body": "When **je** or **jij** comes *after* the verb, the verb loses its **t**: *je bent* but *ben je?*, *je hebt* but *heb je?* This only happens with je/jij, never with u or hij.",
+      "examples": [
+        {
+          "nl": "Je bent moe.",
+          "en": "You are tired."
+        },
+        {
+          "nl": "Ben je moe?",
+          "en": "Are you tired?"
+        },
+        {
+          "nl": "Heb je tijd?",
+          "en": "Do you have time?"
+        },
+        {
+          "nl": "Heeft u tijd?",
+          "en": "Do you have time? (polite)"
+        }
+      ]
     }
   ],
   "practice": [

@@ -5,7 +5,7 @@ import { SECTIONS, MODULES, PASS_MARK } from './course.js';
 const KEY = 'a2prep.v1';
 
 function blank() {
-  return { learner: null, code: '', results: {}, days: [], queue: [], plan: null, done: {}, reviewed: {}, missed: [] };
+  return { learner: null, code: '', results: {}, days: [], queue: [], plan: null, done: {}, reviewed: {}, missed: [], reviewSeen: [], notes: [] };
 }
 
 let state = load();
@@ -97,7 +97,20 @@ export function reviewable() {
 
 // Review is due at the start of each study day, once there is something learnt before today.
 export const reviewDue = () => !(today() in state.reviewed) && reviewable().length > 0;
+export function markReviewSeen(keys) { state.reviewSeen = [...(state.reviewSeen || []).filter((k) => !keys.includes(k)), ...keys].slice(-300); save(); }
 export function recordReview(score, total) { state.reviewed[today()] = { score, total }; save(); }
+
+// Notes the learner writes or saves from a lesson. Kept on this phone.
+export function addNote(text, mid = null) {
+  const t = String(text || '').trim();
+  if (!t) return null;
+  const n = { id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, text: t.slice(0, 2000), mid, at: new Date().toISOString() };
+  state.notes = [n, ...(state.notes || [])];
+  save();
+  return n;
+}
+export function updateNote(id, text) { const n = state.notes.find((x) => x.id === id); if (n) { n.text = String(text).slice(0, 2000); save(); } }
+export function deleteNote(id) { state.notes = state.notes.filter((x) => x.id !== id); save(); }
 
 export function takeQueue() { return [...state.queue]; }
 export function dropFromQueue(n) { state.queue.splice(0, n); save(); }

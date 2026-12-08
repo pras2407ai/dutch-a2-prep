@@ -103,6 +103,46 @@
           "en": "€9.90"
         }
       ]
+    },
+    {
+      "title": "Watch out: -tien or -tig",
+      "body": "Listen to the **end** of the number. *-tien* has a long ie and stress at the end: veer**tien** (14). *-tig* is short and the stress is at the start: **veer**tig (40). Also: **acht** (8), **tachtig** (80) starts with a t.",
+      "examples": [
+        {
+          "nl": "veertien",
+          "en": "14"
+        },
+        {
+          "nl": "veertig",
+          "en": "40"
+        },
+        {
+          "nl": "vijftien",
+          "en": "15"
+        },
+        {
+          "nl": "vijftig",
+          "en": "50"
+        },
+        {
+          "nl": "tachtig",
+          "en": "80"
+        }
+      ]
+    },
+    {
+      "title": "Watch out: een or één",
+      "body": "**een** (said \"un\") means *a*. **één** (said \"ayn\") means *one*. On paper the accents show the number; in speech, listen for the long sound.",
+      "examples": [
+        {
+          "nl": "een kopje koffie",
+          "en": "a cup of coffee"
+        },
+        {
+          "nl": "één kopje koffie",
+          "en": "one cup of coffee"
+        }
+      ]
     }
   ],
   "practice": [
@@ -379,14 +419,6 @@
       "en": "and"
     },
     {
-      "nl": "koffie",
-      "en": "coffee"
-    },
-    {
-      "nl": "één",
-      "en": "one"
-    },
-    {
       "nl": "thee",
       "en": "tea"
     },
@@ -409,10 +441,6 @@
     {
       "nl": "kosten",
       "en": "cost"
-    },
-    {
-      "nl": "zitten",
-      "en": "to sit, be (in)"
     },
     {
       "nl": "klas",

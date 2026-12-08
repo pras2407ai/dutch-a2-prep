@@ -93,6 +93,50 @@
           "en": "The bike is outside."
         }
       ]
+    },
+    {
+      "title": "Watch out: ie in loanwords",
+      "body": "In words borrowed from other languages, the letters can keep their own sound: **i** in *taxi* and *politie* sounds like *ie*.",
+      "examples": [
+        {
+          "nl": "taxi",
+          "en": "taxi"
+        },
+        {
+          "nl": "politie",
+          "en": "police"
+        },
+        {
+          "nl": "familie",
+          "en": "family"
+        }
+      ]
+    },
+    {
+      "title": "Watch out: eu or ui?",
+      "body": "These are easy to mix up, and so is **uu**. **eu** stays still with rounded lips: *deur*. **uu** is a tight, pointed *ee* with round lips: *duur*. **ui** moves from open to round: *huis*.",
+      "examples": [
+        {
+          "nl": "deur",
+          "en": "door"
+        },
+        {
+          "nl": "duur",
+          "en": "expensive"
+        },
+        {
+          "nl": "huis",
+          "en": "house"
+        },
+        {
+          "nl": "neus",
+          "en": "nose"
+        },
+        {
+          "nl": "uit",
+          "en": "out"
+        }
+      ]
     }
   ],
   "practice": [
@@ -385,10 +429,6 @@
       "en": "early"
     },
     {
-      "nl": "lezen",
-      "en": "to read"
-    },
-    {
       "nl": "kost",
       "en": "costs"
     },
@@ -403,10 +443,6 @@
     {
       "nl": "vijf",
       "en": "five"
-    },
-    {
-      "nl": "doe",
-      "en": "do (doe dicht = close)"
     },
     {
       "nl": "dicht",
@@ -495,10 +531,6 @@
     {
       "nl": "vlak",
       "en": "right (vlak bij = close to)"
-    },
-    {
-      "nl": "school",
-      "en": "school"
     },
     {
       "nl": "elf",

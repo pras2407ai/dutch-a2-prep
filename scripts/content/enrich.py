@@ -7,6 +7,7 @@ Words a module already teaches, and the core words from Starter Dutch, are left 
 Run after any batch script: python3 scripts/content/enrich.py
 """
 import json, os, re, glob, sys
+sys.path.insert(0, os.path.dirname(__file__))
 
 HERE = os.path.dirname(__file__)
 ROOT = os.path.join(HERE, '..', '..')
@@ -59,6 +60,16 @@ def main():
                 w = e['nl'].strip().rstrip('?!.').lower()
                 if TOKEN.fullmatch(w) and w not in gloss:
                     gloss[w] = e['en']
+
+    from exceptions import WATCH
+    for mid, cards in WATCH.items():
+        m = mods.get(mid)
+        if not m:
+            continue
+        have = {t['title'] for t in m['tutorial']}
+        for title, body, ex in cards:
+            if title not in have:
+                m['tutorial'].append({'title': title, 'body': body, 'examples': [{'nl': n, 'en': e} for n, e in ex]})
 
     core = set()
     for mid, m in mods.items():

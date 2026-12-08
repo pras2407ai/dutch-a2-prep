@@ -75,6 +75,28 @@
           "en": "The old woman has a blue car."
         }
       ]
+    },
+    {
+      "title": "Watch out: -lijk sounds like \"luk\"",
+      "body": "In the ending **-lijk** the ij is lazy and sounds like *uh*: *eigenlijk* sounds like *eigenluk*. The same for **-ig**: *veertig* sounds like *veertuch*.",
+      "examples": [
+        {
+          "nl": "eigenlijk",
+          "en": "actually"
+        },
+        {
+          "nl": "vriendelijk",
+          "en": "friendly"
+        },
+        {
+          "nl": "mogelijk",
+          "en": "possible"
+        },
+        {
+          "nl": "veertig",
+          "en": "forty"
+        }
+      ]
     }
   ],
   "practice": [
@@ -413,10 +435,6 @@
     {
       "nl": "maart",
       "en": "March"
-    },
-    {
-      "nl": "school",
-      "en": "school"
     },
     {
       "nl": "ziekenhuis",

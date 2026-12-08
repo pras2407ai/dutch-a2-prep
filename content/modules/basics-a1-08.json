@@ -129,6 +129,46 @@
           "en": "never"
         }
       ]
+    },
+    {
+      "title": "Watch out: thuis or naar huis",
+      "body": "**thuis** means *at home*. **naar huis** means *(going) home*. You never say *naar thuis*.",
+      "examples": [
+        {
+          "nl": "Ik ben thuis.",
+          "en": "I'm at home."
+        },
+        {
+          "nl": "Ik ga naar huis.",
+          "en": "I'm going home."
+        }
+      ]
+    },
+    {
+      "title": "Watch out: in or op",
+      "body": "Cities and countries take **in**: *in Utrecht*. Streets, floors and some places take **op**: *op de Kerkstraat*, *op de eerste verdieping*, *op school*, *op het werk*, *op het station*.",
+      "examples": [
+        {
+          "nl": "in Utrecht",
+          "en": "in Utrecht"
+        },
+        {
+          "nl": "op de Kerkstraat",
+          "en": "on Kerkstraat"
+        },
+        {
+          "nl": "op school",
+          "en": "at school"
+        },
+        {
+          "nl": "op het werk",
+          "en": "at work"
+        },
+        {
+          "nl": "op het station",
+          "en": "at the station"
+        }
+      ]
     }
   ],
   "practice": [
@@ -429,10 +469,6 @@
       "en": "holiday"
     },
     {
-      "nl": "ga",
-      "en": "go (ik ga = I go)"
-    },
-    {
       "nl": "trein",
       "en": "train"
     },
@@ -511,10 +547,6 @@
     {
       "nl": "zijn",
       "en": "are, to be; his"
-    },
-    {
-      "nl": "werk",
-      "en": "work"
     },
     {
       "nl": "wij",

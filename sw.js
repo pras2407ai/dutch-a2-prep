@@ -1,6 +1,6 @@
 // Offline support. The app shell is cached on install. Lesson files and audio
 // are cached the first time they load, so they keep working without internet.
-const VERSION = 'v7';
+const VERSION = 'v8';
 const SHELL = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'js/app.js', 'js/course.js', 'js/store.js', 'js/sync.js', 'js/audio.js', 'js/speech.js', 'js/config.js', 'js/plan.js',
@@ -20,18 +20,25 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return; // board data always goes to the network
   const isContent = url.pathname.includes('/content/') || url.pathname.includes('/audio/');
-  if (isContent) {
-    // Lessons and audio: serve from cache, refresh in the background.
-    e.respondWith(caches.open('content').then(async (c) => {
-      const hit = await c.match(e.request);
-      const net = fetch(e.request).then((r) => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => hit);
-      return hit || net;
-    }));
+  if (url.pathname.endsWith('.mp3')) {
+    // Audio never changes once made: cache first.
+    e.respondWith(caches.open('content').then(async (c) => (await c.match(e.request)) || fetch(e.request).then((r) => { if (r.ok) c.put(e.request, r.clone()); return r; })));
     return;
   }
-  // App shell: network first so updates arrive, cache when offline.
-  e.respondWith(fetch(e.request).then((r) => {
-    if (r.ok) caches.open(`shell-${VERSION}`).then((c) => c.put(e.request, r.clone()));
-    return r;
-  }).catch(() => caches.match(e.request).then((m) => m || caches.match('index.html'))));
+  // Everything else (app code and lessons): always ask the network first, skipping the
+  // browser's own cache, so updates show on the next open. Use the saved copy when offline.
+  const cacheName = isContent ? 'content' : `shell-${VERSION}`;
+  e.respondWith((async () => {
+    const c = await caches.open(cacheName);
+    try {
+      const r = await Promise.race([
+        fetch(e.request, { cache: 'no-cache' }),
+        new Promise((_, no) => setTimeout(() => no(new Error('slow')), 4000)),
+      ]);
+      if (r.ok) c.put(e.request, r.clone());
+      return r;
+    } catch {
+      return (await c.match(e.request)) || (await caches.match(e.request)) || caches.match('index.html');
+    }
+  })());
 });

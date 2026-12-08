@@ -41,8 +41,12 @@
           "en": "I have"
         },
         {
-          "nl": "je hebt / u hebt",
-          "en": "you have"
+          "nl": "je hebt",
+          "en": "you have (friend)"
+        },
+        {
+          "nl": "u heeft / u hebt",
+          "en": "you have (polite, both are right)"
         },
         {
           "nl": "hij heeft / ze heeft",
@@ -85,7 +89,7 @@
       ]
     },
     {
-      "title": "Watch out",
+      "title": "Watch out: have, not be",
       "body": "Some things are *have* in Dutch but *be* in English: **honger hebben** (to be hungry), **dorst hebben** (to be thirsty), **tijd hebben** (to have time).",
       "examples": [
         {
@@ -99,6 +103,50 @@
         {
           "nl": "Ze is ziek.",
           "en": "She is ill."
+        }
+      ]
+    },
+    {
+      "title": "Watch out: two uses of heeft",
+      "body": "**heeft** shows up in two situations. 1) Talking **about** someone: *Mijn vrouw heeft een afspraak* (my wife has an appointment), *Hij heeft geen tijd*. 2) Talking politely **to** someone with **u**: the doctor's assistant asks *Heeft u een afspraak?* (Do you have an appointment?). With u, both *u heeft* and *u hebt* are right; you will hear *heeft* most, especially at counters and on forms.",
+      "examples": [
+        {
+          "nl": "Mijn vrouw heeft een afspraak.",
+          "en": "My wife has an appointment."
+        },
+        {
+          "nl": "Heeft u een afspraak?",
+          "en": "Do you have an appointment?"
+        },
+        {
+          "nl": "Ja, ik heb een afspraak.",
+          "en": "Yes, I have an appointment."
+        },
+        {
+          "nl": "Heb je tijd?",
+          "en": "Do you have time? (friend)"
+        }
+      ]
+    },
+    {
+      "title": "Watch out: how to answer",
+      "body": "The question uses **u** or **je**, but your answer uses **ik**. So the verb changes: *Heeft u een afspraak?* → *Ja, ik heb een afspraak.* *Bent u mevrouw Jansen?* → *Ja, ik ben mevrouw Jansen.* Never answer with *ik heeft* or *ik bent*.",
+      "examples": [
+        {
+          "nl": "Bent u mevrouw Jansen?",
+          "en": "Are you Mrs Jansen?"
+        },
+        {
+          "nl": "Ja, dat ben ik.",
+          "en": "Yes, that's me."
+        },
+        {
+          "nl": "Heeft u een pinpas?",
+          "en": "Do you have a bank card?"
+        },
+        {
+          "nl": "Nee, ik heb geen pinpas.",
+          "en": "No, I don't have a bank card."
         }
       ]
     },
@@ -391,14 +439,6 @@
     {
       "nl": "past",
       "en": "fits"
-    },
-    {
-      "nl": "mijn",
-      "en": "my"
-    },
-    {
-      "nl": "vrouw",
-      "en": "woman, wife"
     },
     {
       "nl": "twee",

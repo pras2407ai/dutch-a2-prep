@@ -119,6 +119,24 @@
       ]
     },
     {
+      "title": "Watch out: u kunt or u kan",
+      "body": "With **u**, some verbs have two correct forms, like *heeft/hebt*. At the station you hear *U kunt hier een kaartje kopen*; a friendly shop assistant may say *U kan ook pinnen*. Both mean the same. In your own writing, use **u kunt** and **u heeft**: they are the safe, polite forms.",
+      "examples": [
+        {
+          "nl": "U kunt hier betalen.",
+          "en": "You can pay here."
+        },
+        {
+          "nl": "U kan ook pinnen.",
+          "en": "You can also pay by card."
+        },
+        {
+          "nl": "Wilt u een tas?",
+          "en": "Would you like a bag?"
+        }
+      ]
+    },
+    {
       "title": "Watch out: spelling the stem",
       "body": "The stem keeps the **sound** of the verb, so the spelling can change. A long vowel gets doubled: *maken* → *ik maak*. A **v** becomes **f** and a **z** becomes **s**: *leven* → *ik leef*, *lezen* → *ik lees*. A double consonant drops one: *bellen* → *ik bel*.",
       "examples": [
@@ -438,10 +456,6 @@
     {
       "nl": "man",
       "en": "man"
-    },
-    {
-      "nl": "een",
-      "en": "a, one"
     },
     {
       "nl": "fabriek",

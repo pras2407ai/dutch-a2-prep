@@ -133,6 +133,28 @@
           "en": "her brother"
         }
       ]
+    },
+    {
+      "title": "Watch out: ze can be \"she\" or \"they\"",
+      "body": "The little word **ze** means *she* and also *they*. The **verb** tells you which. At the doctor: *Ze is ziek* (she is ill). About your neighbours: *Ze zijn op vakantie* (they are on holiday). One person: is, heeft, werkt. More people: zijn, hebben, werken.",
+      "examples": [
+        {
+          "nl": "Ze werkt in een winkel.",
+          "en": "She works in a shop."
+        },
+        {
+          "nl": "Ze werken in een winkel.",
+          "en": "They work in a shop."
+        },
+        {
+          "nl": "Ze heeft een kind.",
+          "en": "She has a child."
+        },
+        {
+          "nl": "Ze hebben een kind.",
+          "en": "They have a child."
+        }
+      ]
     }
   ],
   "practice": [
@@ -399,10 +421,6 @@
       "en": "lives"
     },
     {
-      "nl": "in",
-      "en": "in"
-    },
-    {
       "nl": "wie",
       "en": "who"
     },
@@ -425,14 +443,6 @@
     {
       "nl": "praat",
       "en": "talks"
-    },
-    {
-      "nl": "werkt",
-      "en": "works"
-    },
-    {
-      "nl": "een",
-      "en": "a, one"
     },
     {
       "nl": "ziekenhuis",
@@ -507,20 +517,12 @@
       "en": "Syria"
     },
     {
-      "nl": "winkel",
-      "en": "shop"
-    },
-    {
       "nl": "huis",
       "en": "house"
     },
     {
       "nl": "klein",
       "en": "small"
-    },
-    {
-      "nl": "heeft",
-      "en": "has"
     },
     {
       "nl": "kat",
@@ -549,10 +551,6 @@
     {
       "nl": "één",
       "en": "one"
-    },
-    {
-      "nl": "kind",
-      "en": "child"
     },
     {
       "nl": "groep",

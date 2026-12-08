@@ -78,10 +78,10 @@ write('basics-a1-03', 'zijn and hebben', [
     tut('zijn: to be', '**zijn** is the most used verb. It changes with the person. Learn it as a little song.',
         [('ik ben', 'I am'), ('je bent / u bent', 'you are'), ('hij is / ze is', 'he is / she is'), ('we zijn', 'we are'), ('jullie zijn', 'you (group) are'), ('ze zijn', 'they are')]),
     tut('hebben: to have', '**hebben** is the second most used verb. *Heb je?* and *Heeft u?* start many questions in shops.',
-        [('ik heb', 'I have'), ('je hebt / u hebt', 'you have'), ('hij heeft / ze heeft', 'he has / she has'), ('we hebben', 'we have'), ('ze hebben', 'they have'), ('Heeft u een afspraak?', 'Do you have an appointment?')]),
+        [('ik heb', 'I have'), ('je hebt', 'you have (friend)'), ('u heeft / u hebt', 'you have (polite, both are right)'), ('hij heeft / ze heeft', 'he has / she has'), ('we hebben', 'we have'), ('ze hebben', 'they have'), ('Heeft u een afspraak?', 'Do you have an appointment?')]),
     tut('Memory tricks', '**ben, bent, is**: just like English *am, are, is*. **heeft** is the odd one: think *he has* = *hij heeft*, both start with h.',
         [('Ik ben moe.', 'I\'m tired.'), ('Ik heb pijn.', 'I\'m in pain.'), ('Ik heb honger.', 'I\'m hungry.'), ('Hoe oud ben je?', 'How old are you?')]),
-    tut('Watch out', 'Some things are *have* in Dutch but *be* in English: **honger hebben** (to be hungry), **dorst hebben** (to be thirsty), **tijd hebben** (to have time).',
+    tut('Watch out: have, not be', 'Some things are *have* in Dutch but *be* in English: **honger hebben** (to be hungry), **dorst hebben** (to be thirsty), **tijd hebben** (to have time).',
         [('Ik heb dorst.', 'I\'m thirsty.'), ('Ik heb geen tijd.', 'I don\'t have time.'), ('Ze is ziek.', 'She is ill.')]),
 ], [
     choose('Which form?', 'Tap the right form.', [

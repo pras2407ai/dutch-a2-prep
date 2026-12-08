@@ -2,11 +2,21 @@
 enrich.py adds them to the end of each module's tutorial (once; re-running is safe)."""
 
 WATCH = {
+    'basics-a1-02': [
+        ('Watch out: ze can be "she" or "they"', 'The little word **ze** means *she* and also *they*. The **verb** tells you which. At the doctor: *Ze is ziek* (she is ill). About your neighbours: *Ze zijn op vakantie* (they are on holiday). One person: is, heeft, werkt. More people: zijn, hebben, werken.',
+         [('Ze werkt in een winkel.', 'She works in a shop.'), ('Ze werken in een winkel.', 'They work in a shop.'), ('Ze heeft een kind.', 'She has a child.'), ('Ze hebben een kind.', 'They have a child.')]),
+    ],
     'basics-a1-03': [
+        ('Watch out: two uses of heeft', '**heeft** shows up in two situations. 1) Talking **about** someone: *Mijn vrouw heeft een afspraak* (my wife has an appointment), *Hij heeft geen tijd*. 2) Talking politely **to** someone with **u**: the doctor\'s assistant asks *Heeft u een afspraak?* (Do you have an appointment?). With u, both *u heeft* and *u hebt* are right; you will hear *heeft* most, especially at counters and on forms.',
+         [('Mijn vrouw heeft een afspraak.', 'My wife has an appointment.'), ('Heeft u een afspraak?', 'Do you have an appointment?'), ('Ja, ik heb een afspraak.', 'Yes, I have an appointment.'), ('Heb je tijd?', 'Do you have time? (friend)')]),
+        ('Watch out: how to answer', 'The question uses **u** or **je**, but your answer uses **ik**. So the verb changes: *Heeft u een afspraak?* → *Ja, ik heb een afspraak.* *Bent u mevrouw Jansen?* → *Ja, ik ben mevrouw Jansen.* Never answer with *ik heeft* or *ik bent*.',
+         [('Bent u mevrouw Jansen?', 'Are you Mrs Jansen?'), ('Ja, dat ben ik.', 'Yes, that\'s me.'), ('Heeft u een pinpas?', 'Do you have a bank card?'), ('Nee, ik heb geen pinpas.', 'No, I don\'t have a bank card.')]),
         ('Watch out: questions with je', 'When **je** or **jij** comes *after* the verb, the verb loses its **t**: *je bent* but *ben je?*, *je hebt* but *heb je?* This only happens with je/jij, never with u or hij.',
          [('Je bent moe.', 'You are tired.'), ('Ben je moe?', 'Are you tired?'), ('Heb je tijd?', 'Do you have time?'), ('Heeft u tijd?', 'Do you have time? (polite)')]),
     ],
     'basics-a1-04': [
+        ('Watch out: u kunt or u kan', 'With **u**, some verbs have two correct forms, like *heeft/hebt*. At the station you hear *U kunt hier een kaartje kopen*; a friendly shop assistant may say *U kan ook pinnen*. Both mean the same. In your own writing, use **u kunt** and **u heeft**: they are the safe, polite forms.',
+         [('U kunt hier betalen.', 'You can pay here.'), ('U kan ook pinnen.', 'You can also pay by card.'), ('Wilt u een tas?', 'Would you like a bag?')]),
         ('Watch out: spelling the stem', 'The stem keeps the **sound** of the verb, so the spelling can change. A long vowel gets doubled: *maken* → *ik maak*. A **v** becomes **f** and a **z** becomes **s**: *leven* → *ik leef*, *lezen* → *ik lees*. A double consonant drops one: *bellen* → *ik bel*.',
          [('maken: ik maak', 'to make: I make'), ('lezen: ik lees', 'to read: I read'), ('leven: ik leef', 'to live: I live'), ('bellen: ik bel', 'to call: I call')]),
         ('Watch out: stems ending in t or d', 'If the stem already ends in **t**, do not add another: *zitten* → *hij zit*. If it ends in **d**, you still add t: *vinden* → *hij vindt*. It sounds the same; only the spelling changes. And a few common verbs are simply irregular: *gaan, staan, doen, zien, slaan*.',
